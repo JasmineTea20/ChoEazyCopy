@@ -1,0 +1,1406 @@
+{
+ "Cat_CopyOptions": {
+  "en": "Copy Options",
+  "zh": "复制选项"
+ },
+ "Cat_LoggingOptions": {
+  "en": "Logging Options",
+  "zh": "日志选项"
+ },
+ "Cat_N1CommonOptions": {
+  "en": "1. Common Options",
+  "zh": "1. 常用选项"
+ },
+ "Cat_N2SourceOptions": {
+  "en": "2. Source Options",
+  "zh": "2. 源选项"
+ },
+ "Cat_N3DestinationOptions": {
+  "en": "3. Destination Options",
+  "zh": "3. 目标选项"
+ },
+ "Cat_N4CopyOptions": {
+  "en": "4. Copy Options",
+  "zh": "4. 复制选项"
+ },
+ "Cat_N5MonitoringOptions": {
+  "en": "5. Monitoring Options",
+  "zh": "5. 监视选项"
+ },
+ "Cat_N6SchedulingOptions": {
+  "en": "6. Scheduling Options",
+  "zh": "6. 计划选项"
+ },
+ "Cat_N7LoggingOptions": {
+  "en": "7. Logging Options",
+  "zh": "7. 日志选项"
+ },
+ "Dlg_ChooseBackupTasksFolder": {
+  "en": "Choose Backup Tasks folder...",
+  "zh": "选择备份任务文件夹..."
+ },
+ "Dlg_ChooseDestFolder": {
+  "en": "Choose copy/move folder to...",
+  "zh": "选择目标文件夹..."
+ },
+ "Dlg_ChooseSourceFolder": {
+  "en": "Choose source folder...",
+  "zh": "选择源文件夹..."
+ },
+ "Dlg_FilterEazyCopyFiles": {
+  "en": "EazyCopy files|*{0}",
+  "zh": "EazyCopy 任务文件|*{0}"
+ },
+ "Log_AnalyzingRoboCopy": {
+  "en": "Analyzing RoboCopy operation...",
+  "zh": "正在分析 RoboCopy 操作..."
+ },
+ "Log_ExecutingPostCommands": {
+  "en": "Executing post-process commands...",
+  "zh": "正在执行后置命令..."
+ },
+ "Log_ExecutingPreCommands": {
+  "en": "Executing pre-process commands...",
+  "zh": "正在执行前置命令..."
+ },
+ "Log_OpCanceled": {
+  "en": "RoboCopy operation canceled.",
+  "zh": "RoboCopy 操作已取消。"
+ },
+ "Log_OpCancelled": {
+  "en": "RoboCopy operation canceled by user.",
+  "zh": "RoboCopy 操作已被用户取消。"
+ },
+ "Log_OpCompleted": {
+  "en": "RoboCopy operation completed successfully.",
+  "zh": "RoboCopy 操作已成功完成。"
+ },
+ "Log_OpFailed": {
+  "en": "RoboCopy operation failed.",
+  "zh": "RoboCopy 操作失败。"
+ },
+ "Log_OpsCancelled": {
+  "en": "RoboCopy operations cancelled by user.",
+  "zh": "RoboCopy 操作已被用户取消。"
+ },
+ "Log_OpsCompleted": {
+  "en": "RoboCopy operations completed successfully.",
+  "zh": "RoboCopy 操作已成功完成。"
+ },
+ "Log_OpsFailed": {
+  "en": "RoboCopy operations failed.",
+  "zh": "RoboCopy 操作失败。"
+ },
+ "Log_PerformingRoboCopy": {
+  "en": "Performing RoboCopy operation...",
+  "zh": "正在执行 RoboCopy 操作..."
+ },
+ "Log_SkipPostCommands": {
+  "en": "SKIP: Executing post-process commands...",
+  "zh": "跳过：执行后置命令..."
+ },
+ "Log_SkipPreCommands": {
+  "en": "SKIP: Executing pre-process commands...",
+  "zh": "跳过：执行前置命令..."
+ },
+ "Log_StartingRoboCopy": {
+  "en": "Starting RoboCopy operation...",
+  "zh": "开始 RoboCopy 操作..."
+ },
+ "Log_StartingRoboCopyOps": {
+  "en": "Starting RoboCopy operations...",
+  "zh": "开始 RoboCopy 操作..."
+ },
+ "Msg_AnalyzingRoboCopy": {
+  "en": "Analyzing RoboCopy operation...",
+  "zh": "正在分析 RoboCopy 操作..."
+ },
+ "Msg_CloseWhileRunning": {
+  "en": "File operation is in progress. Are you sure want to close the application?",
+  "zh": "文件操作正在进行中，确定要关闭程序吗？"
+ },
+ "Msg_ConfirmClose": {
+  "en": "Are you sure want to close the application?",
+  "zh": "确定要关闭程序吗？"
+ },
+ "Msg_ConfirmDeleteTask": {
+  "en": "Are you sure you want to delete `{0}` task?",
+  "zh": "确定要删除任务 `{0}` 吗？"
+ },
+ "Msg_ConfirmRemoveOriginalFiles": {
+  "en": "Are you sure you wish to remove original file(s)? This CANNOT be undone!",
+  "zh": "确定要删除原始文件吗？此操作无法撤销！"
+ },
+ "Msg_ConfirmRemoveOriginalFilesFolders": {
+  "en": "Are you sure you wish to remove original file(s) / folder(s)? This CANNOT be undone!",
+  "zh": "确定要删除原始文件和文件夹吗？此操作无法撤销！"
+ },
+ "Msg_ConfirmRemoveTask": {
+  "en": "Are you sure you want to remove `{0}` task?",
+  "zh": "确定要移除任务 `{0}` 吗？"
+ },
+ "Msg_ConfirmStopOperation": {
+  "en": "Are you sure you want to stop the operation?",
+  "zh": "确定要停止当前操作吗？"
+ },
+ "Msg_FailedCloneTask": {
+  "en": "Failed to clone `{0}` task. {1}",
+  "zh": "克隆任务 `{0}` 失败。{1}"
+ },
+ "Msg_FailedDeleteTask": {
+  "en": "Failed to delete `{0}` task. {1}",
+  "zh": "删除任务 `{0}` 失败。{1}"
+ },
+ "Msg_FailedLoadingTask": {
+  "en": "Failed to load `{0}` task. {1}",
+  "zh": "加载任务 `{0}` 失败。{1}"
+ },
+ "Msg_FailedRemoveTask": {
+  "en": "Failed to remove `{0}` task. {1}",
+  "zh": "移除任务 `{0}` 失败。{1}"
+ },
+ "Msg_FailedSaving": {
+  "en": "Failed saving settings to file. {0}",
+  "zh": "保存设置文件失败。{0}"
+ },
+ "Msg_FileDoesNotExist": {
+  "en": "File `{0}` does not exists.",
+  "zh": "文件 `{0}` 不存在。"
+ },
+ "Msg_MissingTaskFilePath": {
+  "en": "Missing task file path.",
+  "zh": "缺少任务文件路径。"
+ },
+ "Msg_OperationTerminatedByShutdown": {
+  "en": "Operation terminated by application shutdown.",
+  "zh": "操作因程序关闭而终止。"
+ },
+ "Msg_SaveTo": {
+  "en": "Do you want to save settings changes to '{0}'?",
+  "zh": "是否将更改保存到“{0}”？"
+ },
+ "Msg_SaveUntitled": {
+  "en": "Do you want to save settings changes to untitled?",
+  "zh": "是否保存对未命名任务的更改？"
+ },
+ "Msg_TaskFileNotExist": {
+  "en": "'{0}' task file path does not exists.",
+  "zh": "任务文件路径 '{0}' 不存在。"
+ },
+ "Msg_TaskQueueFailed": {
+  "en": "`{0}` task failed to queue.",
+  "zh": "任务 `{0}` 加入队列失败。"
+ },
+ "Msg_TaskQueued": {
+  "en": "`{0}` task queued successfully.",
+  "zh": "任务 `{0}` 已加入队列。"
+ },
+ "Name_AddFileAttributes": {
+  "en": "AddFileAttributes",
+  "zh": "添加文件属性 (/A+)"
+ },
+ "Name_AdditionalParams": {
+  "en": "AdditionalParams",
+  "zh": "附加命令行参数"
+ },
+ "Name_AppendOutputLogFilePath": {
+  "en": "AppendOutputLogFilePath",
+  "zh": "追加日志文件路径"
+ },
+ "Name_AppendUnicodeOutputLogFilePath": {
+  "en": "AppendUnicodeOutputLogFilePath",
+  "zh": "追加 Unicode 日志文件路径"
+ },
+ "Name_AssumeFATFileTimes": {
+  "en": "AssumeFATFileTimes",
+  "zh": "假定 FAT 文件时间"
+ },
+ "Name_CheckRunHourPerFileBasis": {
+  "en": "CheckRunHourPerFileBasis",
+  "zh": "按文件检查运行时段"
+ },
+ "Name_Comments": {
+  "en": "Comments",
+  "zh": "备注"
+ },
+ "Name_CompensateOneHourDSTTimeDiff": {
+  "en": "CompensateOneHourDSTTimeDiff",
+  "zh": "补偿夏令时一小时时差"
+ },
+ "Name_CopyDirFlags": {
+  "en": "CopyDirFlags",
+  "zh": "目录复制标志"
+ },
+ "Name_CopyDirTimestamp": {
+  "en": "CopyDirTimestamp",
+  "zh": "复制目录时间戳"
+ },
+ "Name_CopyFilesBackupMode": {
+  "en": "CopyFilesBackupMode",
+  "zh": "备份模式复制"
+ },
+ "Name_CopyFilesRestartableMode": {
+  "en": "CopyFilesRestartableMode",
+  "zh": "可重启模式复制"
+ },
+ "Name_CopyFilesWithFileInfo": {
+  "en": "CopyFilesWithFileInfo",
+  "zh": "复制全部文件信息"
+ },
+ "Name_CopyFilesWithNoFileInfo": {
+  "en": "CopyFilesWithNoFileInfo",
+  "zh": "不复制文件信息"
+ },
+ "Name_CopyFilesWithSecurity": {
+  "en": "CopyFilesWithSecurity",
+  "zh": "复制文件安全信息"
+ },
+ "Name_CopyFlags": {
+  "en": "CopyFlags",
+  "zh": "文件复制标志"
+ },
+ "Name_CopyNODirInfo": {
+  "en": "CopyNODirInfo",
+  "zh": "不复制目录信息"
+ },
+ "Name_CopyNoEmptySubDirectories": {
+  "en": "CopyNoEmptySubDirectories",
+  "zh": "复制子目录（不含空目录）"
+ },
+ "Name_CopyOnlyFilesWithArchiveAttributes": {
+  "en": "CopyOnlyFilesWithArchiveAttributes",
+  "zh": "仅复制存档属性文件"
+ },
+ "Name_CopyOnlyFilesWithArchiveAttributesAndReset": {
+  "en": "CopyOnlyFilesWithArchiveAttributesAndReset",
+  "zh": "仅复制存档属性文件并重置"
+ },
+ "Name_CopySubDirectories": {
+  "en": "CopySubDirectories",
+  "zh": "复制子目录"
+ },
+ "Name_CopySymbolicLinks": {
+  "en": "CopySymbolicLinks",
+  "zh": "复制符号链接"
+ },
+ "Name_CopyWithoutWindowsCopyOffload": {
+  "en": "CopyWithoutWindowsCopyOffload",
+  "zh": "禁用 Windows 复制卸载"
+ },
+ "Name_CreateDirTree": {
+  "en": "CreateDirTree",
+  "zh": "仅创建目录树"
+ },
+ "Name_CreateFATFileNames": {
+  "en": "CreateFATFileNames",
+  "zh": "使用 8.3 短文件名"
+ },
+ "Name_DelDestFileDirIfNotExistsInSource": {
+  "en": "DelDestFileDirIfNotExistsInSource",
+  "zh": "清除目标中多余文件"
+ },
+ "Name_EncrptFileEFSRawMode": {
+  "en": "EncrptFileEFSRawMode",
+  "zh": "EFS 原始模式复制"
+ },
+ "Name_ExcludeChangedFiles": {
+  "en": "ExcludeChangedFiles",
+  "zh": "排除已更改文件"
+ },
+ "Name_ExcludeDirsWithGivenNames": {
+  "en": "ExcludeDirsWithGivenNames",
+  "zh": "排除指定目录"
+ },
+ "Name_ExcludeExtraFilesAndDirs": {
+  "en": "ExcludeExtraFilesAndDirs",
+  "zh": "排除多余文件和目录"
+ },
+ "Name_ExcludeFilesBiggerThanNBytes": {
+  "en": "ExcludeFilesBiggerThanNBytes",
+  "zh": "排除大于 n 字节的文件"
+ },
+ "Name_ExcludeFilesNewerThanNDays": {
+  "en": "ExcludeFilesNewerThanNDays",
+  "zh": "排除比 n 天更新的文件"
+ },
+ "Name_ExcludeFilesOlderThanNDays": {
+  "en": "ExcludeFilesOlderThanNDays",
+  "zh": "排除比 n 天更旧的文件"
+ },
+ "Name_ExcludeFilesSmallerThanNBytes": {
+  "en": "ExcludeFilesSmallerThanNBytes",
+  "zh": "排除小于 n 字节的文件"
+ },
+ "Name_ExcludeFilesUnusedSinceNDays": {
+  "en": "ExcludeFilesUnusedSinceNDays",
+  "zh": "排除 n 天内未访问的文件"
+ },
+ "Name_ExcludeFilesUsedSinceNDays": {
+  "en": "ExcludeFilesUsedSinceNDays",
+  "zh": "排除 n 天内访问过的文件"
+ },
+ "Name_ExcludeFilesWithGivenAttributes": {
+  "en": "ExcludeFilesWithGivenAttributes",
+  "zh": "排除指定属性的文件"
+ },
+ "Name_ExcludeFilesWithGivenNames": {
+  "en": "ExcludeFilesWithGivenNames",
+  "zh": "排除指定名称的文件"
+ },
+ "Name_ExcludeJunctionPoints": {
+  "en": "ExcludeJunctionPoints",
+  "zh": "排除联接点"
+ },
+ "Name_ExcludeJunctionPointsForDirs": {
+  "en": "ExcludeJunctionPointsForDirs",
+  "zh": "目录排除联接点"
+ },
+ "Name_ExcludeJunctionPointsForFiles": {
+  "en": "ExcludeJunctionPointsForFiles",
+  "zh": "文件排除联接点"
+ },
+ "Name_ExcludeLonelyFilesAndDirs": {
+  "en": "ExcludeLonelyFilesAndDirs",
+  "zh": "排除孤立文件和目录"
+ },
+ "Name_ExcludeNewerFiles": {
+  "en": "ExcludeNewerFiles",
+  "zh": "排除较新文件"
+ },
+ "Name_ExcludeOlderFiles": {
+  "en": "ExcludeOlderFiles",
+  "zh": "排除较旧文件"
+ },
+ "Name_FallbackCopyFilesMode": {
+  "en": "FallbackCopyFilesMode",
+  "zh": "回退复制模式"
+ },
+ "Name_Files": {
+  "en": "Files",
+  "zh": "文件"
+ },
+ "Name_FixFileSecurityOnFiles": {
+  "en": "FixFileSecurityOnFiles",
+  "zh": "修复所有文件安全信息"
+ },
+ "Name_FixFileTimeOnFiles": {
+  "en": "FixFileTimeOnFiles",
+  "zh": "修复所有文件时间"
+ },
+ "Name_IncludeFilesWithGivenAttributes": {
+  "en": "IncludeFilesWithGivenAttributes",
+  "zh": "包含指定属性的文件"
+ },
+ "Name_IncludeFullPathName": {
+  "en": "IncludeFullPathName",
+  "zh": "输出完整路径"
+ },
+ "Name_IncludeSameFiles": {
+  "en": "IncludeSameFiles",
+  "zh": "包含相同文件"
+ },
+ "Name_IncludeSourceFileTimestamp": {
+  "en": "IncludeSourceFileTimestamp",
+  "zh": "输出源文件时间戳"
+ },
+ "Name_IncludeTweakedFiles": {
+  "en": "IncludeTweakedFiles",
+  "zh": "包含已调整文件"
+ },
+ "Name_InterPacketGapInMS": {
+  "en": "InterPacketGapInMS",
+  "zh": "包间隔（毫秒）"
+ },
+ "Name_ListOnly": {
+  "en": "ListOnly",
+  "zh": "仅列出（不复制）"
+ },
+ "Name_MirrorDirTree": {
+  "en": "MirrorDirTree",
+  "zh": "镜像目录树"
+ },
+ "Name_MoveFiles": {
+  "en": "MoveFiles",
+  "zh": "移动文件"
+ },
+ "Name_MoveFilesAndDirectories": {
+  "en": "MoveFilesAndDirectories",
+  "zh": "移动文件和目录"
+ },
+ "Name_MoveFilesNDirs": {
+  "en": "MoveFilesNDirs",
+  "zh": "移动文件及目录（旧）"
+ },
+ "Name_MultithreadCopy": {
+  "en": "MultithreadCopy",
+  "zh": "多线程复制"
+ },
+ "Name_NoDirListLog": {
+  "en": "NoDirListLog",
+  "zh": "不记录目录列表"
+ },
+ "Name_NoFileClassLog": {
+  "en": "NoFileClassLog",
+  "zh": "不记录文件类别"
+ },
+ "Name_NoFileNameLog": {
+  "en": "NoFileNameLog",
+  "zh": "不记录文件名"
+ },
+ "Name_NoFileSizeLog": {
+  "en": "NoFileSizeLog",
+  "zh": "不记录文件大小"
+ },
+ "Name_NoJobHeader": {
+  "en": "NoJobHeader",
+  "zh": "无作业标头"
+ },
+ "Name_NoJobSummary": {
+  "en": "NoJobSummary",
+  "zh": "无作业摘要"
+ },
+ "Name_NoOfRetries": {
+  "en": "NoOfRetries",
+  "zh": "重试次数"
+ },
+ "Name_NoProgress": {
+  "en": "NoProgress",
+  "zh": "不显示进度"
+ },
+ "Name_OnlyCopyNLevels": {
+  "en": "OnlyCopyNLevels",
+  "zh": "仅复制前 n 层目录"
+ },
+ "Name_OutputLogFilePath": {
+  "en": "OutputLogFilePath",
+  "zh": "日志文件路径"
+ },
+ "Name_OverrideModifiedFiles": {
+  "en": "OverrideModifiedFiles",
+  "zh": "覆盖已修改文件"
+ },
+ "Name_Postcommands": {
+  "en": "Postcommands",
+  "zh": "后置命令"
+ },
+ "Name_PreCommands": {
+  "en": "PreCommands",
+  "zh": "前置命令"
+ },
+ "Name_PrintByteSizes": {
+  "en": "PrintByteSizes",
+  "zh": "以字节显示大小"
+ },
+ "Name_RemoveFileAttributes": {
+  "en": "RemoveFileAttributes",
+  "zh": "移除文件属性 (/A-)"
+ },
+ "Name_ReportExtraFiles": {
+  "en": "ReportExtraFiles",
+  "zh": "报告多余文件"
+ },
+ "Name_RoboCopyFilePath": {
+  "en": "RoboCopyFilePath",
+  "zh": "RoboCopy 路径"
+ },
+ "Name_RunAgainWithChangesSeenInMin": {
+  "en": "RunAgainWithChangesSeenInMin",
+  "zh": "变更后 m 分钟重跑"
+ },
+ "Name_RunAgainWithNoChangesSeen": {
+  "en": "RunAgainWithNoChangesSeen",
+  "zh": "监视源并在变更后重跑"
+ },
+ "Name_RunHourEndTime": {
+  "en": "RunHourEndTime",
+  "zh": "运行时段结束时间"
+ },
+ "Name_RunHourStartTime": {
+  "en": "RunHourStartTime",
+  "zh": "运行时段开始时间"
+ },
+ "Name_SaveRetrySettingsToRegistry": {
+  "en": "SaveRetrySettingsToRegistry",
+  "zh": "重试设置保存到注册表"
+ },
+ "Name_ShowDebugVolumeInfo": {
+  "en": "ShowDebugVolumeInfo",
+  "zh": "显示卷调试信息"
+ },
+ "Name_ShowEstTimeOfArrival": {
+  "en": "ShowEstTimeOfArrival",
+  "zh": "显示预计完成时间"
+ },
+ "Name_TurnOffLongPath": {
+  "en": "TurnOffLongPath",
+  "zh": "关闭长路径支持"
+ },
+ "Name_UnbufferredIOCopy": {
+  "en": "UnbufferredIOCopy",
+  "zh": "无缓冲 I/O 复制"
+ },
+ "Name_Unicode": {
+  "en": "Unicode",
+  "zh": "Unicode 输出"
+ },
+ "Name_UnicodeOutputLogFilePath": {
+  "en": "UnicodeOutputLogFilePath",
+  "zh": "Unicode 日志文件路径"
+ },
+ "Name_VerboseOutput": {
+  "en": "VerboseOutput",
+  "zh": "详细输出"
+ },
+ "Name_WaitForSharenames": {
+  "en": "WaitForSharenames",
+  "zh": "等待共享名可用"
+ },
+ "Name_WaitTimeBetweenRetries": {
+  "en": "WaitTimeBetweenRetries",
+  "zh": "重试间隔时间"
+ },
+ "Opt_AddTheGivenAttributesToCopied": {
+  "en": "Add the given attributes to copied files. (/A+:[RASHCNET]).",
+  "zh": "为已复制的文件添加指定属性。 (/A+:[RASHCNET])。"
+ },
+ "Opt_AdditionalCommandLineParameters": {
+  "en": "Additional command line parameters (Optional).",
+  "zh": "附加命令行参数（可选）。"
+ },
+ "Opt_AssumeFATFileTimes": {
+  "en": "assume FAT File Times (2-second granularity). (/FFT).",
+  "zh": "假定 FAT 文件时间（2 秒精度）。 (/FFT)。"
+ },
+ "Opt_COPYNODirectoryInfo": {
+  "en": "COPY NO directory info (by default /DCOPY:DA is done). (/NODCOPY).",
+  "zh": "不复制目录信息（默认执行 /DCOPY:DA）。 (/NODCOPY)。"
+ },
+ "Opt_CheckRunHoursOnAPer": {
+  "en": "Check run hours on a Per File (not per pass) basis. (/PF).",
+  "zh": "按单个文件（而非每轮）检查运行时段。 (/PF)。"
+ },
+ "Opt_CompensateForOneHourDSTTime": {
+  "en": "Compensate for one-hour DST time differences. (/DST).",
+  "zh": "补偿一小时的夏令时时间差。 (/DST)。"
+ },
+ "Opt_CopyAllEncryptedFilesInEFS": {
+  "en": "Copy all encrypted files in EFS RAW mode. (/EFSRAW).",
+  "zh": "以 EFS RAW 模式复制所有加密文件。 (/EFSRAW)。"
+ },
+ "Opt_CopyAllFileInfo": {
+  "en": "Copy all file info (equivalent to /COPY:DATSOU). (/COPYALL).",
+  "zh": "复制全部文件信息（等效于 /COPY:DATSOU）。 (/COPYALL)。"
+ },
+ "Opt_CopyDirectoryTimestamps": {
+  "en": "Copy Directory Timestamps. (/DCOPY:T).",
+  "zh": "复制目录时间戳。 (/DCOPY:T)。"
+ },
+ "Opt_CopyFilesInBackupMode": {
+  "en": "Copy files in Backup mode. (/B).",
+  "zh": "以备份模式复制文件。 (/B)。"
+ },
+ "Opt_CopyFilesInRestartableMode": {
+  "en": "Copy files in restartable mode. (/Z).",
+  "zh": "以可重启模式复制文件。 (/Z)。"
+ },
+ "Opt_CopyFilesWithSecurity": {
+  "en": "Copy files with security (equivalent to /COPY:DATS). (/SEC).",
+  "zh": "复制文件安全信息（等效于 /COPY:DATS）。 (/SEC)。"
+ },
+ "Opt_CopyFilesWithoutUsingTheWindows": {
+  "en": "Copy files without using the Windows Copy Offload mechanism. (/NOOFFLOAD).",
+  "zh": "复制文件时不使用 Windows 复制卸载机制。 (/NOOFFLOAD)。"
+ },
+ "Opt_CopyNoFileInfo": {
+  "en": "Copy no file info (useful with /PURGE). (/NOCOPY).",
+  "zh": "不复制文件信息（配合 /PURGE 使用）。 (/NOCOPY)。"
+ },
+ "Opt_CopyOnlyFilesWithTheArchive": {
+  "en": "Copy only files with the Archive attribute set. (/A).",
+  "zh": "仅复制具有存档属性的文件。 (/A)。"
+ },
+ "Opt_CopyOnlyFilesWithTheArchive_2": {
+  "en": "Copy only files with the Archive attribute and reset it. (/M).",
+  "zh": "仅复制具有存档属性的文件并重置存档属性。 (/M)。"
+ },
+ "Opt_CopySubdirectoriesButNotEmptyOnes": {
+  "en": "Copy subdirectories, but not empty ones. (/S).",
+  "zh": "复制子目录，但不含空目录。 (/S)。"
+ },
+ "Opt_CopySubdirectoriesIncludingEmptyOnes": {
+  "en": "Copy subdirectories, including Empty ones. (/E).",
+  "zh": "复制子目录，包括空目录。 (/E)。"
+ },
+ "Opt_CopySymbolicLinksVersusTheTarget": {
+  "en": "Copy symbolic links versus the target. (/SL).",
+  "zh": "复制符号链接本身，而非其目标。 (/SL)。"
+ },
+ "Opt_CopyUsingUnbufferedIO": {
+  "en": "Copy using unbuffered I/O (recommended for large files). (/J)",
+  "zh": "使用无缓冲 I/O 复制（推荐用于大文件）。 (/J)"
+ },
+ "Opt_CreateDestinationFilesUsing83": {
+  "en": "Create destination files using 8.3 FAT file names only. (/FAT).",
+  "zh": "仅使用 8.3 FAT 短文件名创建目标文件。 (/FAT)。"
+ },
+ "Opt_CreateDirectoryTreeAndZeroLength": {
+  "en": "Create directory tree and zero-length files only. (/CREATE).",
+  "zh": "仅创建目录树和零长度文件。 (/CREATE)。"
+ },
+ "Opt_DeleteDestFilesDirsThatNo": {
+  "en": "Delete dest files/dirs that no longer exist in source. (/PURGE).",
+  "zh": "删除目标中已不存在于源中的文件和目录。 (/PURGE)。"
+ },
+ "Opt_DisplayTheStatusOutputAsUnicode": {
+  "en": "Display the status output as unicode text. (/unicode).",
+  "zh": "以 Unicode 文本显示状态输出。 (/UNICODE)。"
+ },
+ "Opt_DoMultiThreadedCopiesWithN": {
+  "en": "Do multi-threaded copies with n threads (default 8). n must be at least 1 and not greater than 128. This option is incompatible with the /IPG and /EFSRAW options. Redirect output using /LOG option for better performance. (/MT[:n]).",
+  "zh": "使用 n 个线程进行多线程复制（默认 8）。n 必须在 1 到 128 之间。此选项与 /IPG 和 /EFSRAW 不兼容。使用 /LOG 重定向输出可获得更好性能。 (/MT[:n])。"
+ },
+ "Opt_EXcludeChangedFiles": {
+  "en": "eXclude Changed files. (/XC).",
+  "zh": "排除已更改的文件。 (/XC)。"
+ },
+ "Opt_EXcludeDirectoriesMatchingGivenNamesPaths": {
+  "en": "eXclude Directories matching given names/paths. Separate names with ;. (/XD).",
+  "zh": "排除与给定名称/路径匹配的目录。多个名称用 ; 分隔。 (/XD)。"
+ },
+ "Opt_EXcludeEXtraFilesAndDirectories": {
+  "en": "eXclude eXtra files and directories. (/XX).",
+  "zh": "排除多余的文件和目录。 (/XX)。"
+ },
+ "Opt_EXcludeFilesMatchingGivenNamesPaths": {
+  "en": "eXclude Files matching given names/paths/wildcards. Separate names with ;. (/XF).",
+  "zh": "排除与给定名称/路径/通配符匹配的文件。多个名称用 ; 分隔。 (/XF)。"
+ },
+ "Opt_EXcludeFilesWithAnyOfThe": {
+  "en": "eXclude files with any of the given Attributes set. (/XA:[RASHCNETO]).",
+  "zh": "排除设置了任一指定属性的文件。 (/XA:[RASHCNETO])。"
+ },
+ "Opt_EXcludeJunctionPointsAndSymbolicLinks": {
+  "en": "eXclude Junction points and symbolic links. (normally included by default). (/XJ).",
+  "zh": "排除联接点和符号链接（默认通常包含它们）。 (/XJ)。"
+ },
+ "Opt_EXcludeJunctionPointsAndSymbolicLinks_2": {
+  "en": "eXclude Junction points and symbolic links for source directories. (/XJD).",
+  "zh": "为源目录排除联接点和符号链接。 (/XJD)。"
+ },
+ "Opt_EXcludeLonelyFilesAndDirectories": {
+  "en": "eXclude Lonely files and directories. (/XL).",
+  "zh": "排除孤立文件和目录。 (/XL)。"
+ },
+ "Opt_EXcludeNewerFiles": {
+  "en": "eXclude Newer files. (/XN).",
+  "zh": "排除较新的文件。 (/XN)。"
+ },
+ "Opt_EXcludeOlderFiles": {
+  "en": "eXclude Older files. (/XO).",
+  "zh": "排除较旧的文件。 (/XO)。"
+ },
+ "Opt_EXcludeSymbolicLinksForSourceFiles": {
+  "en": "eXclude symbolic links for source files. (/XJF).",
+  "zh": "为源文件排除符号链接。 (/XJF)。"
+ },
+ "Opt_FileToCopy": {
+  "en": "File(s) to copy (names/wildcards: default is \"*.*\").",
+  "zh": "要复制的文件（名称/通配符，默认为 \"*.*\"）。"
+ },
+ "Opt_FixFileSecurityOnAllFiles": {
+  "en": "Fix file security on all files, even skipped files. (/SECFIX).",
+  "zh": "修复所有文件的安全信息，包括已跳过的文件。 (/SECFIX)。"
+ },
+ "Opt_FixFileTimesOnAllFiles": {
+  "en": "Fix file times on all files, even skipped files. (/TIMFIX).",
+  "zh": "修复所有文件的时间，包括已跳过的文件。 (/TIMFIX)。"
+ },
+ "Opt_IncludeFullPathnameOfFilesIn": {
+  "en": "Include Full Pathname of files in the output. (/FP).",
+  "zh": "在输出中包含文件的完整路径名。 (/FP)。"
+ },
+ "Opt_IncludeModifiedFilesOtherwiseTheSame": {
+  "en": "Include Modified files (differing change times). Otherwise the same. These files are not copied by default;. (/IM).",
+  "zh": "包含已修改的文件（更改时间不同）。这些文件默认不复制。 (/IM)。"
+ },
+ "Opt_IncludeOnlyFilesWithAnyOf": {
+  "en": "Include only files with any of the given Attributes set. (/IA:[RASHCNETO]).",
+  "zh": "仅包含设置了任一指定属性的文件。 (/IA:[RASHCNETO])。"
+ },
+ "Opt_IncludeSameFilesOverwriteFilesEven": {
+  "en": "Include Same files. Overwrite files even if they are already the same. (/IS).",
+  "zh": "包含相同的文件，即使文件内容相同也覆盖。 (/IS)。"
+ },
+ "Opt_IncludeSourceFileTimestampsInThe": {
+  "en": "Include source file timestamps in the output. (/TS).",
+  "zh": "在输出中包含源文件时间戳。 (/TS)。"
+ },
+ "Opt_IncludeTweakedFiles": {
+  "en": "Include Tweaked files. (/IT).",
+  "zh": "包含已调整（时间戳被修改）的文件。 (/IT)。"
+ },
+ "Opt_InterPacketGapToFreeBandwidth": {
+  "en": "Inter-Packet Gap (ms), to free bandwidth on slow lines. (/IPG:n).",
+  "zh": "包间隔（毫秒），用于在慢速链路上释放带宽。 (/IPG:n)。"
+ },
+ "Opt_ListOnlyDonTCopyTimestamp": {
+  "en": "List only - don't copy, timestamp or delete any files. (/L).",
+  "zh": "仅列出——不复制、不写入时间戳、不删除任何文件。 (/L)。"
+ },
+ "Opt_MAXimumFileAGEExcludeFilesOlder": {
+  "en": "MAXimum file AGE - exclude files older than n days/date. (/MAXAGE:n).",
+  "zh": "最大文件年龄——排除超过 n 天/日期的文件。 (/MAXAGE:n)。"
+ },
+ "Opt_MAXimumFileSizeExcludeFilesBigger": {
+  "en": "MAXimum file size - exclude files bigger than n bytes. (/MAX:n).",
+  "zh": "最大文件大小——排除大于 n 字节的文件。 (/MAX:n)。"
+ },
+ "Opt_MAXimumLastAccessDateExcludeFiles": {
+  "en": "MAXimum Last Access Date - exclude files unused since n. (/MAXLAD:n).",
+  "zh": "最大最后访问日期——排除自 n 以来未使用的文件。 (/MAXLAD:n)。"
+ },
+ "Opt_MINimumFileAGEExcludeFilesNewer": {
+  "en": "MINimum file AGE - exclude files newer than n days/date. (/MINAGE:n).",
+  "zh": "最小文件年龄——排除新于 n 天/日期的文件。 (/MINAGE:n)。"
+ },
+ "Opt_MINimumFileSizeExcludeFilesSmaller": {
+  "en": "MINimum file size - exclude files smaller than n bytes. (/MIN:n).",
+  "zh": "最小文件大小——排除小于 n 字节的文件。 (/MIN:n)。"
+ },
+ "Opt_MINimumLastAccessDateExcludeFiles": {
+  "en": "MINimum Last Access Date - exclude files used since n. (If n < 1900 then n = n days, else n = YYYYMMDD date). (/MINLAD:n).",
+  "zh": "最小最后访问日期——排除自 n 以来使用过的文件（n < 1900 时按天数计，否则为 YYYYMMDD 日期）。 (/MINLAD:n)。"
+ },
+ "Opt_MirrorADirectoryTree": {
+  "en": "Mirror a directory tree (equivalent to /E plus /PURGE). (/MIR).",
+  "zh": "镜像目录树（等效于 /E 加 /PURGE）。 (/MIR)。"
+ },
+ "Opt_MonitorSourceRunAgainInM": {
+  "en": "Monitor source; run again in m minutes time, if changed. (/MOT:m).",
+  "zh": "监视源；若发生变化，在 m 分钟后再次运行。 (/MOT:m)。"
+ },
+ "Opt_MonitorSourceRunAgainWhenMore": {
+  "en": "Monitor source; run again when more than n changes seen. (/MON:n).",
+  "zh": "监视源；当检测到超过 n 处更改时再次运行。 (/MON:n)。"
+ },
+ "Opt_MoveFiles": {
+  "en": "Move files (delete from source after copying). (/MOV).",
+  "zh": "移动文件（复制后从源删除）。 (/MOV)。"
+ },
+ "Opt_MoveFilesAndDirs": {
+  "en": "Move files and dirs (delete from source after copying). (/MOV or /MOVE).",
+  "zh": "移动文件和目录（复制后从源删除）。 (/MOV 或 /MOVE)。"
+ },
+ "Opt_MoveFilesAndDirs_2": {
+  "en": "Move files and dirs (delete from source after copying). (/MOVE).",
+  "zh": "移动文件和目录（复制后从源删除）。 (/MOVE)。"
+ },
+ "Opt_NoClassDonTLogFile": {
+  "en": "No Class - don't log file classes. (/NC).",
+  "zh": "不记录文件类别。 (/NC)。"
+ },
+ "Opt_NoDirectoryListDonTLog": {
+  "en": "No Directory List - don't log directory names. Hides output of the directory listing. Full file pathnames are output to more easily track down problematic files. (/NDL).",
+  "zh": "不记录目录列表——隐藏目录列表输出，同时输出完整文件路径以便定位问题文件。 (/NDL)。"
+ },
+ "Opt_NoFileListDonTLog": {
+  "en": "No File List - don't log file names. Hides file names. Failures are still logged though. Any files files deleted or would be deleted if /L was omitted are always logged. (/NFL).",
+  "zh": "不记录文件名——隐藏文件列表，但失败项仍会记录。被删除或本应删除（若未使用 /L）的文件始终记录。 (/NFL)。"
+ },
+ "Opt_NoJobHeader": {
+  "en": "No Job Header. (/NJH).",
+  "zh": "不显示作业标头。 (/NJH)。"
+ },
+ "Opt_NoJobSummary": {
+  "en": "No Job Summary. (/NJS).",
+  "zh": "不显示作业摘要。 (/NJS)。"
+ },
+ "Opt_NoProgressDonTDisplayPercentage": {
+  "en": "No Progress - don't display percentage copied. Suppresses the display of progress information. This can be useful when output is redirected to a file. (/NP).",
+  "zh": "不显示进度百分比，抑制进度信息输出。输出重定向到文件时很有用。 (/NP)。"
+ },
+ "Opt_NoSizeDonTLogFile": {
+  "en": "No Size - don't log file sizes. (/NS).",
+  "zh": "不记录文件大小。 (/NS)。"
+ },
+ "Opt_NumberOfRetriesOnFailedCopies": {
+  "en": "Number of Retries on failed copies: default 1 million. (/R:n).",
+  "zh": "复制失败时的重试次数，默认 100 万次。 (/R:n)。"
+ },
+ "Opt_OnlyCopyTheTopNLevels": {
+  "en": "Only copy the top n levels of the source directory tree. 0 - all levels. (/LEV:n).",
+  "zh": "仅复制源目录树的前 n 层，0 表示全部层级。 (/LEV:n)。"
+ },
+ "Opt_OutputStatusToLOGFile": {
+  "en": "Output status to LOG file (overwrite existing log). (/LOG:file).",
+  "zh": "将状态输出到日志文件（覆盖已有日志）。 (/LOG:file)。"
+ },
+ "Opt_OutputStatusToLOGFileAs": {
+  "en": "Output status to LOG file as UNICODE (overwrite existing log). (/UNILOG:file).",
+  "zh": "以 Unicode 格式将状态输出到日志文件（覆盖已有日志）。 (/UNILOG:file)。"
+ },
+ "Opt_OutputStatusToLOGFileAs_2": {
+  "en": "Output status to LOG file as UNICODE (append to existing log). (/UNILOG+:file).",
+  "zh": "以 Unicode 格式将状态输出到日志文件（追加到已有日志）。 (/UNILOG+:file)。"
+ },
+ "Opt_OutputStatusToLOGFile_2": {
+  "en": "Output status to LOG file (append to existing log). (/LOG+:file).",
+  "zh": "将状态输出到日志文件（追加到已有日志）。 (/LOG+:file)。"
+ },
+ "Opt_OutputToConsoleWindowAsWell": {
+  "en": "Output to console window, as well as the log file. (/TEE).",
+  "zh": "除日志文件外，同时输出到控制台窗口。 (/TEE)。"
+ },
+ "Opt_PrintSizesAsBytes": {
+  "en": "Print sizes as bytes. (/BYTES).",
+  "zh": "以字节为单位显示大小。 (/BYTES)。"
+ },
+ "Opt_ProduceVerboseOutputShowingSkippedFiles": {
+  "en": "Produce Verbose output, showing skipped files. (/V).",
+  "zh": "输出详细日志，显示被跳过的文件。 (/V)。"
+ },
+ "Opt_RemoveTheGivenAttributesFromCopied": {
+  "en": "Remove the given Attributes from copied files. (/A-:[RASHCNET]).",
+  "zh": "从已复制的文件中移除指定属性。 (/A-:[RASHCNET])。"
+ },
+ "Opt_ReportAllEXtraFilesNotJust": {
+  "en": "Report all eXtra files, not just those selected. (/X).",
+  "zh": "报告所有多余文件，而不仅是被选中的文件。 (/X)。"
+ },
+ "Opt_RoboCopyFilePath": {
+  "en": "RoboCopy file path.",
+  "zh": "RoboCopy 可执行文件路径。"
+ },
+ "Opt_RunHoursEndTimeWhenNewCopies": {
+  "en": "Run Hours EndTime, when new copies may be Ended before then. (/RH:hhmm-hhmm).",
+  "zh": "运行时段结束时间——超过此时间不再开始新的复制。 (/RH:hhmm-hhmm)。"
+ },
+ "Opt_RunHoursStartTimeWhenNewCopies": {
+  "en": "Run Hours StartTime, when new copies may be started after then. (/RH:hhmm-hhmm).",
+  "zh": "运行时段开始时间——仅在此时间之后开始新的复制。 (/RH:hhmm-hhmm)。"
+ },
+ "Opt_SaveRNAndWN": {
+  "en": "Save /R:n and /W:n in the Registry as default settings. (/REG).",
+  "zh": "将 /R:n 和 /W:n 保存到注册表作为默认设置。 (/REG)。"
+ },
+ "Opt_ShortDescriptionOfBackupTask": {
+  "en": "Short description of backup task.",
+  "zh": "备份任务的简短说明。"
+ },
+ "Opt_ShowDebugVolumeInformation": {
+  "en": "Show debug volume information. (/DEBUG).",
+  "zh": "显示卷的调试信息。 (/DEBUG)。"
+ },
+ "Opt_ShowEstimatedTimeOfArrivalOf": {
+  "en": "Show Estimated Time of Arrival of copied files. (/ETA).",
+  "zh": "显示已复制文件的预计完成时间。 (/ETA)。"
+ },
+ "Opt_SpecifyMSDOSCommandsToRun": {
+  "en": "Specify MS-DOS commands to run before robocopy operations, separated by ; (Optional).",
+  "zh": "指定在 robocopy 操作前运行的 MS-DOS 命令，用 ; 分隔（可选）。"
+ },
+ "Opt_SpecifyMSDOSCommandsToRun_2": {
+  "en": "Specify MS-DOS commands to run after robocopy operations, separated by ; (Optional).",
+  "zh": "指定在 robocopy 操作后运行的 MS-DOS 命令，用 ; 分隔（可选）。"
+ },
+ "Opt_TurnOffVeryLongPathSupport": {
+  "en": "Turn off very long path (> 256 characters) support. (/256).",
+  "zh": "关闭超长路径（>256 字符）支持。 (/256)。"
+ },
+ "Opt_UseRestartableModeIfAccessDenied": {
+  "en": "Use restartable mode; if access denied use Backup mode. (/ZB).",
+  "zh": "使用可重启模式；若访问被拒绝则使用备份模式。 (/ZB)。"
+ },
+ "Opt_WaitForSharenamesToBeDefined": {
+  "en": "Wait for sharenames to be defined (retry error 67). (/TBD).",
+  "zh": "等待共享名可用（重试错误 67）。 (/TBD)。"
+ },
+ "Opt_WaitTimeBetweenRetriesDefaultIs": {
+  "en": "Wait time between retries: default is 30 seconds. (/W:n).",
+  "zh": "重试之间的等待时间，默认 30 秒。 (/W:n)。"
+ },
+ "Opt_WhatToCopyForFiles": {
+  "en": "What to copy for files (default is /COPY:DAT). (copyflags : D=Data, A=Attributes, T=Timestamps, S=Security=NTFS ACLs, O=Owner info, U=aUditing info). (/COPY:flags).",
+  "zh": "文件复制内容（默认 /COPY:DAT）。（标志：D=数据，A=属性，T=时间戳，S=安全=NTFS ACL，O=所有者信息，U=审核信息）。 (/COPY:flags)。"
+ },
+ "Opt_WhatToCopyInDirectories": {
+  "en": "What to copy in directories (default is /DCOPY:DA). (copyflags : D=Data, A=Attributes, T=Timestamps, X=Skip alt data streams). (/DCOPY:flags).",
+  "zh": "目录复制内容（默认 /DCOPY:DA）。（标志：D=数据，A=属性，T=时间戳，X=跳过备用数据流）。 (/DCOPY:flags)。"
+ },
+ "Prompt_DeleteOriginals": {
+  "en": "Would like to delete the original file(s) after transferring the copies to the new location?",
+  "zh": "复制到新位置后，是否删除原始文件？"
+ },
+ "Prompt_DeleteOriginalsFolders": {
+  "en": "Would like to delete the original file(s) / folder(s) after transferring the copies to the new location?",
+  "zh": "复制到新位置后，是否删除原始文件和文件夹？"
+ },
+ "Status_CopiedProgress": {
+  "en": "Copied {0:N0} of {1:N0} files; Copied {2} of {3}",
+  "zh": "已复制 {0:N0} / {1:N0} 个文件；已复制 {2} / {3}"
+ },
+ "Status_MovedProgress": {
+  "en": "Moved {0:N0} of {1:N0} files; Moved {2} of {3}",
+  "zh": "已移动 {0:N0} / {1:N0} 个文件；已移动 {2} / {3}"
+ },
+ "Tooltip_BackupTasksDirectory": {
+  "en": "Backup Tasks directory.",
+  "zh": "备份任务目录。"
+ },
+ "Tooltip_DirectoryNotExists": {
+  "en": "Direcory not exists.",
+  "zh": "目录不存在。"
+ },
+ "Tooltip_GridHiddenWhileRunning": {
+  "en": "Grid will be hidden while task running.",
+  "zh": "任务运行时将隐藏此区域。"
+ },
+ "Tooltip_SourceDirectory": {
+  "en": "Source directory.",
+  "zh": "源目录。"
+ },
+ "Tray_LaunchNewInstance": {
+  "en": "Launch New Instance",
+  "zh": "启动新实例"
+ },
+ "Tray_RegisterShellExtensions": {
+  "en": "Register Shell Extensions",
+  "zh": "注册资源管理器右键扩展"
+ },
+ "Tray_RunAsAdministrator": {
+  "en": "Run as Administrator",
+  "zh": "以管理员身份运行"
+ },
+ "Tray_Running": {
+  "en": "{0} is running...",
+  "zh": "{0} 正在运行..."
+ },
+ "Tray_UnregisterShellExtensions": {
+  "en": "Unregister Shell Extensions",
+  "zh": "取消资源管理器右键扩展"
+ },
+ "Ui_Action": {
+  "en": "Action",
+  "zh": "操作"
+ },
+ "Ui_AddEditShortBackupTaskComments": {
+  "en": "Add/Edit short backup task comments...",
+  "zh": "添加/编辑备份任务备注..."
+ },
+ "Ui_AddEditTaskDescription": {
+  "en": "Add/Edit task description",
+  "zh": "添加/编辑任务说明"
+ },
+ "Ui_AlwaysOnTop": {
+  "en": "Always on Top",
+  "zh": "窗口置顶"
+ },
+ "Ui_ApplicationCommands": {
+  "en": "Application Commands",
+  "zh": "应用菜单"
+ },
+ "Ui_BackupTasks": {
+  "en": "Backup Tasks",
+  "zh": "备份任务"
+ },
+ "Ui_BackupTasksDirectory": {
+  "en": "Backup Tasks Directory",
+  "zh": "备份任务目录"
+ },
+ "Ui_CHOOSEFOLDERS": {
+  "en": "CHOOSE FOLDERS",
+  "zh": "选择文件夹"
+ },
+ "Ui_CLONE": {
+  "en": "CLONE",
+  "zh": "克隆"
+ },
+ "Ui_ChooseBackupTasksDirectory": {
+  "en": "Choose backup tasks directory...",
+  "zh": "选择备份任务目录..."
+ },
+ "Ui_ChooseDestinationDirectory": {
+  "en": "Choose destination directory...",
+  "zh": "选择目标目录..."
+ },
+ "Ui_ChooseSourceDirectory": {
+  "en": "Choose source directory...",
+  "zh": "选择源目录..."
+ },
+ "Ui_ClearOutput": {
+  "en": "Clear Output",
+  "zh": "清空输出"
+ },
+ "Ui_CloneOptions": {
+  "en": "Clone Options",
+  "zh": "克隆选项"
+ },
+ "Ui_CloneTask": {
+  "en": "Clone task",
+  "zh": "克隆任务"
+ },
+ "Ui_CloneTask_2": {
+  "en": "Clone Task",
+  "zh": "克隆任务"
+ },
+ "Ui_ConfirmOnDeleteTask": {
+  "en": "Confirm on Delete Task",
+  "zh": "删除任务时确认"
+ },
+ "Ui_ControlPanel": {
+  "en": "Control Panel",
+  "zh": "控制面板"
+ },
+ "Ui_CopyJob": {
+  "en": "Copy Job",
+  "zh": "复制作业"
+ },
+ "Ui_DATECREATED_Hdr": {
+  "en": "DATE CREATED",
+  "zh": "创建日期"
+ },
+ "Ui_DATEMODIFIED_Hdr": {
+  "en": "DATE MODIFIED",
+  "zh": "修改日期"
+ },
+ "Ui_DELETE": {
+  "en": "DELETE",
+  "zh": "删除"
+ },
+ "Ui_DateCreated": {
+  "en": "Date Created",
+  "zh": "创建日期"
+ },
+ "Ui_DateModified": {
+  "en": "Date Modified",
+  "zh": "修改日期"
+ },
+ "Ui_DeleteTask": {
+  "en": "Delete task",
+  "zh": "删除任务"
+ },
+ "Ui_DeleteTask_2": {
+  "en": "Delete Task",
+  "zh": "删除任务"
+ },
+ "Ui_DestinationDirectory": {
+  "en": "Destination directory.",
+  "zh": "目标目录。"
+ },
+ "Ui_DestinationDirectory_2": {
+  "en": "Destination Directory",
+  "zh": "目标目录"
+ },
+ "Ui_Donate": {
+  "en": "Donate",
+  "zh": "捐赠"
+ },
+ "Ui_ENDTIME": {
+  "en": "END TIME",
+  "zh": "结束时间"
+ },
+ "Ui_ERRORMSG": {
+  "en": "ERROR MSG",
+  "zh": "错误信息"
+ },
+ "Ui_EmptyJob": {
+  "en": "Empty Job",
+  "zh": "空作业"
+ },
+ "Ui_EnableDarkTheme": {
+  "en": "Enable Dark Theme",
+  "zh": "启用深色主题"
+ },
+ "Ui_File": {
+  "en": "File",
+  "zh": "文件"
+ },
+ "Ui_FindBackupTaskDirectoryInFile": {
+  "en": "Find backup task directory in file explorer",
+  "zh": "在资源管理器中打开备份任务目录"
+ },
+ "Ui_Help": {
+  "en": "Help",
+  "zh": "帮助"
+ },
+ "Ui_Home": {
+  "en": "Home",
+  "zh": "主页"
+ },
+ "Ui_ID": {
+  "en": "ID",
+  "zh": "编号"
+ },
+ "Ui_KeepDateCreated": {
+  "en": "Keep Date Created",
+  "zh": "保留创建日期"
+ },
+ "Ui_KeepDateModified": {
+  "en": "Keep Date Modified",
+  "zh": "保留修改日期"
+ },
+ "Ui_Language": {
+  "en": "Language",
+  "zh": "语言"
+ },
+ "Ui_LaunchNewInstance": {
+  "en": "Launch New Instance",
+  "zh": "启动新实例"
+ },
+ "Ui_MOVE": {
+  "en": "MOVE",
+  "zh": "移动"
+ },
+ "Ui_MOVEDOWN": {
+  "en": "MOVE DOWN",
+  "zh": "下移"
+ },
+ "Ui_MOVEUP": {
+  "en": "MOVE UP",
+  "zh": "上移"
+ },
+ "Ui_MoveDownTask": {
+  "en": "Move Down task",
+  "zh": "下移任务"
+ },
+ "Ui_MoveDownTask_2": {
+  "en": "Move Down Task",
+  "zh": "下移任务"
+ },
+ "Ui_MoveFilesAndFolders": {
+  "en": "Move files and folders",
+  "zh": "移动文件和文件夹"
+ },
+ "Ui_MoveJob": {
+  "en": "Move Job",
+  "zh": "移动作业"
+ },
+ "Ui_MoveUpTask": {
+  "en": "Move Up task",
+  "zh": "上移任务"
+ },
+ "Ui_MoveUpTask_2": {
+  "en": "Move Up Task",
+  "zh": "上移任务"
+ },
+ "Ui_New": {
+  "en": "New",
+  "zh": "新建"
+ },
+ "Ui_OPENLOGFILE_Btn": {
+  "en": "OPEN LOG FILE",
+  "zh": "打开日志文件"
+ },
+ "Ui_OPENLOGFOLDER": {
+  "en": "OPEN LOG FOLDER",
+  "zh": "打开日志目录"
+ },
+ "Ui_OUTPUT": {
+  "en": "OUTPUT",
+  "zh": "输出"
+ },
+ "Ui_Open": {
+  "en": "Open",
+  "zh": "打开"
+ },
+ "Ui_OpenLogFile": {
+  "en": "Open log file",
+  "zh": "打开日志文件"
+ },
+ "Ui_OpenTaskLogFile": {
+  "en": "Open task log file",
+  "zh": "打开任务日志文件"
+ },
+ "Ui_OpenTaskLogFolder": {
+  "en": "Open task log folder",
+  "zh": "打开任务日志目录"
+ },
+ "Ui_QUEUE": {
+  "en": "QUEUE",
+  "zh": "加入队列"
+ },
+ "Ui_QUEUETIME": {
+  "en": "QUEUE TIME",
+  "zh": "排队时间"
+ },
+ "Ui_QueueTask": {
+  "en": "Queue task",
+  "zh": "加入队列"
+ },
+ "Ui_QueueTask_2": {
+  "en": "Queue Task",
+  "zh": "加入队列"
+ },
+ "Ui_REMOVE": {
+  "en": "REMOVE",
+  "zh": "移除"
+ },
+ "Ui_ROBOCOPYCOMMAND": {
+  "en": "ROBOCOPY COMMAND",
+  "zh": "ROBOCOPY 命令"
+ },
+ "Ui_ROBOCOPYPROGRESS": {
+  "en": "ROBOCOPY PROGRESS",
+  "zh": "ROBOCOPY 进度"
+ },
+ "Ui_Ready": {
+  "en": "Ready",
+  "zh": "就绪"
+ },
+ "Ui_RegisterShellExtensions": {
+  "en": "Register Shell Extensions",
+  "zh": "注册资源管理器右键扩展"
+ },
+ "Ui_ReloadBackupTasks": {
+  "en": "Reload backup tasks...",
+  "zh": "重新加载备份任务..."
+ },
+ "Ui_RememberWindowsPositionSize": {
+  "en": "Remember windows position/size.",
+  "zh": "记住窗口位置和大小。"
+ },
+ "Ui_RemoveTask": {
+  "en": "Remove task",
+  "zh": "移除任务"
+ },
+ "Ui_RemoveTask_2": {
+  "en": "Remove Task",
+  "zh": "移除任务"
+ },
+ "Ui_Reset": {
+  "en": "Reset",
+  "zh": "重置"
+ },
+ "Ui_RoboCopyOfficalHelp": {
+  "en": "RoboCopy offical help",
+  "zh": "RoboCopy 官方帮助"
+ },
+ "Ui_RoboCopyOptions": {
+  "en": "RoboCopy Options",
+  "zh": "RoboCopy 选项"
+ },
+ "Ui_RobocopyProgressDisabled": {
+  "en": "Robocopy progress disabled.",
+  "zh": "已禁用 RoboCopy 进度显示。"
+ },
+ "Ui_Run": {
+  "en": "Run",
+  "zh": "运行"
+ },
+ "Ui_RunAsAdministrator": {
+  "en": "Run as Administrator",
+  "zh": "以管理员身份运行"
+ },
+ "Ui_RunAtSystemsStartup": {
+  "en": "Run at Systems Startup",
+  "zh": "开机自动启动"
+ },
+ "Ui_SHOWLINENUMBERS": {
+  "en": "SHOW LINE NUMBERS",
+  "zh": "显示行号"
+ },
+ "Ui_SHOWPROGRESS": {
+  "en": "SHOW PROGRESS",
+  "zh": "显示进度"
+ },
+ "Ui_STARTTIME": {
+  "en": "START TIME",
+  "zh": "开始时间"
+ },
+ "Ui_STATUS": {
+  "en": "STATUS",
+  "zh": "状态"
+ },
+ "Ui_STOP_Btn": {
+  "en": "STOP",
+  "zh": "停止"
+ },
+ "Ui_Save": {
+  "en": "Save",
+  "zh": "保存"
+ },
+ "Ui_SaveAs": {
+  "en": "Save As",
+  "zh": "另存为"
+ },
+ "Ui_ScrollOutput": {
+  "en": "Scroll Output",
+  "zh": "自动滚动输出"
+ },
+ "Ui_SettingsFile": {
+  "en": "Settings File",
+  "zh": "设置文件"
+ },
+ "Ui_SizeAllColumnsToFit": {
+  "en": "Size All Columns to Fit",
+  "zh": "所有列自适应宽度"
+ },
+ "Ui_SizeColumnToFit": {
+  "en": "Size Column to Fit",
+  "zh": "列宽自适应"
+ },
+ "Ui_SourceDirectory": {
+  "en": "Source Directory",
+  "zh": "源目录"
+ },
+ "Ui_Stop": {
+  "en": "Stop",
+  "zh": "停止"
+ },
+ "Ui_StopTask": {
+  "en": "Stop task",
+  "zh": "停止任务"
+ },
+ "Ui_StopTask_2": {
+  "en": "Stop Task",
+  "zh": "停止任务"
+ },
+ "Ui_SwapDirectories": {
+  "en": "Swap Directories",
+  "zh": "交换目录"
+ },
+ "Ui_SynchronizationJob": {
+  "en": "Synchronization Job",
+  "zh": "同步作业"
+ },
+ "Ui_TASKFILE": {
+  "en": "TASK FILE:",
+  "zh": "任务文件："
+ },
+ "Ui_TASKNAME": {
+  "en": "TASK NAME",
+  "zh": "任务名称"
+ },
+ "Ui_TESTRUN": {
+  "en": "TEST RUN",
+  "zh": "试运行"
+ },
+ "Ui_TaskQueue": {
+  "en": "Task Queue",
+  "zh": "任务队列"
+ },
+ "Ui_UnregisterShellExtensions": {
+  "en": "Unregister Shell Extensions",
+  "zh": "取消资源管理器右键扩展"
+ },
+ "Ui_WatchForChanges": {
+  "en": "Watch for Changes",
+  "zh": "监视更改"
+ },
+ "Ui_WithTheCopyJobAllNew": {
+  "en": "With the Copy job all new and modified files of source folder are also copied to destination folder. However files and folders which previously has been copied to the destination folder but doesn't exist anymore when the job runs, will be kept in the destination folder.",
+  "zh": "复制作业：源文件夹中所有新增和修改的文件都会复制到目标文件夹。但之前已复制到目标、而现在源中已不存在的文件和文件夹，会保留在目标文件夹中。"
+ },
+ "Ui_WithTheMoveJobMoveAll": {
+  "en": "With the Move job, move all files/folders from source location to destination location. All successfull moved files/folders are removed from the source.",
+  "zh": "移动作业：将源位置的所有文件和文件夹移动到目标位置，成功移动的文件/文件夹会从源中删除。"
+ },
+ "Ui_WithTheSynchronizationJobAllNew": {
+  "en": "With the Synchronization job all new and modified files of source folder are mirrored to destination folder. Files and folders which don't exist anymore in the source folder when the job runs will be deleted in the destination folder.",
+  "zh": "同步作业：源文件夹中所有新增和修改的文件都会镜像到目标文件夹。运行时源文件夹中已不存在的文件和文件夹，会在目标文件夹中被删除。"
+ },
+ "Ui_YourSupportIsMuchAppreciated": {
+  "en": "Your support is much appreciated.",
+  "zh": "非常感谢您的支持。"
+ }
+}

@@ -1,0 +1,1060 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype"><value>text/microsoft-resx</value></resheader>
+  <resheader name="version"><value>2.0</value></resheader>
+  <resheader name="reader"><value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <resheader name="writer"><value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <data name="Cat_CopyOptions" xml:space="preserve">
+    <value>复制选项</value>
+  </data>
+  <data name="Cat_LoggingOptions" xml:space="preserve">
+    <value>日志选项</value>
+  </data>
+  <data name="Cat_N1CommonOptions" xml:space="preserve">
+    <value>1. 常用选项</value>
+  </data>
+  <data name="Cat_N2SourceOptions" xml:space="preserve">
+    <value>2. 源选项</value>
+  </data>
+  <data name="Cat_N3DestinationOptions" xml:space="preserve">
+    <value>3. 目标选项</value>
+  </data>
+  <data name="Cat_N4CopyOptions" xml:space="preserve">
+    <value>4. 复制选项</value>
+  </data>
+  <data name="Cat_N5MonitoringOptions" xml:space="preserve">
+    <value>5. 监视选项</value>
+  </data>
+  <data name="Cat_N6SchedulingOptions" xml:space="preserve">
+    <value>6. 计划选项</value>
+  </data>
+  <data name="Cat_N7LoggingOptions" xml:space="preserve">
+    <value>7. 日志选项</value>
+  </data>
+  <data name="Dlg_ChooseBackupTasksFolder" xml:space="preserve">
+    <value>选择备份任务文件夹...</value>
+  </data>
+  <data name="Dlg_ChooseDestFolder" xml:space="preserve">
+    <value>选择目标文件夹...</value>
+  </data>
+  <data name="Dlg_ChooseSourceFolder" xml:space="preserve">
+    <value>选择源文件夹...</value>
+  </data>
+  <data name="Dlg_FilterEazyCopyFiles" xml:space="preserve">
+    <value>EazyCopy 任务文件|*{0}</value>
+  </data>
+  <data name="Log_AnalyzingRoboCopy" xml:space="preserve">
+    <value>正在分析 RoboCopy 操作...</value>
+  </data>
+  <data name="Log_ExecutingPostCommands" xml:space="preserve">
+    <value>正在执行后置命令...</value>
+  </data>
+  <data name="Log_ExecutingPreCommands" xml:space="preserve">
+    <value>正在执行前置命令...</value>
+  </data>
+  <data name="Log_OpCanceled" xml:space="preserve">
+    <value>RoboCopy 操作已取消。</value>
+  </data>
+  <data name="Log_OpCancelled" xml:space="preserve">
+    <value>RoboCopy 操作已被用户取消。</value>
+  </data>
+  <data name="Log_OpCompleted" xml:space="preserve">
+    <value>RoboCopy 操作已成功完成。</value>
+  </data>
+  <data name="Log_OpFailed" xml:space="preserve">
+    <value>RoboCopy 操作失败。</value>
+  </data>
+  <data name="Log_OpsCancelled" xml:space="preserve">
+    <value>RoboCopy 操作已被用户取消。</value>
+  </data>
+  <data name="Log_OpsCompleted" xml:space="preserve">
+    <value>RoboCopy 操作已成功完成。</value>
+  </data>
+  <data name="Log_OpsFailed" xml:space="preserve">
+    <value>RoboCopy 操作失败。</value>
+  </data>
+  <data name="Log_PerformingRoboCopy" xml:space="preserve">
+    <value>正在执行 RoboCopy 操作...</value>
+  </data>
+  <data name="Log_SkipPostCommands" xml:space="preserve">
+    <value>跳过：执行后置命令...</value>
+  </data>
+  <data name="Log_SkipPreCommands" xml:space="preserve">
+    <value>跳过：执行前置命令...</value>
+  </data>
+  <data name="Log_StartingRoboCopy" xml:space="preserve">
+    <value>开始 RoboCopy 操作...</value>
+  </data>
+  <data name="Log_StartingRoboCopyOps" xml:space="preserve">
+    <value>开始 RoboCopy 操作...</value>
+  </data>
+  <data name="Msg_AnalyzingRoboCopy" xml:space="preserve">
+    <value>正在分析 RoboCopy 操作...</value>
+  </data>
+  <data name="Msg_CloseWhileRunning" xml:space="preserve">
+    <value>文件操作正在进行中，确定要关闭程序吗？</value>
+  </data>
+  <data name="Msg_ConfirmClose" xml:space="preserve">
+    <value>确定要关闭程序吗？</value>
+  </data>
+  <data name="Msg_ConfirmDeleteTask" xml:space="preserve">
+    <value>确定要删除任务 `{0}` 吗？</value>
+  </data>
+  <data name="Msg_ConfirmRemoveOriginalFiles" xml:space="preserve">
+    <value>确定要删除原始文件吗？此操作无法撤销！</value>
+  </data>
+  <data name="Msg_ConfirmRemoveOriginalFilesFolders" xml:space="preserve">
+    <value>确定要删除原始文件和文件夹吗？此操作无法撤销！</value>
+  </data>
+  <data name="Msg_ConfirmRemoveTask" xml:space="preserve">
+    <value>确定要移除任务 `{0}` 吗？</value>
+  </data>
+  <data name="Msg_ConfirmStopOperation" xml:space="preserve">
+    <value>确定要停止当前操作吗？</value>
+  </data>
+  <data name="Msg_FailedCloneTask" xml:space="preserve">
+    <value>克隆任务 `{0}` 失败。{1}</value>
+  </data>
+  <data name="Msg_FailedDeleteTask" xml:space="preserve">
+    <value>删除任务 `{0}` 失败。{1}</value>
+  </data>
+  <data name="Msg_FailedLoadingTask" xml:space="preserve">
+    <value>加载任务 `{0}` 失败。{1}</value>
+  </data>
+  <data name="Msg_FailedRemoveTask" xml:space="preserve">
+    <value>移除任务 `{0}` 失败。{1}</value>
+  </data>
+  <data name="Msg_FailedSaving" xml:space="preserve">
+    <value>保存设置文件失败。{0}</value>
+  </data>
+  <data name="Msg_FileDoesNotExist" xml:space="preserve">
+    <value>文件 `{0}` 不存在。</value>
+  </data>
+  <data name="Msg_MissingTaskFilePath" xml:space="preserve">
+    <value>缺少任务文件路径。</value>
+  </data>
+  <data name="Msg_OperationTerminatedByShutdown" xml:space="preserve">
+    <value>操作因程序关闭而终止。</value>
+  </data>
+  <data name="Msg_SaveTo" xml:space="preserve">
+    <value>是否将更改保存到“{0}”？</value>
+  </data>
+  <data name="Msg_SaveUntitled" xml:space="preserve">
+    <value>是否保存对未命名任务的更改？</value>
+  </data>
+  <data name="Msg_TaskFileNotExist" xml:space="preserve">
+    <value>任务文件路径 '{0}' 不存在。</value>
+  </data>
+  <data name="Msg_TaskQueueFailed" xml:space="preserve">
+    <value>任务 `{0}` 加入队列失败。</value>
+  </data>
+  <data name="Msg_TaskQueued" xml:space="preserve">
+    <value>任务 `{0}` 已加入队列。</value>
+  </data>
+  <data name="Name_AddFileAttributes" xml:space="preserve">
+    <value>添加文件属性 (/A+)</value>
+  </data>
+  <data name="Name_AdditionalParams" xml:space="preserve">
+    <value>附加命令行参数</value>
+  </data>
+  <data name="Name_AppendOutputLogFilePath" xml:space="preserve">
+    <value>追加日志文件路径</value>
+  </data>
+  <data name="Name_AppendUnicodeOutputLogFilePath" xml:space="preserve">
+    <value>追加 Unicode 日志文件路径</value>
+  </data>
+  <data name="Name_AssumeFATFileTimes" xml:space="preserve">
+    <value>假定 FAT 文件时间</value>
+  </data>
+  <data name="Name_CheckRunHourPerFileBasis" xml:space="preserve">
+    <value>按文件检查运行时段</value>
+  </data>
+  <data name="Name_Comments" xml:space="preserve">
+    <value>备注</value>
+  </data>
+  <data name="Name_CompensateOneHourDSTTimeDiff" xml:space="preserve">
+    <value>补偿夏令时一小时时差</value>
+  </data>
+  <data name="Name_CopyDirFlags" xml:space="preserve">
+    <value>目录复制标志</value>
+  </data>
+  <data name="Name_CopyDirTimestamp" xml:space="preserve">
+    <value>复制目录时间戳</value>
+  </data>
+  <data name="Name_CopyFilesBackupMode" xml:space="preserve">
+    <value>备份模式复制</value>
+  </data>
+  <data name="Name_CopyFilesRestartableMode" xml:space="preserve">
+    <value>可重启模式复制</value>
+  </data>
+  <data name="Name_CopyFilesWithFileInfo" xml:space="preserve">
+    <value>复制全部文件信息</value>
+  </data>
+  <data name="Name_CopyFilesWithNoFileInfo" xml:space="preserve">
+    <value>不复制文件信息</value>
+  </data>
+  <data name="Name_CopyFilesWithSecurity" xml:space="preserve">
+    <value>复制文件安全信息</value>
+  </data>
+  <data name="Name_CopyFlags" xml:space="preserve">
+    <value>文件复制标志</value>
+  </data>
+  <data name="Name_CopyNODirInfo" xml:space="preserve">
+    <value>不复制目录信息</value>
+  </data>
+  <data name="Name_CopyNoEmptySubDirectories" xml:space="preserve">
+    <value>复制子目录（不含空目录）</value>
+  </data>
+  <data name="Name_CopyOnlyFilesWithArchiveAttributes" xml:space="preserve">
+    <value>仅复制存档属性文件</value>
+  </data>
+  <data name="Name_CopyOnlyFilesWithArchiveAttributesAndReset" xml:space="preserve">
+    <value>仅复制存档属性文件并重置</value>
+  </data>
+  <data name="Name_CopySubDirectories" xml:space="preserve">
+    <value>复制子目录</value>
+  </data>
+  <data name="Name_CopySymbolicLinks" xml:space="preserve">
+    <value>复制符号链接</value>
+  </data>
+  <data name="Name_CopyWithoutWindowsCopyOffload" xml:space="preserve">
+    <value>禁用 Windows 复制卸载</value>
+  </data>
+  <data name="Name_CreateDirTree" xml:space="preserve">
+    <value>仅创建目录树</value>
+  </data>
+  <data name="Name_CreateFATFileNames" xml:space="preserve">
+    <value>使用 8.3 短文件名</value>
+  </data>
+  <data name="Name_DelDestFileDirIfNotExistsInSource" xml:space="preserve">
+    <value>清除目标中多余文件</value>
+  </data>
+  <data name="Name_EncrptFileEFSRawMode" xml:space="preserve">
+    <value>EFS 原始模式复制</value>
+  </data>
+  <data name="Name_ExcludeChangedFiles" xml:space="preserve">
+    <value>排除已更改文件</value>
+  </data>
+  <data name="Name_ExcludeDirsWithGivenNames" xml:space="preserve">
+    <value>排除指定目录</value>
+  </data>
+  <data name="Name_ExcludeExtraFilesAndDirs" xml:space="preserve">
+    <value>排除多余文件和目录</value>
+  </data>
+  <data name="Name_ExcludeFilesBiggerThanNBytes" xml:space="preserve">
+    <value>排除大于 n 字节的文件</value>
+  </data>
+  <data name="Name_ExcludeFilesNewerThanNDays" xml:space="preserve">
+    <value>排除比 n 天更新的文件</value>
+  </data>
+  <data name="Name_ExcludeFilesOlderThanNDays" xml:space="preserve">
+    <value>排除比 n 天更旧的文件</value>
+  </data>
+  <data name="Name_ExcludeFilesSmallerThanNBytes" xml:space="preserve">
+    <value>排除小于 n 字节的文件</value>
+  </data>
+  <data name="Name_ExcludeFilesUnusedSinceNDays" xml:space="preserve">
+    <value>排除 n 天内未访问的文件</value>
+  </data>
+  <data name="Name_ExcludeFilesUsedSinceNDays" xml:space="preserve">
+    <value>排除 n 天内访问过的文件</value>
+  </data>
+  <data name="Name_ExcludeFilesWithGivenAttributes" xml:space="preserve">
+    <value>排除指定属性的文件</value>
+  </data>
+  <data name="Name_ExcludeFilesWithGivenNames" xml:space="preserve">
+    <value>排除指定名称的文件</value>
+  </data>
+  <data name="Name_ExcludeJunctionPoints" xml:space="preserve">
+    <value>排除联接点</value>
+  </data>
+  <data name="Name_ExcludeJunctionPointsForDirs" xml:space="preserve">
+    <value>目录排除联接点</value>
+  </data>
+  <data name="Name_ExcludeJunctionPointsForFiles" xml:space="preserve">
+    <value>文件排除联接点</value>
+  </data>
+  <data name="Name_ExcludeLonelyFilesAndDirs" xml:space="preserve">
+    <value>排除孤立文件和目录</value>
+  </data>
+  <data name="Name_ExcludeNewerFiles" xml:space="preserve">
+    <value>排除较新文件</value>
+  </data>
+  <data name="Name_ExcludeOlderFiles" xml:space="preserve">
+    <value>排除较旧文件</value>
+  </data>
+  <data name="Name_FallbackCopyFilesMode" xml:space="preserve">
+    <value>回退复制模式</value>
+  </data>
+  <data name="Name_Files" xml:space="preserve">
+    <value>文件</value>
+  </data>
+  <data name="Name_FixFileSecurityOnFiles" xml:space="preserve">
+    <value>修复所有文件安全信息</value>
+  </data>
+  <data name="Name_FixFileTimeOnFiles" xml:space="preserve">
+    <value>修复所有文件时间</value>
+  </data>
+  <data name="Name_IncludeFilesWithGivenAttributes" xml:space="preserve">
+    <value>包含指定属性的文件</value>
+  </data>
+  <data name="Name_IncludeFullPathName" xml:space="preserve">
+    <value>输出完整路径</value>
+  </data>
+  <data name="Name_IncludeSameFiles" xml:space="preserve">
+    <value>包含相同文件</value>
+  </data>
+  <data name="Name_IncludeSourceFileTimestamp" xml:space="preserve">
+    <value>输出源文件时间戳</value>
+  </data>
+  <data name="Name_IncludeTweakedFiles" xml:space="preserve">
+    <value>包含已调整文件</value>
+  </data>
+  <data name="Name_InterPacketGapInMS" xml:space="preserve">
+    <value>包间隔（毫秒）</value>
+  </data>
+  <data name="Name_ListOnly" xml:space="preserve">
+    <value>仅列出（不复制）</value>
+  </data>
+  <data name="Name_MirrorDirTree" xml:space="preserve">
+    <value>镜像目录树</value>
+  </data>
+  <data name="Name_MoveFiles" xml:space="preserve">
+    <value>移动文件</value>
+  </data>
+  <data name="Name_MoveFilesAndDirectories" xml:space="preserve">
+    <value>移动文件和目录</value>
+  </data>
+  <data name="Name_MoveFilesNDirs" xml:space="preserve">
+    <value>移动文件及目录（旧）</value>
+  </data>
+  <data name="Name_MultithreadCopy" xml:space="preserve">
+    <value>多线程复制</value>
+  </data>
+  <data name="Name_NoDirListLog" xml:space="preserve">
+    <value>不记录目录列表</value>
+  </data>
+  <data name="Name_NoFileClassLog" xml:space="preserve">
+    <value>不记录文件类别</value>
+  </data>
+  <data name="Name_NoFileNameLog" xml:space="preserve">
+    <value>不记录文件名</value>
+  </data>
+  <data name="Name_NoFileSizeLog" xml:space="preserve">
+    <value>不记录文件大小</value>
+  </data>
+  <data name="Name_NoJobHeader" xml:space="preserve">
+    <value>无作业标头</value>
+  </data>
+  <data name="Name_NoJobSummary" xml:space="preserve">
+    <value>无作业摘要</value>
+  </data>
+  <data name="Name_NoOfRetries" xml:space="preserve">
+    <value>重试次数</value>
+  </data>
+  <data name="Name_NoProgress" xml:space="preserve">
+    <value>不显示进度</value>
+  </data>
+  <data name="Name_OnlyCopyNLevels" xml:space="preserve">
+    <value>仅复制前 n 层目录</value>
+  </data>
+  <data name="Name_OutputLogFilePath" xml:space="preserve">
+    <value>日志文件路径</value>
+  </data>
+  <data name="Name_OverrideModifiedFiles" xml:space="preserve">
+    <value>覆盖已修改文件</value>
+  </data>
+  <data name="Name_Postcommands" xml:space="preserve">
+    <value>后置命令</value>
+  </data>
+  <data name="Name_PreCommands" xml:space="preserve">
+    <value>前置命令</value>
+  </data>
+  <data name="Name_PrintByteSizes" xml:space="preserve">
+    <value>以字节显示大小</value>
+  </data>
+  <data name="Name_RemoveFileAttributes" xml:space="preserve">
+    <value>移除文件属性 (/A-)</value>
+  </data>
+  <data name="Name_ReportExtraFiles" xml:space="preserve">
+    <value>报告多余文件</value>
+  </data>
+  <data name="Name_RoboCopyFilePath" xml:space="preserve">
+    <value>RoboCopy 路径</value>
+  </data>
+  <data name="Name_RunAgainWithChangesSeenInMin" xml:space="preserve">
+    <value>变更后 m 分钟重跑</value>
+  </data>
+  <data name="Name_RunAgainWithNoChangesSeen" xml:space="preserve">
+    <value>监视源并在变更后重跑</value>
+  </data>
+  <data name="Name_RunHourEndTime" xml:space="preserve">
+    <value>运行时段结束时间</value>
+  </data>
+  <data name="Name_RunHourStartTime" xml:space="preserve">
+    <value>运行时段开始时间</value>
+  </data>
+  <data name="Name_SaveRetrySettingsToRegistry" xml:space="preserve">
+    <value>重试设置保存到注册表</value>
+  </data>
+  <data name="Name_ShowDebugVolumeInfo" xml:space="preserve">
+    <value>显示卷调试信息</value>
+  </data>
+  <data name="Name_ShowEstTimeOfArrival" xml:space="preserve">
+    <value>显示预计完成时间</value>
+  </data>
+  <data name="Name_TurnOffLongPath" xml:space="preserve">
+    <value>关闭长路径支持</value>
+  </data>
+  <data name="Name_UnbufferredIOCopy" xml:space="preserve">
+    <value>无缓冲 I/O 复制</value>
+  </data>
+  <data name="Name_Unicode" xml:space="preserve">
+    <value>Unicode 输出</value>
+  </data>
+  <data name="Name_UnicodeOutputLogFilePath" xml:space="preserve">
+    <value>Unicode 日志文件路径</value>
+  </data>
+  <data name="Name_VerboseOutput" xml:space="preserve">
+    <value>详细输出</value>
+  </data>
+  <data name="Name_WaitForSharenames" xml:space="preserve">
+    <value>等待共享名可用</value>
+  </data>
+  <data name="Name_WaitTimeBetweenRetries" xml:space="preserve">
+    <value>重试间隔时间</value>
+  </data>
+  <data name="Opt_AddTheGivenAttributesToCopied" xml:space="preserve">
+    <value>为已复制的文件添加指定属性。 (/A+:[RASHCNET])。</value>
+  </data>
+  <data name="Opt_AdditionalCommandLineParameters" xml:space="preserve">
+    <value>附加命令行参数（可选）。</value>
+  </data>
+  <data name="Opt_AssumeFATFileTimes" xml:space="preserve">
+    <value>假定 FAT 文件时间（2 秒精度）。 (/FFT)。</value>
+  </data>
+  <data name="Opt_COPYNODirectoryInfo" xml:space="preserve">
+    <value>不复制目录信息（默认执行 /DCOPY:DA）。 (/NODCOPY)。</value>
+  </data>
+  <data name="Opt_CheckRunHoursOnAPer" xml:space="preserve">
+    <value>按单个文件（而非每轮）检查运行时段。 (/PF)。</value>
+  </data>
+  <data name="Opt_CompensateForOneHourDSTTime" xml:space="preserve">
+    <value>补偿一小时的夏令时时间差。 (/DST)。</value>
+  </data>
+  <data name="Opt_CopyAllEncryptedFilesInEFS" xml:space="preserve">
+    <value>以 EFS RAW 模式复制所有加密文件。 (/EFSRAW)。</value>
+  </data>
+  <data name="Opt_CopyAllFileInfo" xml:space="preserve">
+    <value>复制全部文件信息（等效于 /COPY:DATSOU）。 (/COPYALL)。</value>
+  </data>
+  <data name="Opt_CopyDirectoryTimestamps" xml:space="preserve">
+    <value>复制目录时间戳。 (/DCOPY:T)。</value>
+  </data>
+  <data name="Opt_CopyFilesInBackupMode" xml:space="preserve">
+    <value>以备份模式复制文件。 (/B)。</value>
+  </data>
+  <data name="Opt_CopyFilesInRestartableMode" xml:space="preserve">
+    <value>以可重启模式复制文件。 (/Z)。</value>
+  </data>
+  <data name="Opt_CopyFilesWithSecurity" xml:space="preserve">
+    <value>复制文件安全信息（等效于 /COPY:DATS）。 (/SEC)。</value>
+  </data>
+  <data name="Opt_CopyFilesWithoutUsingTheWindows" xml:space="preserve">
+    <value>复制文件时不使用 Windows 复制卸载机制。 (/NOOFFLOAD)。</value>
+  </data>
+  <data name="Opt_CopyNoFileInfo" xml:space="preserve">
+    <value>不复制文件信息（配合 /PURGE 使用）。 (/NOCOPY)。</value>
+  </data>
+  <data name="Opt_CopyOnlyFilesWithTheArchive" xml:space="preserve">
+    <value>仅复制具有存档属性的文件。 (/A)。</value>
+  </data>
+  <data name="Opt_CopyOnlyFilesWithTheArchive_2" xml:space="preserve">
+    <value>仅复制具有存档属性的文件并重置存档属性。 (/M)。</value>
+  </data>
+  <data name="Opt_CopySubdirectoriesButNotEmptyOnes" xml:space="preserve">
+    <value>复制子目录，但不含空目录。 (/S)。</value>
+  </data>
+  <data name="Opt_CopySubdirectoriesIncludingEmptyOnes" xml:space="preserve">
+    <value>复制子目录，包括空目录。 (/E)。</value>
+  </data>
+  <data name="Opt_CopySymbolicLinksVersusTheTarget" xml:space="preserve">
+    <value>复制符号链接本身，而非其目标。 (/SL)。</value>
+  </data>
+  <data name="Opt_CopyUsingUnbufferedIO" xml:space="preserve">
+    <value>使用无缓冲 I/O 复制（推荐用于大文件）。 (/J)</value>
+  </data>
+  <data name="Opt_CreateDestinationFilesUsing83" xml:space="preserve">
+    <value>仅使用 8.3 FAT 短文件名创建目标文件。 (/FAT)。</value>
+  </data>
+  <data name="Opt_CreateDirectoryTreeAndZeroLength" xml:space="preserve">
+    <value>仅创建目录树和零长度文件。 (/CREATE)。</value>
+  </data>
+  <data name="Opt_DeleteDestFilesDirsThatNo" xml:space="preserve">
+    <value>删除目标中已不存在于源中的文件和目录。 (/PURGE)。</value>
+  </data>
+  <data name="Opt_DisplayTheStatusOutputAsUnicode" xml:space="preserve">
+    <value>以 Unicode 文本显示状态输出。 (/UNICODE)。</value>
+  </data>
+  <data name="Opt_DoMultiThreadedCopiesWithN" xml:space="preserve">
+    <value>使用 n 个线程进行多线程复制（默认 8）。n 必须在 1 到 128 之间。此选项与 /IPG 和 /EFSRAW 不兼容。使用 /LOG 重定向输出可获得更好性能。 (/MT[:n])。</value>
+  </data>
+  <data name="Opt_EXcludeChangedFiles" xml:space="preserve">
+    <value>排除已更改的文件。 (/XC)。</value>
+  </data>
+  <data name="Opt_EXcludeDirectoriesMatchingGivenNamesPaths" xml:space="preserve">
+    <value>排除与给定名称/路径匹配的目录。多个名称用 ; 分隔。 (/XD)。</value>
+  </data>
+  <data name="Opt_EXcludeEXtraFilesAndDirectories" xml:space="preserve">
+    <value>排除多余的文件和目录。 (/XX)。</value>
+  </data>
+  <data name="Opt_EXcludeFilesMatchingGivenNamesPaths" xml:space="preserve">
+    <value>排除与给定名称/路径/通配符匹配的文件。多个名称用 ; 分隔。 (/XF)。</value>
+  </data>
+  <data name="Opt_EXcludeFilesWithAnyOfThe" xml:space="preserve">
+    <value>排除设置了任一指定属性的文件。 (/XA:[RASHCNETO])。</value>
+  </data>
+  <data name="Opt_EXcludeJunctionPointsAndSymbolicLinks" xml:space="preserve">
+    <value>排除联接点和符号链接（默认通常包含它们）。 (/XJ)。</value>
+  </data>
+  <data name="Opt_EXcludeJunctionPointsAndSymbolicLinks_2" xml:space="preserve">
+    <value>为源目录排除联接点和符号链接。 (/XJD)。</value>
+  </data>
+  <data name="Opt_EXcludeLonelyFilesAndDirectories" xml:space="preserve">
+    <value>排除孤立文件和目录。 (/XL)。</value>
+  </data>
+  <data name="Opt_EXcludeNewerFiles" xml:space="preserve">
+    <value>排除较新的文件。 (/XN)。</value>
+  </data>
+  <data name="Opt_EXcludeOlderFiles" xml:space="preserve">
+    <value>排除较旧的文件。 (/XO)。</value>
+  </data>
+  <data name="Opt_EXcludeSymbolicLinksForSourceFiles" xml:space="preserve">
+    <value>为源文件排除符号链接。 (/XJF)。</value>
+  </data>
+  <data name="Opt_FileToCopy" xml:space="preserve">
+    <value>要复制的文件（名称/通配符，默认为 &quot;*.*&quot;）。</value>
+  </data>
+  <data name="Opt_FixFileSecurityOnAllFiles" xml:space="preserve">
+    <value>修复所有文件的安全信息，包括已跳过的文件。 (/SECFIX)。</value>
+  </data>
+  <data name="Opt_FixFileTimesOnAllFiles" xml:space="preserve">
+    <value>修复所有文件的时间，包括已跳过的文件。 (/TIMFIX)。</value>
+  </data>
+  <data name="Opt_IncludeFullPathnameOfFilesIn" xml:space="preserve">
+    <value>在输出中包含文件的完整路径名。 (/FP)。</value>
+  </data>
+  <data name="Opt_IncludeModifiedFilesOtherwiseTheSame" xml:space="preserve">
+    <value>包含已修改的文件（更改时间不同）。这些文件默认不复制。 (/IM)。</value>
+  </data>
+  <data name="Opt_IncludeOnlyFilesWithAnyOf" xml:space="preserve">
+    <value>仅包含设置了任一指定属性的文件。 (/IA:[RASHCNETO])。</value>
+  </data>
+  <data name="Opt_IncludeSameFilesOverwriteFilesEven" xml:space="preserve">
+    <value>包含相同的文件，即使文件内容相同也覆盖。 (/IS)。</value>
+  </data>
+  <data name="Opt_IncludeSourceFileTimestampsInThe" xml:space="preserve">
+    <value>在输出中包含源文件时间戳。 (/TS)。</value>
+  </data>
+  <data name="Opt_IncludeTweakedFiles" xml:space="preserve">
+    <value>包含已调整（时间戳被修改）的文件。 (/IT)。</value>
+  </data>
+  <data name="Opt_InterPacketGapToFreeBandwidth" xml:space="preserve">
+    <value>包间隔（毫秒），用于在慢速链路上释放带宽。 (/IPG:n)。</value>
+  </data>
+  <data name="Opt_ListOnlyDonTCopyTimestamp" xml:space="preserve">
+    <value>仅列出——不复制、不写入时间戳、不删除任何文件。 (/L)。</value>
+  </data>
+  <data name="Opt_MAXimumFileAGEExcludeFilesOlder" xml:space="preserve">
+    <value>最大文件年龄——排除超过 n 天/日期的文件。 (/MAXAGE:n)。</value>
+  </data>
+  <data name="Opt_MAXimumFileSizeExcludeFilesBigger" xml:space="preserve">
+    <value>最大文件大小——排除大于 n 字节的文件。 (/MAX:n)。</value>
+  </data>
+  <data name="Opt_MAXimumLastAccessDateExcludeFiles" xml:space="preserve">
+    <value>最大最后访问日期——排除自 n 以来未使用的文件。 (/MAXLAD:n)。</value>
+  </data>
+  <data name="Opt_MINimumFileAGEExcludeFilesNewer" xml:space="preserve">
+    <value>最小文件年龄——排除新于 n 天/日期的文件。 (/MINAGE:n)。</value>
+  </data>
+  <data name="Opt_MINimumFileSizeExcludeFilesSmaller" xml:space="preserve">
+    <value>最小文件大小——排除小于 n 字节的文件。 (/MIN:n)。</value>
+  </data>
+  <data name="Opt_MINimumLastAccessDateExcludeFiles" xml:space="preserve">
+    <value>最小最后访问日期——排除自 n 以来使用过的文件（n &lt; 1900 时按天数计，否则为 YYYYMMDD 日期）。 (/MINLAD:n)。</value>
+  </data>
+  <data name="Opt_MirrorADirectoryTree" xml:space="preserve">
+    <value>镜像目录树（等效于 /E 加 /PURGE）。 (/MIR)。</value>
+  </data>
+  <data name="Opt_MonitorSourceRunAgainInM" xml:space="preserve">
+    <value>监视源；若发生变化，在 m 分钟后再次运行。 (/MOT:m)。</value>
+  </data>
+  <data name="Opt_MonitorSourceRunAgainWhenMore" xml:space="preserve">
+    <value>监视源；当检测到超过 n 处更改时再次运行。 (/MON:n)。</value>
+  </data>
+  <data name="Opt_MoveFiles" xml:space="preserve">
+    <value>移动文件（复制后从源删除）。 (/MOV)。</value>
+  </data>
+  <data name="Opt_MoveFilesAndDirs" xml:space="preserve">
+    <value>移动文件和目录（复制后从源删除）。 (/MOV 或 /MOVE)。</value>
+  </data>
+  <data name="Opt_MoveFilesAndDirs_2" xml:space="preserve">
+    <value>移动文件和目录（复制后从源删除）。 (/MOVE)。</value>
+  </data>
+  <data name="Opt_NoClassDonTLogFile" xml:space="preserve">
+    <value>不记录文件类别。 (/NC)。</value>
+  </data>
+  <data name="Opt_NoDirectoryListDonTLog" xml:space="preserve">
+    <value>不记录目录列表——隐藏目录列表输出，同时输出完整文件路径以便定位问题文件。 (/NDL)。</value>
+  </data>
+  <data name="Opt_NoFileListDonTLog" xml:space="preserve">
+    <value>不记录文件名——隐藏文件列表，但失败项仍会记录。被删除或本应删除（若未使用 /L）的文件始终记录。 (/NFL)。</value>
+  </data>
+  <data name="Opt_NoJobHeader" xml:space="preserve">
+    <value>不显示作业标头。 (/NJH)。</value>
+  </data>
+  <data name="Opt_NoJobSummary" xml:space="preserve">
+    <value>不显示作业摘要。 (/NJS)。</value>
+  </data>
+  <data name="Opt_NoProgressDonTDisplayPercentage" xml:space="preserve">
+    <value>不显示进度百分比，抑制进度信息输出。输出重定向到文件时很有用。 (/NP)。</value>
+  </data>
+  <data name="Opt_NoSizeDonTLogFile" xml:space="preserve">
+    <value>不记录文件大小。 (/NS)。</value>
+  </data>
+  <data name="Opt_NumberOfRetriesOnFailedCopies" xml:space="preserve">
+    <value>复制失败时的重试次数，默认 100 万次。 (/R:n)。</value>
+  </data>
+  <data name="Opt_OnlyCopyTheTopNLevels" xml:space="preserve">
+    <value>仅复制源目录树的前 n 层，0 表示全部层级。 (/LEV:n)。</value>
+  </data>
+  <data name="Opt_OutputStatusToLOGFile" xml:space="preserve">
+    <value>将状态输出到日志文件（覆盖已有日志）。 (/LOG:file)。</value>
+  </data>
+  <data name="Opt_OutputStatusToLOGFileAs" xml:space="preserve">
+    <value>以 Unicode 格式将状态输出到日志文件（覆盖已有日志）。 (/UNILOG:file)。</value>
+  </data>
+  <data name="Opt_OutputStatusToLOGFileAs_2" xml:space="preserve">
+    <value>以 Unicode 格式将状态输出到日志文件（追加到已有日志）。 (/UNILOG+:file)。</value>
+  </data>
+  <data name="Opt_OutputStatusToLOGFile_2" xml:space="preserve">
+    <value>将状态输出到日志文件（追加到已有日志）。 (/LOG+:file)。</value>
+  </data>
+  <data name="Opt_OutputToConsoleWindowAsWell" xml:space="preserve">
+    <value>除日志文件外，同时输出到控制台窗口。 (/TEE)。</value>
+  </data>
+  <data name="Opt_PrintSizesAsBytes" xml:space="preserve">
+    <value>以字节为单位显示大小。 (/BYTES)。</value>
+  </data>
+  <data name="Opt_ProduceVerboseOutputShowingSkippedFiles" xml:space="preserve">
+    <value>输出详细日志，显示被跳过的文件。 (/V)。</value>
+  </data>
+  <data name="Opt_RemoveTheGivenAttributesFromCopied" xml:space="preserve">
+    <value>从已复制的文件中移除指定属性。 (/A-:[RASHCNET])。</value>
+  </data>
+  <data name="Opt_ReportAllEXtraFilesNotJust" xml:space="preserve">
+    <value>报告所有多余文件，而不仅是被选中的文件。 (/X)。</value>
+  </data>
+  <data name="Opt_RoboCopyFilePath" xml:space="preserve">
+    <value>RoboCopy 可执行文件路径。</value>
+  </data>
+  <data name="Opt_RunHoursEndTimeWhenNewCopies" xml:space="preserve">
+    <value>运行时段结束时间——超过此时间不再开始新的复制。 (/RH:hhmm-hhmm)。</value>
+  </data>
+  <data name="Opt_RunHoursStartTimeWhenNewCopies" xml:space="preserve">
+    <value>运行时段开始时间——仅在此时间之后开始新的复制。 (/RH:hhmm-hhmm)。</value>
+  </data>
+  <data name="Opt_SaveRNAndWN" xml:space="preserve">
+    <value>将 /R:n 和 /W:n 保存到注册表作为默认设置。 (/REG)。</value>
+  </data>
+  <data name="Opt_ShortDescriptionOfBackupTask" xml:space="preserve">
+    <value>备份任务的简短说明。</value>
+  </data>
+  <data name="Opt_ShowDebugVolumeInformation" xml:space="preserve">
+    <value>显示卷的调试信息。 (/DEBUG)。</value>
+  </data>
+  <data name="Opt_ShowEstimatedTimeOfArrivalOf" xml:space="preserve">
+    <value>显示已复制文件的预计完成时间。 (/ETA)。</value>
+  </data>
+  <data name="Opt_SpecifyMSDOSCommandsToRun" xml:space="preserve">
+    <value>指定在 robocopy 操作前运行的 MS-DOS 命令，用 ; 分隔（可选）。</value>
+  </data>
+  <data name="Opt_SpecifyMSDOSCommandsToRun_2" xml:space="preserve">
+    <value>指定在 robocopy 操作后运行的 MS-DOS 命令，用 ; 分隔（可选）。</value>
+  </data>
+  <data name="Opt_TurnOffVeryLongPathSupport" xml:space="preserve">
+    <value>关闭超长路径（&gt;256 字符）支持。 (/256)。</value>
+  </data>
+  <data name="Opt_UseRestartableModeIfAccessDenied" xml:space="preserve">
+    <value>使用可重启模式；若访问被拒绝则使用备份模式。 (/ZB)。</value>
+  </data>
+  <data name="Opt_WaitForSharenamesToBeDefined" xml:space="preserve">
+    <value>等待共享名可用（重试错误 67）。 (/TBD)。</value>
+  </data>
+  <data name="Opt_WaitTimeBetweenRetriesDefaultIs" xml:space="preserve">
+    <value>重试之间的等待时间，默认 30 秒。 (/W:n)。</value>
+  </data>
+  <data name="Opt_WhatToCopyForFiles" xml:space="preserve">
+    <value>文件复制内容（默认 /COPY:DAT）。（标志：D=数据，A=属性，T=时间戳，S=安全=NTFS ACL，O=所有者信息，U=审核信息）。 (/COPY:flags)。</value>
+  </data>
+  <data name="Opt_WhatToCopyInDirectories" xml:space="preserve">
+    <value>目录复制内容（默认 /DCOPY:DA）。（标志：D=数据，A=属性，T=时间戳，X=跳过备用数据流）。 (/DCOPY:flags)。</value>
+  </data>
+  <data name="Prompt_DeleteOriginals" xml:space="preserve">
+    <value>复制到新位置后，是否删除原始文件？</value>
+  </data>
+  <data name="Prompt_DeleteOriginalsFolders" xml:space="preserve">
+    <value>复制到新位置后，是否删除原始文件和文件夹？</value>
+  </data>
+  <data name="Status_CopiedProgress" xml:space="preserve">
+    <value>已复制 {0:N0} / {1:N0} 个文件；已复制 {2} / {3}</value>
+  </data>
+  <data name="Status_MovedProgress" xml:space="preserve">
+    <value>已移动 {0:N0} / {1:N0} 个文件；已移动 {2} / {3}</value>
+  </data>
+  <data name="Tooltip_BackupTasksDirectory" xml:space="preserve">
+    <value>备份任务目录。</value>
+  </data>
+  <data name="Tooltip_DirectoryNotExists" xml:space="preserve">
+    <value>目录不存在。</value>
+  </data>
+  <data name="Tooltip_GridHiddenWhileRunning" xml:space="preserve">
+    <value>任务运行时将隐藏此区域。</value>
+  </data>
+  <data name="Tooltip_SourceDirectory" xml:space="preserve">
+    <value>源目录。</value>
+  </data>
+  <data name="Tray_LaunchNewInstance" xml:space="preserve">
+    <value>启动新实例</value>
+  </data>
+  <data name="Tray_RegisterShellExtensions" xml:space="preserve">
+    <value>注册资源管理器右键扩展</value>
+  </data>
+  <data name="Tray_RunAsAdministrator" xml:space="preserve">
+    <value>以管理员身份运行</value>
+  </data>
+  <data name="Tray_Running" xml:space="preserve">
+    <value>{0} 正在运行...</value>
+  </data>
+  <data name="Tray_UnregisterShellExtensions" xml:space="preserve">
+    <value>取消资源管理器右键扩展</value>
+  </data>
+  <data name="Ui_Action" xml:space="preserve">
+    <value>操作</value>
+  </data>
+  <data name="Ui_AddEditShortBackupTaskComments" xml:space="preserve">
+    <value>添加/编辑备份任务备注...</value>
+  </data>
+  <data name="Ui_AddEditTaskDescription" xml:space="preserve">
+    <value>添加/编辑任务说明</value>
+  </data>
+  <data name="Ui_AlwaysOnTop" xml:space="preserve">
+    <value>窗口置顶</value>
+  </data>
+  <data name="Ui_ApplicationCommands" xml:space="preserve">
+    <value>应用菜单</value>
+  </data>
+  <data name="Ui_BackupTasks" xml:space="preserve">
+    <value>备份任务</value>
+  </data>
+  <data name="Ui_BackupTasksDirectory" xml:space="preserve">
+    <value>备份任务目录</value>
+  </data>
+  <data name="Ui_CHOOSEFOLDERS" xml:space="preserve">
+    <value>选择文件夹</value>
+  </data>
+  <data name="Ui_CLONE" xml:space="preserve">
+    <value>克隆</value>
+  </data>
+  <data name="Ui_ChooseBackupTasksDirectory" xml:space="preserve">
+    <value>选择备份任务目录...</value>
+  </data>
+  <data name="Ui_ChooseDestinationDirectory" xml:space="preserve">
+    <value>选择目标目录...</value>
+  </data>
+  <data name="Ui_ChooseSourceDirectory" xml:space="preserve">
+    <value>选择源目录...</value>
+  </data>
+  <data name="Ui_ClearOutput" xml:space="preserve">
+    <value>清空输出</value>
+  </data>
+  <data name="Ui_CloneOptions" xml:space="preserve">
+    <value>克隆选项</value>
+  </data>
+  <data name="Ui_CloneTask" xml:space="preserve">
+    <value>克隆任务</value>
+  </data>
+  <data name="Ui_CloneTask_2" xml:space="preserve">
+    <value>克隆任务</value>
+  </data>
+  <data name="Ui_ConfirmOnDeleteTask" xml:space="preserve">
+    <value>删除任务时确认</value>
+  </data>
+  <data name="Ui_ControlPanel" xml:space="preserve">
+    <value>控制面板</value>
+  </data>
+  <data name="Ui_CopyJob" xml:space="preserve">
+    <value>复制作业</value>
+  </data>
+  <data name="Ui_DATECREATED_Hdr" xml:space="preserve">
+    <value>创建日期</value>
+  </data>
+  <data name="Ui_DATEMODIFIED_Hdr" xml:space="preserve">
+    <value>修改日期</value>
+  </data>
+  <data name="Ui_DELETE" xml:space="preserve">
+    <value>删除</value>
+  </data>
+  <data name="Ui_DateCreated" xml:space="preserve">
+    <value>创建日期</value>
+  </data>
+  <data name="Ui_DateModified" xml:space="preserve">
+    <value>修改日期</value>
+  </data>
+  <data name="Ui_DeleteTask" xml:space="preserve">
+    <value>删除任务</value>
+  </data>
+  <data name="Ui_DeleteTask_2" xml:space="preserve">
+    <value>删除任务</value>
+  </data>
+  <data name="Ui_DestinationDirectory" xml:space="preserve">
+    <value>目标目录。</value>
+  </data>
+  <data name="Ui_DestinationDirectory_2" xml:space="preserve">
+    <value>目标目录</value>
+  </data>
+  <data name="Ui_Donate" xml:space="preserve">
+    <value>捐赠</value>
+  </data>
+  <data name="Ui_ENDTIME" xml:space="preserve">
+    <value>结束时间</value>
+  </data>
+  <data name="Ui_ERRORMSG" xml:space="preserve">
+    <value>错误信息</value>
+  </data>
+  <data name="Ui_EmptyJob" xml:space="preserve">
+    <value>空作业</value>
+  </data>
+  <data name="Ui_EnableDarkTheme" xml:space="preserve">
+    <value>启用深色主题</value>
+  </data>
+  <data name="Ui_File" xml:space="preserve">
+    <value>文件</value>
+  </data>
+  <data name="Ui_FindBackupTaskDirectoryInFile" xml:space="preserve">
+    <value>在资源管理器中打开备份任务目录</value>
+  </data>
+  <data name="Ui_Help" xml:space="preserve">
+    <value>帮助</value>
+  </data>
+  <data name="Ui_Home" xml:space="preserve">
+    <value>主页</value>
+  </data>
+  <data name="Ui_ID" xml:space="preserve">
+    <value>编号</value>
+  </data>
+  <data name="Ui_KeepDateCreated" xml:space="preserve">
+    <value>保留创建日期</value>
+  </data>
+  <data name="Ui_KeepDateModified" xml:space="preserve">
+    <value>保留修改日期</value>
+  </data>
+  <data name="Ui_Language" xml:space="preserve">
+    <value>语言</value>
+  </data>
+  <data name="Ui_LaunchNewInstance" xml:space="preserve">
+    <value>启动新实例</value>
+  </data>
+  <data name="Ui_MOVE" xml:space="preserve">
+    <value>移动</value>
+  </data>
+  <data name="Ui_MOVEDOWN" xml:space="preserve">
+    <value>下移</value>
+  </data>
+  <data name="Ui_MOVEUP" xml:space="preserve">
+    <value>上移</value>
+  </data>
+  <data name="Ui_MoveDownTask" xml:space="preserve">
+    <value>下移任务</value>
+  </data>
+  <data name="Ui_MoveDownTask_2" xml:space="preserve">
+    <value>下移任务</value>
+  </data>
+  <data name="Ui_MoveFilesAndFolders" xml:space="preserve">
+    <value>移动文件和文件夹</value>
+  </data>
+  <data name="Ui_MoveJob" xml:space="preserve">
+    <value>移动作业</value>
+  </data>
+  <data name="Ui_MoveUpTask" xml:space="preserve">
+    <value>上移任务</value>
+  </data>
+  <data name="Ui_MoveUpTask_2" xml:space="preserve">
+    <value>上移任务</value>
+  </data>
+  <data name="Ui_New" xml:space="preserve">
+    <value>新建</value>
+  </data>
+  <data name="Ui_OPENLOGFILE_Btn" xml:space="preserve">
+    <value>打开日志文件</value>
+  </data>
+  <data name="Ui_OPENLOGFOLDER" xml:space="preserve">
+    <value>打开日志目录</value>
+  </data>
+  <data name="Ui_OUTPUT" xml:space="preserve">
+    <value>输出</value>
+  </data>
+  <data name="Ui_Open" xml:space="preserve">
+    <value>打开</value>
+  </data>
+  <data name="Ui_OpenLogFile" xml:space="preserve">
+    <value>打开日志文件</value>
+  </data>
+  <data name="Ui_OpenTaskLogFile" xml:space="preserve">
+    <value>打开任务日志文件</value>
+  </data>
+  <data name="Ui_OpenTaskLogFolder" xml:space="preserve">
+    <value>打开任务日志目录</value>
+  </data>
+  <data name="Ui_QUEUE" xml:space="preserve">
+    <value>加入队列</value>
+  </data>
+  <data name="Ui_QUEUETIME" xml:space="preserve">
+    <value>排队时间</value>
+  </data>
+  <data name="Ui_QueueTask" xml:space="preserve">
+    <value>加入队列</value>
+  </data>
+  <data name="Ui_QueueTask_2" xml:space="preserve">
+    <value>加入队列</value>
+  </data>
+  <data name="Ui_REMOVE" xml:space="preserve">
+    <value>移除</value>
+  </data>
+  <data name="Ui_ROBOCOPYCOMMAND" xml:space="preserve">
+    <value>ROBOCOPY 命令</value>
+  </data>
+  <data name="Ui_ROBOCOPYPROGRESS" xml:space="preserve">
+    <value>ROBOCOPY 进度</value>
+  </data>
+  <data name="Ui_Ready" xml:space="preserve">
+    <value>就绪</value>
+  </data>
+  <data name="Ui_RegisterShellExtensions" xml:space="preserve">
+    <value>注册资源管理器右键扩展</value>
+  </data>
+  <data name="Ui_ReloadBackupTasks" xml:space="preserve">
+    <value>重新加载备份任务...</value>
+  </data>
+  <data name="Ui_RememberWindowsPositionSize" xml:space="preserve">
+    <value>记住窗口位置和大小。</value>
+  </data>
+  <data name="Ui_RemoveTask" xml:space="preserve">
+    <value>移除任务</value>
+  </data>
+  <data name="Ui_RemoveTask_2" xml:space="preserve">
+    <value>移除任务</value>
+  </data>
+  <data name="Ui_Reset" xml:space="preserve">
+    <value>重置</value>
+  </data>
+  <data name="Ui_RoboCopyOfficalHelp" xml:space="preserve">
+    <value>RoboCopy 官方帮助</value>
+  </data>
+  <data name="Ui_RoboCopyOptions" xml:space="preserve">
+    <value>RoboCopy 选项</value>
+  </data>
+  <data name="Ui_RobocopyProgressDisabled" xml:space="preserve">
+    <value>已禁用 RoboCopy 进度显示。</value>
+  </data>
+  <data name="Ui_Run" xml:space="preserve">
+    <value>运行</value>
+  </data>
+  <data name="Ui_RunAsAdministrator" xml:space="preserve">
+    <value>以管理员身份运行</value>
+  </data>
+  <data name="Ui_RunAtSystemsStartup" xml:space="preserve">
+    <value>开机自动启动</value>
+  </data>
+  <data name="Ui_SHOWLINENUMBERS" xml:space="preserve">
+    <value>显示行号</value>
+  </data>
+  <data name="Ui_SHOWPROGRESS" xml:space="preserve">
+    <value>显示进度</value>
+  </data>
+  <data name="Ui_STARTTIME" xml:space="preserve">
+    <value>开始时间</value>
+  </data>
+  <data name="Ui_STATUS" xml:space="preserve">
+    <value>状态</value>
+  </data>
+  <data name="Ui_STOP_Btn" xml:space="preserve">
+    <value>停止</value>
+  </data>
+  <data name="Ui_Save" xml:space="preserve">
+    <value>保存</value>
+  </data>
+  <data name="Ui_SaveAs" xml:space="preserve">
+    <value>另存为</value>
+  </data>
+  <data name="Ui_ScrollOutput" xml:space="preserve">
+    <value>自动滚动输出</value>
+  </data>
+  <data name="Ui_SettingsFile" xml:space="preserve">
+    <value>设置文件</value>
+  </data>
+  <data name="Ui_SizeAllColumnsToFit" xml:space="preserve">
+    <value>所有列自适应宽度</value>
+  </data>
+  <data name="Ui_SizeColumnToFit" xml:space="preserve">
+    <value>列宽自适应</value>
+  </data>
+  <data name="Ui_SourceDirectory" xml:space="preserve">
+    <value>源目录</value>
+  </data>
+  <data name="Ui_Stop" xml:space="preserve">
+    <value>停止</value>
+  </data>
+  <data name="Ui_StopTask" xml:space="preserve">
+    <value>停止任务</value>
+  </data>
+  <data name="Ui_StopTask_2" xml:space="preserve">
+    <value>停止任务</value>
+  </data>
+  <data name="Ui_SwapDirectories" xml:space="preserve">
+    <value>交换目录</value>
+  </data>
+  <data name="Ui_SynchronizationJob" xml:space="preserve">
+    <value>同步作业</value>
+  </data>
+  <data name="Ui_TASKFILE" xml:space="preserve">
+    <value>任务文件：</value>
+  </data>
+  <data name="Ui_TASKNAME" xml:space="preserve">
+    <value>任务名称</value>
+  </data>
+  <data name="Ui_TESTRUN" xml:space="preserve">
+    <value>试运行</value>
+  </data>
+  <data name="Ui_TaskQueue" xml:space="preserve">
+    <value>任务队列</value>
+  </data>
+  <data name="Ui_UnregisterShellExtensions" xml:space="preserve">
+    <value>取消资源管理器右键扩展</value>
+  </data>
+  <data name="Ui_WatchForChanges" xml:space="preserve">
+    <value>监视更改</value>
+  </data>
+  <data name="Ui_WithTheCopyJobAllNew" xml:space="preserve">
+    <value>复制作业：源文件夹中所有新增和修改的文件都会复制到目标文件夹。但之前已复制到目标、而现在源中已不存在的文件和文件夹，会保留在目标文件夹中。</value>
+  </data>
+  <data name="Ui_WithTheMoveJobMoveAll" xml:space="preserve">
+    <value>移动作业：将源位置的所有文件和文件夹移动到目标位置，成功移动的文件/文件夹会从源中删除。</value>
+  </data>
+  <data name="Ui_WithTheSynchronizationJobAllNew" xml:space="preserve">
+    <value>同步作业：源文件夹中所有新增和修改的文件都会镜像到目标文件夹。运行时源文件夹中已不存在的文件和文件夹，会在目标文件夹中被删除。</value>
+  </data>
+  <data name="Ui_YourSupportIsMuchAppreciated" xml:space="preserve">
+    <value>非常感谢您的支持。</value>
+  </data>
+</root>

@@ -6,6 +6,8 @@ using System.Linq;
 using System.Text;
 using System.Threading;
 using System.Threading.Tasks;
+using ChoEazyCopy.Properties;
+using ChoEazyCopy.Localization;
 
 namespace ChoEazyCopy
 {
@@ -64,9 +66,9 @@ namespace ChoEazyCopy
                 taskQueueItem.ErrorMessage = null;
 
                 if (taskQueueItem.TaskFilePath.IsNullOrWhiteSpace())
-                    throw new ApplicationException("Missing task file path.");
+                    throw new ApplicationException(Strings.Msg_MissingTaskFilePath);
                 if (taskQueueItem.TaskFilePath.IsNullOrWhiteSpace())
-                    throw new ApplicationException($"'{taskQueueItem.TaskFilePath}' task file path does not exists.");
+                    throw new ApplicationException(Loc.F("Msg_TaskFileNotExist", taskQueueItem.TaskFilePath));
 
                 ChoAppSettings appSettings = new ChoAppSettings();
                 appSettings.LoadXml(File.ReadAllText(taskQueueItem.TaskFilePath));

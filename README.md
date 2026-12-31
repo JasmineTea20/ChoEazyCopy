@@ -1,5 +1,20 @@
 [![github](https://img.shields.io/github/stars/Cinchoo/ChoEazyCopy.svg)]()
 
+# ChoEazyCopy（简体中文汉化版）
+
+本仓库是 [Cinchoo/ChoEazyCopy](https://github.com/Cinchoo/ChoEazyCopy) 的 fork，为界面增加了简体中文，并保留英文切换：
+
+- 界面文字（按钮、标签、提示、属性网格选项名/分组/参数说明、消息框、状态栏、日志与托盘菜单）全部走 `Properties/Strings.resx`（英文）与 `Properties/Strings.zh-CN.resx`（中文）资源文件，共 351 条；
+- 启动默认显示中文，可在左上角齿轮菜单 →「语言」里切换回 English（保存设置后自动重启生效）；
+- 属性网格的 `[Description]` / `[Category]` / `[DisplayName]` 改用 `LocalizedDescriptionAttribute` 等子类按资源键取值；
+- 工程改为 SDK 风格 csproj（`net48` + `UseWPF`），装好 .NET SDK 后直接 `dotnet build ChoEazyCopy.csproj -c Release` 即可编译，不再需要 Visual Studio。
+
+汉化工具链在 `tools/`，译文数据在 `Localization/strings.json`：改完译文跑 `python tools/gen_resx.py` 重新生成 resx 与 `Strings.Designer.cs` 即可。上游更新时用 `tools/localize_scan.py` 找出新增的英文串、补齐 `zh` 后再生成。
+
+未汉化的部分：RoboCopy 自身的输出（外部程序）、属性网格里枚举下拉的成员名、以及注册表右键扩展名 `Open with ChoEazyCopy...`（属性常量无法取资源）。
+
+---
+
 # ChoEazyCopy, a RoboCopy GUI
 Simple and powerful GUI to the Microsoft RoboCopy tool
 RoboCopy is a powerful tool included in Microsoft Windows Server that is used to perform more advanced file replication tasks. The biggest benefit you'll find is the ability to create full mirror duplicates of two file structures (including all subdirectories and files, if you choose). RoboCopy also allows you to preserve all of the associated file information, including date and time stamps, security access control lists (ACLs) and more, which is missing from normal file copy operations.

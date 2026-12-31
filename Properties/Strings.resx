@@ -1,0 +1,1060 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype"><value>text/microsoft-resx</value></resheader>
+  <resheader name="version"><value>2.0</value></resheader>
+  <resheader name="reader"><value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <resheader name="writer"><value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <data name="Cat_CopyOptions" xml:space="preserve">
+    <value>Copy Options</value>
+  </data>
+  <data name="Cat_LoggingOptions" xml:space="preserve">
+    <value>Logging Options</value>
+  </data>
+  <data name="Cat_N1CommonOptions" xml:space="preserve">
+    <value>1. Common Options</value>
+  </data>
+  <data name="Cat_N2SourceOptions" xml:space="preserve">
+    <value>2. Source Options</value>
+  </data>
+  <data name="Cat_N3DestinationOptions" xml:space="preserve">
+    <value>3. Destination Options</value>
+  </data>
+  <data name="Cat_N4CopyOptions" xml:space="preserve">
+    <value>4. Copy Options</value>
+  </data>
+  <data name="Cat_N5MonitoringOptions" xml:space="preserve">
+    <value>5. Monitoring Options</value>
+  </data>
+  <data name="Cat_N6SchedulingOptions" xml:space="preserve">
+    <value>6. Scheduling Options</value>
+  </data>
+  <data name="Cat_N7LoggingOptions" xml:space="preserve">
+    <value>7. Logging Options</value>
+  </data>
+  <data name="Dlg_ChooseBackupTasksFolder" xml:space="preserve">
+    <value>Choose Backup Tasks folder...</value>
+  </data>
+  <data name="Dlg_ChooseDestFolder" xml:space="preserve">
+    <value>Choose copy/move folder to...</value>
+  </data>
+  <data name="Dlg_ChooseSourceFolder" xml:space="preserve">
+    <value>Choose source folder...</value>
+  </data>
+  <data name="Dlg_FilterEazyCopyFiles" xml:space="preserve">
+    <value>EazyCopy files|*{0}</value>
+  </data>
+  <data name="Log_AnalyzingRoboCopy" xml:space="preserve">
+    <value>Analyzing RoboCopy operation...</value>
+  </data>
+  <data name="Log_ExecutingPostCommands" xml:space="preserve">
+    <value>Executing post-process commands...</value>
+  </data>
+  <data name="Log_ExecutingPreCommands" xml:space="preserve">
+    <value>Executing pre-process commands...</value>
+  </data>
+  <data name="Log_OpCanceled" xml:space="preserve">
+    <value>RoboCopy operation canceled.</value>
+  </data>
+  <data name="Log_OpCancelled" xml:space="preserve">
+    <value>RoboCopy operation canceled by user.</value>
+  </data>
+  <data name="Log_OpCompleted" xml:space="preserve">
+    <value>RoboCopy operation completed successfully.</value>
+  </data>
+  <data name="Log_OpFailed" xml:space="preserve">
+    <value>RoboCopy operation failed.</value>
+  </data>
+  <data name="Log_OpsCancelled" xml:space="preserve">
+    <value>RoboCopy operations cancelled by user.</value>
+  </data>
+  <data name="Log_OpsCompleted" xml:space="preserve">
+    <value>RoboCopy operations completed successfully.</value>
+  </data>
+  <data name="Log_OpsFailed" xml:space="preserve">
+    <value>RoboCopy operations failed.</value>
+  </data>
+  <data name="Log_PerformingRoboCopy" xml:space="preserve">
+    <value>Performing RoboCopy operation...</value>
+  </data>
+  <data name="Log_SkipPostCommands" xml:space="preserve">
+    <value>SKIP: Executing post-process commands...</value>
+  </data>
+  <data name="Log_SkipPreCommands" xml:space="preserve">
+    <value>SKIP: Executing pre-process commands...</value>
+  </data>
+  <data name="Log_StartingRoboCopy" xml:space="preserve">
+    <value>Starting RoboCopy operation...</value>
+  </data>
+  <data name="Log_StartingRoboCopyOps" xml:space="preserve">
+    <value>Starting RoboCopy operations...</value>
+  </data>
+  <data name="Msg_AnalyzingRoboCopy" xml:space="preserve">
+    <value>Analyzing RoboCopy operation...</value>
+  </data>
+  <data name="Msg_CloseWhileRunning" xml:space="preserve">
+    <value>File operation is in progress. Are you sure want to close the application?</value>
+  </data>
+  <data name="Msg_ConfirmClose" xml:space="preserve">
+    <value>Are you sure want to close the application?</value>
+  </data>
+  <data name="Msg_ConfirmDeleteTask" xml:space="preserve">
+    <value>Are you sure you want to delete `{0}` task?</value>
+  </data>
+  <data name="Msg_ConfirmRemoveOriginalFiles" xml:space="preserve">
+    <value>Are you sure you wish to remove original file(s)? This CANNOT be undone!</value>
+  </data>
+  <data name="Msg_ConfirmRemoveOriginalFilesFolders" xml:space="preserve">
+    <value>Are you sure you wish to remove original file(s) / folder(s)? This CANNOT be undone!</value>
+  </data>
+  <data name="Msg_ConfirmRemoveTask" xml:space="preserve">
+    <value>Are you sure you want to remove `{0}` task?</value>
+  </data>
+  <data name="Msg_ConfirmStopOperation" xml:space="preserve">
+    <value>Are you sure you want to stop the operation?</value>
+  </data>
+  <data name="Msg_FailedCloneTask" xml:space="preserve">
+    <value>Failed to clone `{0}` task. {1}</value>
+  </data>
+  <data name="Msg_FailedDeleteTask" xml:space="preserve">
+    <value>Failed to delete `{0}` task. {1}</value>
+  </data>
+  <data name="Msg_FailedLoadingTask" xml:space="preserve">
+    <value>Failed to load `{0}` task. {1}</value>
+  </data>
+  <data name="Msg_FailedRemoveTask" xml:space="preserve">
+    <value>Failed to remove `{0}` task. {1}</value>
+  </data>
+  <data name="Msg_FailedSaving" xml:space="preserve">
+    <value>Failed saving settings to file. {0}</value>
+  </data>
+  <data name="Msg_FileDoesNotExist" xml:space="preserve">
+    <value>File `{0}` does not exists.</value>
+  </data>
+  <data name="Msg_MissingTaskFilePath" xml:space="preserve">
+    <value>Missing task file path.</value>
+  </data>
+  <data name="Msg_OperationTerminatedByShutdown" xml:space="preserve">
+    <value>Operation terminated by application shutdown.</value>
+  </data>
+  <data name="Msg_SaveTo" xml:space="preserve">
+    <value>Do you want to save settings changes to '{0}'?</value>
+  </data>
+  <data name="Msg_SaveUntitled" xml:space="preserve">
+    <value>Do you want to save settings changes to untitled?</value>
+  </data>
+  <data name="Msg_TaskFileNotExist" xml:space="preserve">
+    <value>'{0}' task file path does not exists.</value>
+  </data>
+  <data name="Msg_TaskQueueFailed" xml:space="preserve">
+    <value>`{0}` task failed to queue.</value>
+  </data>
+  <data name="Msg_TaskQueued" xml:space="preserve">
+    <value>`{0}` task queued successfully.</value>
+  </data>
+  <data name="Name_AddFileAttributes" xml:space="preserve">
+    <value>AddFileAttributes</value>
+  </data>
+  <data name="Name_AdditionalParams" xml:space="preserve">
+    <value>AdditionalParams</value>
+  </data>
+  <data name="Name_AppendOutputLogFilePath" xml:space="preserve">
+    <value>AppendOutputLogFilePath</value>
+  </data>
+  <data name="Name_AppendUnicodeOutputLogFilePath" xml:space="preserve">
+    <value>AppendUnicodeOutputLogFilePath</value>
+  </data>
+  <data name="Name_AssumeFATFileTimes" xml:space="preserve">
+    <value>AssumeFATFileTimes</value>
+  </data>
+  <data name="Name_CheckRunHourPerFileBasis" xml:space="preserve">
+    <value>CheckRunHourPerFileBasis</value>
+  </data>
+  <data name="Name_Comments" xml:space="preserve">
+    <value>Comments</value>
+  </data>
+  <data name="Name_CompensateOneHourDSTTimeDiff" xml:space="preserve">
+    <value>CompensateOneHourDSTTimeDiff</value>
+  </data>
+  <data name="Name_CopyDirFlags" xml:space="preserve">
+    <value>CopyDirFlags</value>
+  </data>
+  <data name="Name_CopyDirTimestamp" xml:space="preserve">
+    <value>CopyDirTimestamp</value>
+  </data>
+  <data name="Name_CopyFilesBackupMode" xml:space="preserve">
+    <value>CopyFilesBackupMode</value>
+  </data>
+  <data name="Name_CopyFilesRestartableMode" xml:space="preserve">
+    <value>CopyFilesRestartableMode</value>
+  </data>
+  <data name="Name_CopyFilesWithFileInfo" xml:space="preserve">
+    <value>CopyFilesWithFileInfo</value>
+  </data>
+  <data name="Name_CopyFilesWithNoFileInfo" xml:space="preserve">
+    <value>CopyFilesWithNoFileInfo</value>
+  </data>
+  <data name="Name_CopyFilesWithSecurity" xml:space="preserve">
+    <value>CopyFilesWithSecurity</value>
+  </data>
+  <data name="Name_CopyFlags" xml:space="preserve">
+    <value>CopyFlags</value>
+  </data>
+  <data name="Name_CopyNODirInfo" xml:space="preserve">
+    <value>CopyNODirInfo</value>
+  </data>
+  <data name="Name_CopyNoEmptySubDirectories" xml:space="preserve">
+    <value>CopyNoEmptySubDirectories</value>
+  </data>
+  <data name="Name_CopyOnlyFilesWithArchiveAttributes" xml:space="preserve">
+    <value>CopyOnlyFilesWithArchiveAttributes</value>
+  </data>
+  <data name="Name_CopyOnlyFilesWithArchiveAttributesAndReset" xml:space="preserve">
+    <value>CopyOnlyFilesWithArchiveAttributesAndReset</value>
+  </data>
+  <data name="Name_CopySubDirectories" xml:space="preserve">
+    <value>CopySubDirectories</value>
+  </data>
+  <data name="Name_CopySymbolicLinks" xml:space="preserve">
+    <value>CopySymbolicLinks</value>
+  </data>
+  <data name="Name_CopyWithoutWindowsCopyOffload" xml:space="preserve">
+    <value>CopyWithoutWindowsCopyOffload</value>
+  </data>
+  <data name="Name_CreateDirTree" xml:space="preserve">
+    <value>CreateDirTree</value>
+  </data>
+  <data name="Name_CreateFATFileNames" xml:space="preserve">
+    <value>CreateFATFileNames</value>
+  </data>
+  <data name="Name_DelDestFileDirIfNotExistsInSource" xml:space="preserve">
+    <value>DelDestFileDirIfNotExistsInSource</value>
+  </data>
+  <data name="Name_EncrptFileEFSRawMode" xml:space="preserve">
+    <value>EncrptFileEFSRawMode</value>
+  </data>
+  <data name="Name_ExcludeChangedFiles" xml:space="preserve">
+    <value>ExcludeChangedFiles</value>
+  </data>
+  <data name="Name_ExcludeDirsWithGivenNames" xml:space="preserve">
+    <value>ExcludeDirsWithGivenNames</value>
+  </data>
+  <data name="Name_ExcludeExtraFilesAndDirs" xml:space="preserve">
+    <value>ExcludeExtraFilesAndDirs</value>
+  </data>
+  <data name="Name_ExcludeFilesBiggerThanNBytes" xml:space="preserve">
+    <value>ExcludeFilesBiggerThanNBytes</value>
+  </data>
+  <data name="Name_ExcludeFilesNewerThanNDays" xml:space="preserve">
+    <value>ExcludeFilesNewerThanNDays</value>
+  </data>
+  <data name="Name_ExcludeFilesOlderThanNDays" xml:space="preserve">
+    <value>ExcludeFilesOlderThanNDays</value>
+  </data>
+  <data name="Name_ExcludeFilesSmallerThanNBytes" xml:space="preserve">
+    <value>ExcludeFilesSmallerThanNBytes</value>
+  </data>
+  <data name="Name_ExcludeFilesUnusedSinceNDays" xml:space="preserve">
+    <value>ExcludeFilesUnusedSinceNDays</value>
+  </data>
+  <data name="Name_ExcludeFilesUsedSinceNDays" xml:space="preserve">
+    <value>ExcludeFilesUsedSinceNDays</value>
+  </data>
+  <data name="Name_ExcludeFilesWithGivenAttributes" xml:space="preserve">
+    <value>ExcludeFilesWithGivenAttributes</value>
+  </data>
+  <data name="Name_ExcludeFilesWithGivenNames" xml:space="preserve">
+    <value>ExcludeFilesWithGivenNames</value>
+  </data>
+  <data name="Name_ExcludeJunctionPoints" xml:space="preserve">
+    <value>ExcludeJunctionPoints</value>
+  </data>
+  <data name="Name_ExcludeJunctionPointsForDirs" xml:space="preserve">
+    <value>ExcludeJunctionPointsForDirs</value>
+  </data>
+  <data name="Name_ExcludeJunctionPointsForFiles" xml:space="preserve">
+    <value>ExcludeJunctionPointsForFiles</value>
+  </data>
+  <data name="Name_ExcludeLonelyFilesAndDirs" xml:space="preserve">
+    <value>ExcludeLonelyFilesAndDirs</value>
+  </data>
+  <data name="Name_ExcludeNewerFiles" xml:space="preserve">
+    <value>ExcludeNewerFiles</value>
+  </data>
+  <data name="Name_ExcludeOlderFiles" xml:space="preserve">
+    <value>ExcludeOlderFiles</value>
+  </data>
+  <data name="Name_FallbackCopyFilesMode" xml:space="preserve">
+    <value>FallbackCopyFilesMode</value>
+  </data>
+  <data name="Name_Files" xml:space="preserve">
+    <value>Files</value>
+  </data>
+  <data name="Name_FixFileSecurityOnFiles" xml:space="preserve">
+    <value>FixFileSecurityOnFiles</value>
+  </data>
+  <data name="Name_FixFileTimeOnFiles" xml:space="preserve">
+    <value>FixFileTimeOnFiles</value>
+  </data>
+  <data name="Name_IncludeFilesWithGivenAttributes" xml:space="preserve">
+    <value>IncludeFilesWithGivenAttributes</value>
+  </data>
+  <data name="Name_IncludeFullPathName" xml:space="preserve">
+    <value>IncludeFullPathName</value>
+  </data>
+  <data name="Name_IncludeSameFiles" xml:space="preserve">
+    <value>IncludeSameFiles</value>
+  </data>
+  <data name="Name_IncludeSourceFileTimestamp" xml:space="preserve">
+    <value>IncludeSourceFileTimestamp</value>
+  </data>
+  <data name="Name_IncludeTweakedFiles" xml:space="preserve">
+    <value>IncludeTweakedFiles</value>
+  </data>
+  <data name="Name_InterPacketGapInMS" xml:space="preserve">
+    <value>InterPacketGapInMS</value>
+  </data>
+  <data name="Name_ListOnly" xml:space="preserve">
+    <value>ListOnly</value>
+  </data>
+  <data name="Name_MirrorDirTree" xml:space="preserve">
+    <value>MirrorDirTree</value>
+  </data>
+  <data name="Name_MoveFiles" xml:space="preserve">
+    <value>MoveFiles</value>
+  </data>
+  <data name="Name_MoveFilesAndDirectories" xml:space="preserve">
+    <value>MoveFilesAndDirectories</value>
+  </data>
+  <data name="Name_MoveFilesNDirs" xml:space="preserve">
+    <value>MoveFilesNDirs</value>
+  </data>
+  <data name="Name_MultithreadCopy" xml:space="preserve">
+    <value>MultithreadCopy</value>
+  </data>
+  <data name="Name_NoDirListLog" xml:space="preserve">
+    <value>NoDirListLog</value>
+  </data>
+  <data name="Name_NoFileClassLog" xml:space="preserve">
+    <value>NoFileClassLog</value>
+  </data>
+  <data name="Name_NoFileNameLog" xml:space="preserve">
+    <value>NoFileNameLog</value>
+  </data>
+  <data name="Name_NoFileSizeLog" xml:space="preserve">
+    <value>NoFileSizeLog</value>
+  </data>
+  <data name="Name_NoJobHeader" xml:space="preserve">
+    <value>NoJobHeader</value>
+  </data>
+  <data name="Name_NoJobSummary" xml:space="preserve">
+    <value>NoJobSummary</value>
+  </data>
+  <data name="Name_NoOfRetries" xml:space="preserve">
+    <value>NoOfRetries</value>
+  </data>
+  <data name="Name_NoProgress" xml:space="preserve">
+    <value>NoProgress</value>
+  </data>
+  <data name="Name_OnlyCopyNLevels" xml:space="preserve">
+    <value>OnlyCopyNLevels</value>
+  </data>
+  <data name="Name_OutputLogFilePath" xml:space="preserve">
+    <value>OutputLogFilePath</value>
+  </data>
+  <data name="Name_OverrideModifiedFiles" xml:space="preserve">
+    <value>OverrideModifiedFiles</value>
+  </data>
+  <data name="Name_Postcommands" xml:space="preserve">
+    <value>Postcommands</value>
+  </data>
+  <data name="Name_PreCommands" xml:space="preserve">
+    <value>PreCommands</value>
+  </data>
+  <data name="Name_PrintByteSizes" xml:space="preserve">
+    <value>PrintByteSizes</value>
+  </data>
+  <data name="Name_RemoveFileAttributes" xml:space="preserve">
+    <value>RemoveFileAttributes</value>
+  </data>
+  <data name="Name_ReportExtraFiles" xml:space="preserve">
+    <value>ReportExtraFiles</value>
+  </data>
+  <data name="Name_RoboCopyFilePath" xml:space="preserve">
+    <value>RoboCopyFilePath</value>
+  </data>
+  <data name="Name_RunAgainWithChangesSeenInMin" xml:space="preserve">
+    <value>RunAgainWithChangesSeenInMin</value>
+  </data>
+  <data name="Name_RunAgainWithNoChangesSeen" xml:space="preserve">
+    <value>RunAgainWithNoChangesSeen</value>
+  </data>
+  <data name="Name_RunHourEndTime" xml:space="preserve">
+    <value>RunHourEndTime</value>
+  </data>
+  <data name="Name_RunHourStartTime" xml:space="preserve">
+    <value>RunHourStartTime</value>
+  </data>
+  <data name="Name_SaveRetrySettingsToRegistry" xml:space="preserve">
+    <value>SaveRetrySettingsToRegistry</value>
+  </data>
+  <data name="Name_ShowDebugVolumeInfo" xml:space="preserve">
+    <value>ShowDebugVolumeInfo</value>
+  </data>
+  <data name="Name_ShowEstTimeOfArrival" xml:space="preserve">
+    <value>ShowEstTimeOfArrival</value>
+  </data>
+  <data name="Name_TurnOffLongPath" xml:space="preserve">
+    <value>TurnOffLongPath</value>
+  </data>
+  <data name="Name_UnbufferredIOCopy" xml:space="preserve">
+    <value>UnbufferredIOCopy</value>
+  </data>
+  <data name="Name_Unicode" xml:space="preserve">
+    <value>Unicode</value>
+  </data>
+  <data name="Name_UnicodeOutputLogFilePath" xml:space="preserve">
+    <value>UnicodeOutputLogFilePath</value>
+  </data>
+  <data name="Name_VerboseOutput" xml:space="preserve">
+    <value>VerboseOutput</value>
+  </data>
+  <data name="Name_WaitForSharenames" xml:space="preserve">
+    <value>WaitForSharenames</value>
+  </data>
+  <data name="Name_WaitTimeBetweenRetries" xml:space="preserve">
+    <value>WaitTimeBetweenRetries</value>
+  </data>
+  <data name="Opt_AddTheGivenAttributesToCopied" xml:space="preserve">
+    <value>Add the given attributes to copied files. (/A+:[RASHCNET]).</value>
+  </data>
+  <data name="Opt_AdditionalCommandLineParameters" xml:space="preserve">
+    <value>Additional command line parameters (Optional).</value>
+  </data>
+  <data name="Opt_AssumeFATFileTimes" xml:space="preserve">
+    <value>assume FAT File Times (2-second granularity). (/FFT).</value>
+  </data>
+  <data name="Opt_COPYNODirectoryInfo" xml:space="preserve">
+    <value>COPY NO directory info (by default /DCOPY:DA is done). (/NODCOPY).</value>
+  </data>
+  <data name="Opt_CheckRunHoursOnAPer" xml:space="preserve">
+    <value>Check run hours on a Per File (not per pass) basis. (/PF).</value>
+  </data>
+  <data name="Opt_CompensateForOneHourDSTTime" xml:space="preserve">
+    <value>Compensate for one-hour DST time differences. (/DST).</value>
+  </data>
+  <data name="Opt_CopyAllEncryptedFilesInEFS" xml:space="preserve">
+    <value>Copy all encrypted files in EFS RAW mode. (/EFSRAW).</value>
+  </data>
+  <data name="Opt_CopyAllFileInfo" xml:space="preserve">
+    <value>Copy all file info (equivalent to /COPY:DATSOU). (/COPYALL).</value>
+  </data>
+  <data name="Opt_CopyDirectoryTimestamps" xml:space="preserve">
+    <value>Copy Directory Timestamps. (/DCOPY:T).</value>
+  </data>
+  <data name="Opt_CopyFilesInBackupMode" xml:space="preserve">
+    <value>Copy files in Backup mode. (/B).</value>
+  </data>
+  <data name="Opt_CopyFilesInRestartableMode" xml:space="preserve">
+    <value>Copy files in restartable mode. (/Z).</value>
+  </data>
+  <data name="Opt_CopyFilesWithSecurity" xml:space="preserve">
+    <value>Copy files with security (equivalent to /COPY:DATS). (/SEC).</value>
+  </data>
+  <data name="Opt_CopyFilesWithoutUsingTheWindows" xml:space="preserve">
+    <value>Copy files without using the Windows Copy Offload mechanism. (/NOOFFLOAD).</value>
+  </data>
+  <data name="Opt_CopyNoFileInfo" xml:space="preserve">
+    <value>Copy no file info (useful with /PURGE). (/NOCOPY).</value>
+  </data>
+  <data name="Opt_CopyOnlyFilesWithTheArchive" xml:space="preserve">
+    <value>Copy only files with the Archive attribute set. (/A).</value>
+  </data>
+  <data name="Opt_CopyOnlyFilesWithTheArchive_2" xml:space="preserve">
+    <value>Copy only files with the Archive attribute and reset it. (/M).</value>
+  </data>
+  <data name="Opt_CopySubdirectoriesButNotEmptyOnes" xml:space="preserve">
+    <value>Copy subdirectories, but not empty ones. (/S).</value>
+  </data>
+  <data name="Opt_CopySubdirectoriesIncludingEmptyOnes" xml:space="preserve">
+    <value>Copy subdirectories, including Empty ones. (/E).</value>
+  </data>
+  <data name="Opt_CopySymbolicLinksVersusTheTarget" xml:space="preserve">
+    <value>Copy symbolic links versus the target. (/SL).</value>
+  </data>
+  <data name="Opt_CopyUsingUnbufferedIO" xml:space="preserve">
+    <value>Copy using unbuffered I/O (recommended for large files). (/J)</value>
+  </data>
+  <data name="Opt_CreateDestinationFilesUsing83" xml:space="preserve">
+    <value>Create destination files using 8.3 FAT file names only. (/FAT).</value>
+  </data>
+  <data name="Opt_CreateDirectoryTreeAndZeroLength" xml:space="preserve">
+    <value>Create directory tree and zero-length files only. (/CREATE).</value>
+  </data>
+  <data name="Opt_DeleteDestFilesDirsThatNo" xml:space="preserve">
+    <value>Delete dest files/dirs that no longer exist in source. (/PURGE).</value>
+  </data>
+  <data name="Opt_DisplayTheStatusOutputAsUnicode" xml:space="preserve">
+    <value>Display the status output as unicode text. (/unicode).</value>
+  </data>
+  <data name="Opt_DoMultiThreadedCopiesWithN" xml:space="preserve">
+    <value>Do multi-threaded copies with n threads (default 8). n must be at least 1 and not greater than 128. This option is incompatible with the /IPG and /EFSRAW options. Redirect output using /LOG option for better performance. (/MT[:n]).</value>
+  </data>
+  <data name="Opt_EXcludeChangedFiles" xml:space="preserve">
+    <value>eXclude Changed files. (/XC).</value>
+  </data>
+  <data name="Opt_EXcludeDirectoriesMatchingGivenNamesPaths" xml:space="preserve">
+    <value>eXclude Directories matching given names/paths. Separate names with ;. (/XD).</value>
+  </data>
+  <data name="Opt_EXcludeEXtraFilesAndDirectories" xml:space="preserve">
+    <value>eXclude eXtra files and directories. (/XX).</value>
+  </data>
+  <data name="Opt_EXcludeFilesMatchingGivenNamesPaths" xml:space="preserve">
+    <value>eXclude Files matching given names/paths/wildcards. Separate names with ;. (/XF).</value>
+  </data>
+  <data name="Opt_EXcludeFilesWithAnyOfThe" xml:space="preserve">
+    <value>eXclude files with any of the given Attributes set. (/XA:[RASHCNETO]).</value>
+  </data>
+  <data name="Opt_EXcludeJunctionPointsAndSymbolicLinks" xml:space="preserve">
+    <value>eXclude Junction points and symbolic links. (normally included by default). (/XJ).</value>
+  </data>
+  <data name="Opt_EXcludeJunctionPointsAndSymbolicLinks_2" xml:space="preserve">
+    <value>eXclude Junction points and symbolic links for source directories. (/XJD).</value>
+  </data>
+  <data name="Opt_EXcludeLonelyFilesAndDirectories" xml:space="preserve">
+    <value>eXclude Lonely files and directories. (/XL).</value>
+  </data>
+  <data name="Opt_EXcludeNewerFiles" xml:space="preserve">
+    <value>eXclude Newer files. (/XN).</value>
+  </data>
+  <data name="Opt_EXcludeOlderFiles" xml:space="preserve">
+    <value>eXclude Older files. (/XO).</value>
+  </data>
+  <data name="Opt_EXcludeSymbolicLinksForSourceFiles" xml:space="preserve">
+    <value>eXclude symbolic links for source files. (/XJF).</value>
+  </data>
+  <data name="Opt_FileToCopy" xml:space="preserve">
+    <value>File(s) to copy (names/wildcards: default is &quot;*.*&quot;).</value>
+  </data>
+  <data name="Opt_FixFileSecurityOnAllFiles" xml:space="preserve">
+    <value>Fix file security on all files, even skipped files. (/SECFIX).</value>
+  </data>
+  <data name="Opt_FixFileTimesOnAllFiles" xml:space="preserve">
+    <value>Fix file times on all files, even skipped files. (/TIMFIX).</value>
+  </data>
+  <data name="Opt_IncludeFullPathnameOfFilesIn" xml:space="preserve">
+    <value>Include Full Pathname of files in the output. (/FP).</value>
+  </data>
+  <data name="Opt_IncludeModifiedFilesOtherwiseTheSame" xml:space="preserve">
+    <value>Include Modified files (differing change times). Otherwise the same. These files are not copied by default;. (/IM).</value>
+  </data>
+  <data name="Opt_IncludeOnlyFilesWithAnyOf" xml:space="preserve">
+    <value>Include only files with any of the given Attributes set. (/IA:[RASHCNETO]).</value>
+  </data>
+  <data name="Opt_IncludeSameFilesOverwriteFilesEven" xml:space="preserve">
+    <value>Include Same files. Overwrite files even if they are already the same. (/IS).</value>
+  </data>
+  <data name="Opt_IncludeSourceFileTimestampsInThe" xml:space="preserve">
+    <value>Include source file timestamps in the output. (/TS).</value>
+  </data>
+  <data name="Opt_IncludeTweakedFiles" xml:space="preserve">
+    <value>Include Tweaked files. (/IT).</value>
+  </data>
+  <data name="Opt_InterPacketGapToFreeBandwidth" xml:space="preserve">
+    <value>Inter-Packet Gap (ms), to free bandwidth on slow lines. (/IPG:n).</value>
+  </data>
+  <data name="Opt_ListOnlyDonTCopyTimestamp" xml:space="preserve">
+    <value>List only - don't copy, timestamp or delete any files. (/L).</value>
+  </data>
+  <data name="Opt_MAXimumFileAGEExcludeFilesOlder" xml:space="preserve">
+    <value>MAXimum file AGE - exclude files older than n days/date. (/MAXAGE:n).</value>
+  </data>
+  <data name="Opt_MAXimumFileSizeExcludeFilesBigger" xml:space="preserve">
+    <value>MAXimum file size - exclude files bigger than n bytes. (/MAX:n).</value>
+  </data>
+  <data name="Opt_MAXimumLastAccessDateExcludeFiles" xml:space="preserve">
+    <value>MAXimum Last Access Date - exclude files unused since n. (/MAXLAD:n).</value>
+  </data>
+  <data name="Opt_MINimumFileAGEExcludeFilesNewer" xml:space="preserve">
+    <value>MINimum file AGE - exclude files newer than n days/date. (/MINAGE:n).</value>
+  </data>
+  <data name="Opt_MINimumFileSizeExcludeFilesSmaller" xml:space="preserve">
+    <value>MINimum file size - exclude files smaller than n bytes. (/MIN:n).</value>
+  </data>
+  <data name="Opt_MINimumLastAccessDateExcludeFiles" xml:space="preserve">
+    <value>MINimum Last Access Date - exclude files used since n. (If n &lt; 1900 then n = n days, else n = YYYYMMDD date). (/MINLAD:n).</value>
+  </data>
+  <data name="Opt_MirrorADirectoryTree" xml:space="preserve">
+    <value>Mirror a directory tree (equivalent to /E plus /PURGE). (/MIR).</value>
+  </data>
+  <data name="Opt_MonitorSourceRunAgainInM" xml:space="preserve">
+    <value>Monitor source; run again in m minutes time, if changed. (/MOT:m).</value>
+  </data>
+  <data name="Opt_MonitorSourceRunAgainWhenMore" xml:space="preserve">
+    <value>Monitor source; run again when more than n changes seen. (/MON:n).</value>
+  </data>
+  <data name="Opt_MoveFiles" xml:space="preserve">
+    <value>Move files (delete from source after copying). (/MOV).</value>
+  </data>
+  <data name="Opt_MoveFilesAndDirs" xml:space="preserve">
+    <value>Move files and dirs (delete from source after copying). (/MOV or /MOVE).</value>
+  </data>
+  <data name="Opt_MoveFilesAndDirs_2" xml:space="preserve">
+    <value>Move files and dirs (delete from source after copying). (/MOVE).</value>
+  </data>
+  <data name="Opt_NoClassDonTLogFile" xml:space="preserve">
+    <value>No Class - don't log file classes. (/NC).</value>
+  </data>
+  <data name="Opt_NoDirectoryListDonTLog" xml:space="preserve">
+    <value>No Directory List - don't log directory names. Hides output of the directory listing. Full file pathnames are output to more easily track down problematic files. (/NDL).</value>
+  </data>
+  <data name="Opt_NoFileListDonTLog" xml:space="preserve">
+    <value>No File List - don't log file names. Hides file names. Failures are still logged though. Any files files deleted or would be deleted if /L was omitted are always logged. (/NFL).</value>
+  </data>
+  <data name="Opt_NoJobHeader" xml:space="preserve">
+    <value>No Job Header. (/NJH).</value>
+  </data>
+  <data name="Opt_NoJobSummary" xml:space="preserve">
+    <value>No Job Summary. (/NJS).</value>
+  </data>
+  <data name="Opt_NoProgressDonTDisplayPercentage" xml:space="preserve">
+    <value>No Progress - don't display percentage copied. Suppresses the display of progress information. This can be useful when output is redirected to a file. (/NP).</value>
+  </data>
+  <data name="Opt_NoSizeDonTLogFile" xml:space="preserve">
+    <value>No Size - don't log file sizes. (/NS).</value>
+  </data>
+  <data name="Opt_NumberOfRetriesOnFailedCopies" xml:space="preserve">
+    <value>Number of Retries on failed copies: default 1 million. (/R:n).</value>
+  </data>
+  <data name="Opt_OnlyCopyTheTopNLevels" xml:space="preserve">
+    <value>Only copy the top n levels of the source directory tree. 0 - all levels. (/LEV:n).</value>
+  </data>
+  <data name="Opt_OutputStatusToLOGFile" xml:space="preserve">
+    <value>Output status to LOG file (overwrite existing log). (/LOG:file).</value>
+  </data>
+  <data name="Opt_OutputStatusToLOGFileAs" xml:space="preserve">
+    <value>Output status to LOG file as UNICODE (overwrite existing log). (/UNILOG:file).</value>
+  </data>
+  <data name="Opt_OutputStatusToLOGFileAs_2" xml:space="preserve">
+    <value>Output status to LOG file as UNICODE (append to existing log). (/UNILOG+:file).</value>
+  </data>
+  <data name="Opt_OutputStatusToLOGFile_2" xml:space="preserve">
+    <value>Output status to LOG file (append to existing log). (/LOG+:file).</value>
+  </data>
+  <data name="Opt_OutputToConsoleWindowAsWell" xml:space="preserve">
+    <value>Output to console window, as well as the log file. (/TEE).</value>
+  </data>
+  <data name="Opt_PrintSizesAsBytes" xml:space="preserve">
+    <value>Print sizes as bytes. (/BYTES).</value>
+  </data>
+  <data name="Opt_ProduceVerboseOutputShowingSkippedFiles" xml:space="preserve">
+    <value>Produce Verbose output, showing skipped files. (/V).</value>
+  </data>
+  <data name="Opt_RemoveTheGivenAttributesFromCopied" xml:space="preserve">
+    <value>Remove the given Attributes from copied files. (/A-:[RASHCNET]).</value>
+  </data>
+  <data name="Opt_ReportAllEXtraFilesNotJust" xml:space="preserve">
+    <value>Report all eXtra files, not just those selected. (/X).</value>
+  </data>
+  <data name="Opt_RoboCopyFilePath" xml:space="preserve">
+    <value>RoboCopy file path.</value>
+  </data>
+  <data name="Opt_RunHoursEndTimeWhenNewCopies" xml:space="preserve">
+    <value>Run Hours EndTime, when new copies may be Ended before then. (/RH:hhmm-hhmm).</value>
+  </data>
+  <data name="Opt_RunHoursStartTimeWhenNewCopies" xml:space="preserve">
+    <value>Run Hours StartTime, when new copies may be started after then. (/RH:hhmm-hhmm).</value>
+  </data>
+  <data name="Opt_SaveRNAndWN" xml:space="preserve">
+    <value>Save /R:n and /W:n in the Registry as default settings. (/REG).</value>
+  </data>
+  <data name="Opt_ShortDescriptionOfBackupTask" xml:space="preserve">
+    <value>Short description of backup task.</value>
+  </data>
+  <data name="Opt_ShowDebugVolumeInformation" xml:space="preserve">
+    <value>Show debug volume information. (/DEBUG).</value>
+  </data>
+  <data name="Opt_ShowEstimatedTimeOfArrivalOf" xml:space="preserve">
+    <value>Show Estimated Time of Arrival of copied files. (/ETA).</value>
+  </data>
+  <data name="Opt_SpecifyMSDOSCommandsToRun" xml:space="preserve">
+    <value>Specify MS-DOS commands to run before robocopy operations, separated by ; (Optional).</value>
+  </data>
+  <data name="Opt_SpecifyMSDOSCommandsToRun_2" xml:space="preserve">
+    <value>Specify MS-DOS commands to run after robocopy operations, separated by ; (Optional).</value>
+  </data>
+  <data name="Opt_TurnOffVeryLongPathSupport" xml:space="preserve">
+    <value>Turn off very long path (&gt; 256 characters) support. (/256).</value>
+  </data>
+  <data name="Opt_UseRestartableModeIfAccessDenied" xml:space="preserve">
+    <value>Use restartable mode; if access denied use Backup mode. (/ZB).</value>
+  </data>
+  <data name="Opt_WaitForSharenamesToBeDefined" xml:space="preserve">
+    <value>Wait for sharenames to be defined (retry error 67). (/TBD).</value>
+  </data>
+  <data name="Opt_WaitTimeBetweenRetriesDefaultIs" xml:space="preserve">
+    <value>Wait time between retries: default is 30 seconds. (/W:n).</value>
+  </data>
+  <data name="Opt_WhatToCopyForFiles" xml:space="preserve">
+    <value>What to copy for files (default is /COPY:DAT). (copyflags : D=Data, A=Attributes, T=Timestamps, S=Security=NTFS ACLs, O=Owner info, U=aUditing info). (/COPY:flags).</value>
+  </data>
+  <data name="Opt_WhatToCopyInDirectories" xml:space="preserve">
+    <value>What to copy in directories (default is /DCOPY:DA). (copyflags : D=Data, A=Attributes, T=Timestamps, X=Skip alt data streams). (/DCOPY:flags).</value>
+  </data>
+  <data name="Prompt_DeleteOriginals" xml:space="preserve">
+    <value>Would like to delete the original file(s) after transferring the copies to the new location?</value>
+  </data>
+  <data name="Prompt_DeleteOriginalsFolders" xml:space="preserve">
+    <value>Would like to delete the original file(s) / folder(s) after transferring the copies to the new location?</value>
+  </data>
+  <data name="Status_CopiedProgress" xml:space="preserve">
+    <value>Copied {0:N0} of {1:N0} files; Copied {2} of {3}</value>
+  </data>
+  <data name="Status_MovedProgress" xml:space="preserve">
+    <value>Moved {0:N0} of {1:N0} files; Moved {2} of {3}</value>
+  </data>
+  <data name="Tooltip_BackupTasksDirectory" xml:space="preserve">
+    <value>Backup Tasks directory.</value>
+  </data>
+  <data name="Tooltip_DirectoryNotExists" xml:space="preserve">
+    <value>Direcory not exists.</value>
+  </data>
+  <data name="Tooltip_GridHiddenWhileRunning" xml:space="preserve">
+    <value>Grid will be hidden while task running.</value>
+  </data>
+  <data name="Tooltip_SourceDirectory" xml:space="preserve">
+    <value>Source directory.</value>
+  </data>
+  <data name="Tray_LaunchNewInstance" xml:space="preserve">
+    <value>Launch New Instance</value>
+  </data>
+  <data name="Tray_RegisterShellExtensions" xml:space="preserve">
+    <value>Register Shell Extensions</value>
+  </data>
+  <data name="Tray_RunAsAdministrator" xml:space="preserve">
+    <value>Run as Administrator</value>
+  </data>
+  <data name="Tray_Running" xml:space="preserve">
+    <value>{0} is running...</value>
+  </data>
+  <data name="Tray_UnregisterShellExtensions" xml:space="preserve">
+    <value>Unregister Shell Extensions</value>
+  </data>
+  <data name="Ui_Action" xml:space="preserve">
+    <value>Action</value>
+  </data>
+  <data name="Ui_AddEditShortBackupTaskComments" xml:space="preserve">
+    <value>Add/Edit short backup task comments...</value>
+  </data>
+  <data name="Ui_AddEditTaskDescription" xml:space="preserve">
+    <value>Add/Edit task description</value>
+  </data>
+  <data name="Ui_AlwaysOnTop" xml:space="preserve">
+    <value>Always on Top</value>
+  </data>
+  <data name="Ui_ApplicationCommands" xml:space="preserve">
+    <value>Application Commands</value>
+  </data>
+  <data name="Ui_BackupTasks" xml:space="preserve">
+    <value>Backup Tasks</value>
+  </data>
+  <data name="Ui_BackupTasksDirectory" xml:space="preserve">
+    <value>Backup Tasks Directory</value>
+  </data>
+  <data name="Ui_CHOOSEFOLDERS" xml:space="preserve">
+    <value>CHOOSE FOLDERS</value>
+  </data>
+  <data name="Ui_CLONE" xml:space="preserve">
+    <value>CLONE</value>
+  </data>
+  <data name="Ui_ChooseBackupTasksDirectory" xml:space="preserve">
+    <value>Choose backup tasks directory...</value>
+  </data>
+  <data name="Ui_ChooseDestinationDirectory" xml:space="preserve">
+    <value>Choose destination directory...</value>
+  </data>
+  <data name="Ui_ChooseSourceDirectory" xml:space="preserve">
+    <value>Choose source directory...</value>
+  </data>
+  <data name="Ui_ClearOutput" xml:space="preserve">
+    <value>Clear Output</value>
+  </data>
+  <data name="Ui_CloneOptions" xml:space="preserve">
+    <value>Clone Options</value>
+  </data>
+  <data name="Ui_CloneTask" xml:space="preserve">
+    <value>Clone task</value>
+  </data>
+  <data name="Ui_CloneTask_2" xml:space="preserve">
+    <value>Clone Task</value>
+  </data>
+  <data name="Ui_ConfirmOnDeleteTask" xml:space="preserve">
+    <value>Confirm on Delete Task</value>
+  </data>
+  <data name="Ui_ControlPanel" xml:space="preserve">
+    <value>Control Panel</value>
+  </data>
+  <data name="Ui_CopyJob" xml:space="preserve">
+    <value>Copy Job</value>
+  </data>
+  <data name="Ui_DATECREATED_Hdr" xml:space="preserve">
+    <value>DATE CREATED</value>
+  </data>
+  <data name="Ui_DATEMODIFIED_Hdr" xml:space="preserve">
+    <value>DATE MODIFIED</value>
+  </data>
+  <data name="Ui_DELETE" xml:space="preserve">
+    <value>DELETE</value>
+  </data>
+  <data name="Ui_DateCreated" xml:space="preserve">
+    <value>Date Created</value>
+  </data>
+  <data name="Ui_DateModified" xml:space="preserve">
+    <value>Date Modified</value>
+  </data>
+  <data name="Ui_DeleteTask" xml:space="preserve">
+    <value>Delete task</value>
+  </data>
+  <data name="Ui_DeleteTask_2" xml:space="preserve">
+    <value>Delete Task</value>
+  </data>
+  <data name="Ui_DestinationDirectory" xml:space="preserve">
+    <value>Destination directory.</value>
+  </data>
+  <data name="Ui_DestinationDirectory_2" xml:space="preserve">
+    <value>Destination Directory</value>
+  </data>
+  <data name="Ui_Donate" xml:space="preserve">
+    <value>Donate</value>
+  </data>
+  <data name="Ui_ENDTIME" xml:space="preserve">
+    <value>END TIME</value>
+  </data>
+  <data name="Ui_ERRORMSG" xml:space="preserve">
+    <value>ERROR MSG</value>
+  </data>
+  <data name="Ui_EmptyJob" xml:space="preserve">
+    <value>Empty Job</value>
+  </data>
+  <data name="Ui_EnableDarkTheme" xml:space="preserve">
+    <value>Enable Dark Theme</value>
+  </data>
+  <data name="Ui_File" xml:space="preserve">
+    <value>File</value>
+  </data>
+  <data name="Ui_FindBackupTaskDirectoryInFile" xml:space="preserve">
+    <value>Find backup task directory in file explorer</value>
+  </data>
+  <data name="Ui_Help" xml:space="preserve">
+    <value>Help</value>
+  </data>
+  <data name="Ui_Home" xml:space="preserve">
+    <value>Home</value>
+  </data>
+  <data name="Ui_ID" xml:space="preserve">
+    <value>ID</value>
+  </data>
+  <data name="Ui_KeepDateCreated" xml:space="preserve">
+    <value>Keep Date Created</value>
+  </data>
+  <data name="Ui_KeepDateModified" xml:space="preserve">
+    <value>Keep Date Modified</value>
+  </data>
+  <data name="Ui_Language" xml:space="preserve">
+    <value>Language</value>
+  </data>
+  <data name="Ui_LaunchNewInstance" xml:space="preserve">
+    <value>Launch New Instance</value>
+  </data>
+  <data name="Ui_MOVE" xml:space="preserve">
+    <value>MOVE</value>
+  </data>
+  <data name="Ui_MOVEDOWN" xml:space="preserve">
+    <value>MOVE DOWN</value>
+  </data>
+  <data name="Ui_MOVEUP" xml:space="preserve">
+    <value>MOVE UP</value>
+  </data>
+  <data name="Ui_MoveDownTask" xml:space="preserve">
+    <value>Move Down task</value>
+  </data>
+  <data name="Ui_MoveDownTask_2" xml:space="preserve">
+    <value>Move Down Task</value>
+  </data>
+  <data name="Ui_MoveFilesAndFolders" xml:space="preserve">
+    <value>Move files and folders</value>
+  </data>
+  <data name="Ui_MoveJob" xml:space="preserve">
+    <value>Move Job</value>
+  </data>
+  <data name="Ui_MoveUpTask" xml:space="preserve">
+    <value>Move Up task</value>
+  </data>
+  <data name="Ui_MoveUpTask_2" xml:space="preserve">
+    <value>Move Up Task</value>
+  </data>
+  <data name="Ui_New" xml:space="preserve">
+    <value>New</value>
+  </data>
+  <data name="Ui_OPENLOGFILE_Btn" xml:space="preserve">
+    <value>OPEN LOG FILE</value>
+  </data>
+  <data name="Ui_OPENLOGFOLDER" xml:space="preserve">
+    <value>OPEN LOG FOLDER</value>
+  </data>
+  <data name="Ui_OUTPUT" xml:space="preserve">
+    <value>OUTPUT</value>
+  </data>
+  <data name="Ui_Open" xml:space="preserve">
+    <value>Open</value>
+  </data>
+  <data name="Ui_OpenLogFile" xml:space="preserve">
+    <value>Open log file</value>
+  </data>
+  <data name="Ui_OpenTaskLogFile" xml:space="preserve">
+    <value>Open task log file</value>
+  </data>
+  <data name="Ui_OpenTaskLogFolder" xml:space="preserve">
+    <value>Open task log folder</value>
+  </data>
+  <data name="Ui_QUEUE" xml:space="preserve">
+    <value>QUEUE</value>
+  </data>
+  <data name="Ui_QUEUETIME" xml:space="preserve">
+    <value>QUEUE TIME</value>
+  </data>
+  <data name="Ui_QueueTask" xml:space="preserve">
+    <value>Queue task</value>
+  </data>
+  <data name="Ui_QueueTask_2" xml:space="preserve">
+    <value>Queue Task</value>
+  </data>
+  <data name="Ui_REMOVE" xml:space="preserve">
+    <value>REMOVE</value>
+  </data>
+  <data name="Ui_ROBOCOPYCOMMAND" xml:space="preserve">
+    <value>ROBOCOPY COMMAND</value>
+  </data>
+  <data name="Ui_ROBOCOPYPROGRESS" xml:space="preserve">
+    <value>ROBOCOPY PROGRESS</value>
+  </data>
+  <data name="Ui_Ready" xml:space="preserve">
+    <value>Ready</value>
+  </data>
+  <data name="Ui_RegisterShellExtensions" xml:space="preserve">
+    <value>Register Shell Extensions</value>
+  </data>
+  <data name="Ui_ReloadBackupTasks" xml:space="preserve">
+    <value>Reload backup tasks...</value>
+  </data>
+  <data name="Ui_RememberWindowsPositionSize" xml:space="preserve">
+    <value>Remember windows position/size.</value>
+  </data>
+  <data name="Ui_RemoveTask" xml:space="preserve">
+    <value>Remove task</value>
+  </data>
+  <data name="Ui_RemoveTask_2" xml:space="preserve">
+    <value>Remove Task</value>
+  </data>
+  <data name="Ui_Reset" xml:space="preserve">
+    <value>Reset</value>
+  </data>
+  <data name="Ui_RoboCopyOfficalHelp" xml:space="preserve">
+    <value>RoboCopy offical help</value>
+  </data>
+  <data name="Ui_RoboCopyOptions" xml:space="preserve">
+    <value>RoboCopy Options</value>
+  </data>
+  <data name="Ui_RobocopyProgressDisabled" xml:space="preserve">
+    <value>Robocopy progress disabled.</value>
+  </data>
+  <data name="Ui_Run" xml:space="preserve">
+    <value>Run</value>
+  </data>
+  <data name="Ui_RunAsAdministrator" xml:space="preserve">
+    <value>Run as Administrator</value>
+  </data>
+  <data name="Ui_RunAtSystemsStartup" xml:space="preserve">
+    <value>Run at Systems Startup</value>
+  </data>
+  <data name="Ui_SHOWLINENUMBERS" xml:space="preserve">
+    <value>SHOW LINE NUMBERS</value>
+  </data>
+  <data name="Ui_SHOWPROGRESS" xml:space="preserve">
+    <value>SHOW PROGRESS</value>
+  </data>
+  <data name="Ui_STARTTIME" xml:space="preserve">
+    <value>START TIME</value>
+  </data>
+  <data name="Ui_STATUS" xml:space="preserve">
+    <value>STATUS</value>
+  </data>
+  <data name="Ui_STOP_Btn" xml:space="preserve">
+    <value>STOP</value>
+  </data>
+  <data name="Ui_Save" xml:space="preserve">
+    <value>Save</value>
+  </data>
+  <data name="Ui_SaveAs" xml:space="preserve">
+    <value>Save As</value>
+  </data>
+  <data name="Ui_ScrollOutput" xml:space="preserve">
+    <value>Scroll Output</value>
+  </data>
+  <data name="Ui_SettingsFile" xml:space="preserve">
+    <value>Settings File</value>
+  </data>
+  <data name="Ui_SizeAllColumnsToFit" xml:space="preserve">
+    <value>Size All Columns to Fit</value>
+  </data>
+  <data name="Ui_SizeColumnToFit" xml:space="preserve">
+    <value>Size Column to Fit</value>
+  </data>
+  <data name="Ui_SourceDirectory" xml:space="preserve">
+    <value>Source Directory</value>
+  </data>
+  <data name="Ui_Stop" xml:space="preserve">
+    <value>Stop</value>
+  </data>
+  <data name="Ui_StopTask" xml:space="preserve">
+    <value>Stop task</value>
+  </data>
+  <data name="Ui_StopTask_2" xml:space="preserve">
+    <value>Stop Task</value>
+  </data>
+  <data name="Ui_SwapDirectories" xml:space="preserve">
+    <value>Swap Directories</value>
+  </data>
+  <data name="Ui_SynchronizationJob" xml:space="preserve">
+    <value>Synchronization Job</value>
+  </data>
+  <data name="Ui_TASKFILE" xml:space="preserve">
+    <value>TASK FILE:</value>
+  </data>
+  <data name="Ui_TASKNAME" xml:space="preserve">
+    <value>TASK NAME</value>
+  </data>
+  <data name="Ui_TESTRUN" xml:space="preserve">
+    <value>TEST RUN</value>
+  </data>
+  <data name="Ui_TaskQueue" xml:space="preserve">
+    <value>Task Queue</value>
+  </data>
+  <data name="Ui_UnregisterShellExtensions" xml:space="preserve">
+    <value>Unregister Shell Extensions</value>
+  </data>
+  <data name="Ui_WatchForChanges" xml:space="preserve">
+    <value>Watch for Changes</value>
+  </data>
+  <data name="Ui_WithTheCopyJobAllNew" xml:space="preserve">
+    <value>With the Copy job all new and modified files of source folder are also copied to destination folder. However files and folders which previously has been copied to the destination folder but doesn't exist anymore when the job runs, will be kept in the destination folder.</value>
+  </data>
+  <data name="Ui_WithTheMoveJobMoveAll" xml:space="preserve">
+    <value>With the Move job, move all files/folders from source location to destination location. All successfull moved files/folders are removed from the source.</value>
+  </data>
+  <data name="Ui_WithTheSynchronizationJobAllNew" xml:space="preserve">
+    <value>With the Synchronization job all new and modified files of source folder are mirrored to destination folder. Files and folders which don't exist anymore in the source folder when the job runs will be deleted in the destination folder.</value>
+  </data>
+  <data name="Ui_YourSupportIsMuchAppreciated" xml:space="preserve">
+    <value>Your support is much appreciated.</value>
+  </data>
+</root>

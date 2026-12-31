@@ -28,6 +28,7 @@
     using System.Runtime.CompilerServices;
     using System.Reflection;
     using SoftFluent.Windows;
+using ChoEazyCopy.Localization;
 
     #endregion NameSpaces
 
@@ -249,9 +250,9 @@
         #region Instance Data Members (Common Options)
 
         string _roboCopyFilePath;
-        [Category("1. Common Options")]
-        [Description("RoboCopy file path.")]
-        [DisplayName("RoboCopyFilePath")]
+        [LocalizedCategory("Cat_N1CommonOptions")]
+        [LocalizedDescription("Opt_RoboCopyFilePath")]
+        [LocalizedDisplayName("Name_RoboCopyFilePath")]
         [ChoPropertyInfo("roboCopyFilePath", DefaultValue = "RoboCopy.exe")]
         public string RoboCopyFilePath
         {
@@ -264,9 +265,9 @@
         }
 
         string _files;
-        [Category("1. Common Options")]
-        [Description("File(s) to copy (names/wildcards: default is \"*.*\").")]
-        [DisplayName("Files")]
+        [LocalizedCategory("Cat_N1CommonOptions")]
+        [LocalizedDescription("Opt_FileToCopy")]
+        [LocalizedDisplayName("Name_Files")]
         [ChoPropertyInfo("files", DefaultValue = "*.*")]
         public string Files
         {
@@ -279,9 +280,9 @@
         }
 
         string _additionalParams;
-        [Category("1. Common Options")]
-        [Description("Additional command line parameters (Optional).")]
-        [DisplayName("AdditionalParams")]
+        [LocalizedCategory("Cat_N1CommonOptions")]
+        [LocalizedDescription("Opt_AdditionalCommandLineParameters")]
+        [LocalizedDisplayName("Name_AdditionalParams")]
         [ChoPropertyInfo("additionalParams", DefaultValue = "")]
         [PropertyGridOptions(EditorDataTemplateResourceKey = "BigTextEditor")]
         public string AdditionalParams
@@ -295,9 +296,9 @@
         }
 
         string _precommands;
-        [Category("1. Common Options")]
-        [Description("Specify MS-DOS commands to run before robocopy operations, separated by ; (Optional).")]
-        [DisplayName("PreCommands")]
+        [LocalizedCategory("Cat_N1CommonOptions")]
+        [LocalizedDescription("Opt_SpecifyMSDOSCommandsToRun")]
+        [LocalizedDisplayName("Name_PreCommands")]
         [ChoPropertyInfo("precommands", DefaultValue = "")]
         //[Editor(typeof(ChoMultilineTextBoxEditor), typeof(ChoMultilineTextBoxEditor))]
         [PropertyGridOptions(EditorDataTemplateResourceKey = "BigTextEditor")]
@@ -312,9 +313,9 @@
         }
 
         string _postcommands;
-        [Category("1. Common Options")]
-        [Description("Specify MS-DOS commands to run after robocopy operations, separated by ; (Optional).")]
-        [DisplayName("Postcommands")]
+        [LocalizedCategory("Cat_N1CommonOptions")]
+        [LocalizedDescription("Opt_SpecifyMSDOSCommandsToRun_2")]
+        [LocalizedDisplayName("Name_Postcommands")]
         [ChoPropertyInfo("postcommands", DefaultValue = "")]
         //[Editor(typeof(ChoMultilineTextBoxEditor), typeof(ChoMultilineTextBoxEditor))]
         [PropertyGridOptions(EditorDataTemplateResourceKey = "BigTextEditor")]
@@ -329,9 +330,9 @@
         }
 
         string _comments;
-        [Category("1. Common Options")]
-        [Description("Short description of backup task.")]
-        [DisplayName("Comments")]
+        [LocalizedCategory("Cat_N1CommonOptions")]
+        [LocalizedDescription("Opt_ShortDescriptionOfBackupTask")]
+        [LocalizedDisplayName("Name_Comments")]
         [ChoPropertyInfo("comments", DefaultValue = "")]
         [PropertyGridOptions(EditorDataTemplateResourceKey = "BigTextEditor")]
         public string Comments
@@ -349,9 +350,9 @@
         #region Instance Data Members (Source Options)
 
         bool _copyNoEmptySubDirectories;
-        [Category("2. Source Options")]
-        [Description("Copy subdirectories, but not empty ones. (/S).")]
-        [DisplayName("CopyNoEmptySubDirectories")]
+        [LocalizedCategory("Cat_N2SourceOptions")]
+        [LocalizedDescription("Opt_CopySubdirectoriesButNotEmptyOnes")]
+        [LocalizedDisplayName("Name_CopyNoEmptySubDirectories")]
         [ChoPropertyInfo("copyNoEmptySubDirectories")]
         public bool CopyNoEmptySubDirectories
         {
@@ -364,9 +365,9 @@
         }
 
         bool _copySubDirectories;
-        [Category("2. Source Options")]
-        [Description("Copy subdirectories, including Empty ones. (/E).")]
-        [DisplayName("CopySubDirectories")]
+        [LocalizedCategory("Cat_N2SourceOptions")]
+        [LocalizedDescription("Opt_CopySubdirectoriesIncludingEmptyOnes")]
+        [LocalizedDisplayName("Name_CopySubDirectories")]
         [ChoPropertyInfo("copySubDirectories", DefaultValue = "true")]
         public bool CopySubDirectories
         {
@@ -384,9 +385,9 @@
         }
 
         ChoCopyFileFlags _copyFileFlags;
-        [Category("2. Source Options")]
-        [Description("What to copy for files (default is /COPY:DAT). (copyflags : D=Data, A=Attributes, T=Timestamps, S=Security=NTFS ACLs, O=Owner info, U=aUditing info). (/COPY:flags).")]
-        [DisplayName("CopyFlags")]
+        [LocalizedCategory("Cat_N2SourceOptions")]
+        [LocalizedDescription("Opt_WhatToCopyForFiles")]
+        [LocalizedDisplayName("Name_CopyFlags")]
         [ChoPropertyInfo("copyFlags", DefaultValue = "Data,Attributes,Timestamps")]
         //[Editor(typeof(CopyFlagsEditor), typeof(CopyFlagsEditor))]
         [XmlIgnore]
@@ -420,9 +421,9 @@
         }
 
         bool _copyFilesWithSecurity;
-        [Category("2. Source Options")]
-        [Description("Copy files with security (equivalent to /COPY:DATS). (/SEC).")]
-        [DisplayName("CopyFilesWithSecurity")]
+        [LocalizedCategory("Cat_N2SourceOptions")]
+        [LocalizedDescription("Opt_CopyFilesWithSecurity")]
+        [LocalizedDisplayName("Name_CopyFilesWithSecurity")]
         [ChoPropertyInfo("copyFilesWithSecurity")]
         public bool CopyFilesWithSecurity
         {
@@ -435,9 +436,9 @@
         }
 
         //bool _copyDirTimestamp;
-        //[Category("2. Source Options")]
-        //[Description("Copy Directory Timestamps. (/DCOPY:T).")]
-        //[DisplayName("CopyDirTimestamp")]
+        //[LocalizedCategory("Cat_N2SourceOptions")]
+        //[LocalizedDescription("Opt_CopyDirectoryTimestamps")]
+        //[LocalizedDisplayName("Name_CopyDirTimestamp")]
         //[ChoPropertyInfo("copyDirTimestamp")]
         //public bool CopyDirTimestamp
         //{
@@ -451,9 +452,9 @@
 
 
         ChoCopyDirFlags _copyDirFlags;
-        [Category("2. Source Options")]
-        [Description("What to copy in directories (default is /DCOPY:DA). (copyflags : D=Data, A=Attributes, T=Timestamps, X=Skip alt data streams). (/DCOPY:flags).")]
-        [DisplayName("CopyDirFlags")]
+        [LocalizedCategory("Cat_N2SourceOptions")]
+        [LocalizedDescription("Opt_WhatToCopyInDirectories")]
+        [LocalizedDisplayName("Name_CopyDirFlags")]
         [ChoPropertyInfo("copyDirFlags", DefaultValue = "Data,Attributes")]
         //[Editor(typeof(CopyFlagsEditor), typeof(CopyFlagsEditor))]
         [XmlIgnore]
@@ -488,9 +489,9 @@
 
 
         bool _copyFilesWithFileInfo;
-        [Category("2. Source Options")]
-        [Description("Copy all file info (equivalent to /COPY:DATSOU). (/COPYALL).")]
-        [DisplayName("CopyFilesWithFileInfo")]
+        [LocalizedCategory("Cat_N2SourceOptions")]
+        [LocalizedDescription("Opt_CopyAllFileInfo")]
+        [LocalizedDisplayName("Name_CopyFilesWithFileInfo")]
         [ChoPropertyInfo("copyFilesWithFileInfo")]
         public bool CopyFilesWithFileInfo
         {
@@ -503,9 +504,9 @@
         }
 
         bool _copyFilesWithNoFileInfo;
-        [Category("2. Source Options")]
-        [Description("Copy no file info (useful with /PURGE). (/NOCOPY).")]
-        [DisplayName("CopyFilesWithNoFileInfo")]
+        [LocalizedCategory("Cat_N2SourceOptions")]
+        [LocalizedDescription("Opt_CopyNoFileInfo")]
+        [LocalizedDisplayName("Name_CopyFilesWithNoFileInfo")]
         [ChoPropertyInfo("copyFilesWithNoFileInfo")]
         public bool CopyFilesWithNoFileInfo
         {
@@ -518,9 +519,9 @@
         }
 
         bool _copyOnlyFilesWithArchiveAttributes;
-        [Category("2. Source Options")]
-        [Description("Copy only files with the Archive attribute set. (/A).")]
-        [DisplayName("CopyOnlyFilesWithArchiveAttributes")]
+        [LocalizedCategory("Cat_N2SourceOptions")]
+        [LocalizedDescription("Opt_CopyOnlyFilesWithTheArchive")]
+        [LocalizedDisplayName("Name_CopyOnlyFilesWithArchiveAttributes")]
         [ChoPropertyInfo("copyOnlyFilesWithArchiveAttributes")]
         public bool CopyOnlyFilesWithArchiveAttributes
         {
@@ -533,9 +534,9 @@
         }
 
         bool _copyOnlyFilesWithArchiveAttributesAndReset;
-        [Category("2. Source Options")]
-        [Description("Copy only files with the Archive attribute and reset it. (/M).")]
-        [DisplayName("CopyOnlyFilesWithArchiveAttributesAndReset")]
+        [LocalizedCategory("Cat_N2SourceOptions")]
+        [LocalizedDescription("Opt_CopyOnlyFilesWithTheArchive_2")]
+        [LocalizedDisplayName("Name_CopyOnlyFilesWithArchiveAttributesAndReset")]
         [ChoPropertyInfo("copyOnlyFilesWithArchiveAttributesAndReset")]
         public bool CopyOnlyFilesWithArchiveAttributesAndReset
         {
@@ -548,9 +549,9 @@
         }
 
         uint _onlyCopyNLevels;
-        [Category("2. Source Options")]
-        [Description("Only copy the top n levels of the source directory tree. 0 - all levels. (/LEV:n).")]
-        [DisplayName("OnlyCopyNLevels")]
+        [LocalizedCategory("Cat_N2SourceOptions")]
+        [LocalizedDescription("Opt_OnlyCopyTheTopNLevels")]
+        [LocalizedDisplayName("Name_OnlyCopyNLevels")]
         [ChoPropertyInfo("onlyCopyNLevels")]
         [PropertyGridOptions(EditorDataTemplateResourceKey = "NumericDropDownListEditor")]
         public uint OnlyCopyNLevels
@@ -564,9 +565,9 @@
         }
 
         uint _excludeFilesOlderThanNDays;
-        [Category("2. Source Options")]
-        [Description("MAXimum file AGE - exclude files older than n days/date. (/MAXAGE:n).")]
-        [DisplayName("ExcludeFilesOlderThanNDays")]
+        [LocalizedCategory("Cat_N2SourceOptions")]
+        [LocalizedDescription("Opt_MAXimumFileAGEExcludeFilesOlder")]
+        [LocalizedDisplayName("Name_ExcludeFilesOlderThanNDays")]
         [ChoPropertyInfo("excludeFilesOlderThanNDays")]
         [PropertyGridOptions(EditorDataTemplateResourceKey = "NumericDropDownListEditor")]
         public uint ExcludeFilesOlderThanNDays
@@ -580,9 +581,9 @@
         }
 
         uint _excludeFilesNewerThanNDays;
-        [Category("2. Source Options")]
-        [Description("MINimum file AGE - exclude files newer than n days/date. (/MINAGE:n).")]
-        [DisplayName("ExcludeFilesNewerThanNDays")]
+        [LocalizedCategory("Cat_N2SourceOptions")]
+        [LocalizedDescription("Opt_MINimumFileAGEExcludeFilesNewer")]
+        [LocalizedDisplayName("Name_ExcludeFilesNewerThanNDays")]
         [ChoPropertyInfo("excludeFilesNewerThanNDays")]
         [PropertyGridOptions(EditorDataTemplateResourceKey = "NumericDropDownListEditor")]
         public uint ExcludeFilesNewerThanNDays
@@ -596,9 +597,9 @@
         }
 
         bool _assumeFATFileTimes;
-        [Category("2. Source Options")]
-        [Description("assume FAT File Times (2-second granularity). (/FFT).")]
-        [DisplayName("AssumeFATFileTimes")]
+        [LocalizedCategory("Cat_N2SourceOptions")]
+        [LocalizedDescription("Opt_AssumeFATFileTimes")]
+        [LocalizedDisplayName("Name_AssumeFATFileTimes")]
         [ChoPropertyInfo("assumeFATFileTimes")]
         public bool AssumeFATFileTimes
         {
@@ -611,9 +612,9 @@
         }
 
         bool _turnOffLongPath;
-        [Category("2. Source Options")]
-        [Description("Turn off very long path (> 256 characters) support. (/256).")]
-        [DisplayName("TurnOffLongPath")]
+        [LocalizedCategory("Cat_N2SourceOptions")]
+        [LocalizedDescription("Opt_TurnOffVeryLongPathSupport")]
+        [LocalizedDisplayName("Name_TurnOffLongPath")]
         [ChoPropertyInfo("turnOffLongPath")]
         public bool TurnOffLongPath
         {
@@ -630,9 +631,9 @@
         #region Instance Data Members (Destination Options)
 
         ChoFileAttributes _addFileAttributes;
-        [Category("3. Destination Options")]
-        [Description("Add the given attributes to copied files. (/A+:[RASHCNET]).")]
-        [DisplayName("AddFileAttributes")]
+        [LocalizedCategory("Cat_N3DestinationOptions")]
+        [LocalizedDescription("Opt_AddTheGivenAttributesToCopied")]
+        [LocalizedDisplayName("Name_AddFileAttributes")]
         [ChoPropertyInfo("addFileAttributes", DefaultValue = "")]
         //[Editor(typeof(FileAttributesEditor), typeof(FileAttributesEditor))]
         [XmlIgnore]
@@ -667,9 +668,9 @@
         }
 
         ChoFileAttributes _removeFileAttributes;
-        [Category("3. Destination Options")]
-        [Description("Remove the given Attributes from copied files. (/A-:[RASHCNET]).")]
-        [DisplayName("RemoveFileAttributes")]
+        [LocalizedCategory("Cat_N3DestinationOptions")]
+        [LocalizedDescription("Opt_RemoveTheGivenAttributesFromCopied")]
+        [LocalizedDisplayName("Name_RemoveFileAttributes")]
         [ChoPropertyInfo("removeFileAttributes", DefaultValue = "")]
         //[Editor(typeof(FileAttributesEditor), typeof(FileAttributesEditor))]
         [XmlIgnore]
@@ -703,9 +704,9 @@
         }
 
         bool _createFATFileNames;
-        [Category("3. Destination Options")]
-        [Description("Create destination files using 8.3 FAT file names only. (/FAT).")]
-        [DisplayName("CreateFATFileNames")]
+        [LocalizedCategory("Cat_N3DestinationOptions")]
+        [LocalizedDescription("Opt_CreateDestinationFilesUsing83")]
+        [LocalizedDisplayName("Name_CreateFATFileNames")]
         [ChoPropertyInfo("createFATFileNames")]
         public bool CreateFATFileNames
         {
@@ -718,9 +719,9 @@
         }
 
         bool _createDirTree;
-        [Category("3. Destination Options")]
-        [Description("Create directory tree and zero-length files only. (/CREATE).")]
-        [DisplayName("CreateDirTree")]
+        [LocalizedCategory("Cat_N3DestinationOptions")]
+        [LocalizedDescription("Opt_CreateDirectoryTreeAndZeroLength")]
+        [LocalizedDisplayName("Name_CreateDirTree")]
         [ChoPropertyInfo("createDirTree")]
         public bool CreateDirTree
         {
@@ -733,9 +734,9 @@
         }
 
         bool _compensateOneHourDSTTimeDiff;
-        [Category("3. Destination Options")]
-        [Description("Compensate for one-hour DST time differences. (/DST).")]
-        [DisplayName("CompensateOneHourDSTTimeDiff")]
+        [LocalizedCategory("Cat_N3DestinationOptions")]
+        [LocalizedDescription("Opt_CompensateForOneHourDSTTime")]
+        [LocalizedDisplayName("Name_CompensateOneHourDSTTimeDiff")]
         [ChoPropertyInfo("compensateOneHourDSTTimeDiff")]
         public bool CompensateOneHourDSTTimeDiff
         {
@@ -752,9 +753,9 @@
         #region Instance Data Members (Copy Options)
 
         bool _listOnly;
-        [Category("4. Copy Options")]
-        [Description("List only - don't copy, timestamp or delete any files. (/L).")]
-        [DisplayName("ListOnly")]
+        [LocalizedCategory("Cat_N4CopyOptions")]
+        [LocalizedDescription("Opt_ListOnlyDonTCopyTimestamp")]
+        [LocalizedDisplayName("Name_ListOnly")]
         [ChoPropertyInfo("listOnly")]
         public bool ListOnly
         {
@@ -767,9 +768,9 @@
         }
 
         ChoFileMoveAttributes _moveFilesAndDirectories;
-        [Category("4. Copy Options")]
-        [Description("Move files and dirs (delete from source after copying). (/MOV or /MOVE).")]
-        [DisplayName("MoveFilesAndDirectories")]
+        [LocalizedCategory("Cat_N4CopyOptions")]
+        [LocalizedDescription("Opt_MoveFilesAndDirs")]
+        [LocalizedDisplayName("Name_MoveFilesAndDirectories")]
         [ChoPropertyInfo("moveFilesAndDirectories", DefaultValue = "None")]
         //[Editor(typeof(FileMoveSelectionAttributesEditor), typeof(FileMoveSelectionAttributesEditor))]
         public ChoFileMoveAttributes MoveFilesAndDirectories
@@ -790,9 +791,9 @@
 
 
         bool _copySymbolicLinks;
-        [Category("4. Copy Options")]
-        [Description("Copy symbolic links versus the target. (/SL).")]
-        [DisplayName("CopySymbolicLinks")]
+        [LocalizedCategory("Cat_N4CopyOptions")]
+        [LocalizedDescription("Opt_CopySymbolicLinksVersusTheTarget")]
+        [LocalizedDisplayName("Name_CopySymbolicLinks")]
         [ChoPropertyInfo("copySymbolicLinks")]
         public bool CopySymbolicLinks
         {
@@ -805,9 +806,9 @@
         }
 
         bool _copyFilesRestartableMode;
-        [Category("4. Copy Options")]
-        [Description("Copy files in restartable mode. (/Z).")]
-        [DisplayName("CopyFilesRestartableMode")]
+        [LocalizedCategory("Cat_N4CopyOptions")]
+        [LocalizedDescription("Opt_CopyFilesInRestartableMode")]
+        [LocalizedDisplayName("Name_CopyFilesRestartableMode")]
         [ChoPropertyInfo("copyFilesRestartableMode")]
         public bool CopyFilesRestartableMode
         {
@@ -820,9 +821,9 @@
         }
 
         bool _copyFilesBackupMode;
-        [Category("4. Copy Options")]
-        [Description("Copy files in Backup mode. (/B).")]
-        [DisplayName("CopyFilesBackupMode")]
+        [LocalizedCategory("Cat_N4CopyOptions")]
+        [LocalizedDescription("Opt_CopyFilesInBackupMode")]
+        [LocalizedDisplayName("Name_CopyFilesBackupMode")]
         [ChoPropertyInfo("copyFilesBackupMode")]
         public bool CopyFilesBackupMode
         {
@@ -835,9 +836,9 @@
         }
 
         bool _unbufferredIOCopy;
-        [Category("4. Copy Options")]
-        [Description("Copy using unbuffered I/O (recommended for large files). (/J)")]
-        [DisplayName("UnbufferredIOCopy")]
+        [LocalizedCategory("Cat_N4CopyOptions")]
+        [LocalizedDescription("Opt_CopyUsingUnbufferedIO")]
+        [LocalizedDisplayName("Name_UnbufferredIOCopy")]
         [ChoPropertyInfo("unbufferredIOCopy")]
         public bool UnbufferredIOCopy
         {
@@ -850,9 +851,9 @@
         }
 
         bool _copyWithoutWindowsCopyOffload;
-        [Category("4. Copy Options")]
-        [Description("Copy files without using the Windows Copy Offload mechanism. (/NOOFFLOAD).")]
-        [DisplayName("CopyWithoutWindowsCopyOffload")]
+        [LocalizedCategory("Cat_N4CopyOptions")]
+        [LocalizedDescription("Opt_CopyFilesWithoutUsingTheWindows")]
+        [LocalizedDisplayName("Name_CopyWithoutWindowsCopyOffload")]
         [ChoPropertyInfo("copyWithoutWindowsCopyOffload")]
         public bool CopyWithoutWindowsCopyOffload
         {
@@ -865,9 +866,9 @@
         }
 
         bool _encrptFileEFSRawMode;
-        [Category("4. Copy Options")]
-        [Description("Copy all encrypted files in EFS RAW mode. (/EFSRAW).")]
-        [DisplayName("EncrptFileEFSRawMode")]
+        [LocalizedCategory("Cat_N4CopyOptions")]
+        [LocalizedDescription("Opt_CopyAllEncryptedFilesInEFS")]
+        [LocalizedDisplayName("Name_EncrptFileEFSRawMode")]
         [ChoPropertyInfo("encrptFileEFSRawMode")]
         public bool EncrptFileEFSRawMode
         {
@@ -880,9 +881,9 @@
         }
 
         bool _fixFileTimeOnFiles;
-        [Category("4. Copy Options")]
-        [Description("Fix file times on all files, even skipped files. (/TIMFIX).")]
-        [DisplayName("FixFileTimeOnFiles")]
+        [LocalizedCategory("Cat_N4CopyOptions")]
+        [LocalizedDescription("Opt_FixFileTimesOnAllFiles")]
+        [LocalizedDisplayName("Name_FixFileTimeOnFiles")]
         [ChoPropertyInfo("fixFileTimeOnFiles")]
         public bool FixFileTimeOnFiles
         {
@@ -895,9 +896,9 @@
         }
 
         bool _excludeOlderFiles;
-        [Category("4. Copy Options")]
-        [Description("eXclude Older files. (/XO).")]
-        [DisplayName("ExcludeOlderFiles")]
+        [LocalizedCategory("Cat_N4CopyOptions")]
+        [LocalizedDescription("Opt_EXcludeOlderFiles")]
+        [LocalizedDisplayName("Name_ExcludeOlderFiles")]
         [ChoPropertyInfo("excludeOlderFiles")]
         public bool ExcludeOlderFiles
         {
@@ -910,9 +911,9 @@
         }
 
         bool _excludeChangedFiles;
-        [Category("4. Copy Options")]
-        [Description("eXclude Changed files. (/XC).")]
-        [DisplayName("ExcludeChangedFiles")]
+        [LocalizedCategory("Cat_N4CopyOptions")]
+        [LocalizedDescription("Opt_EXcludeChangedFiles")]
+        [LocalizedDisplayName("Name_ExcludeChangedFiles")]
         [ChoPropertyInfo("excludeChangedFiles")]
         public bool ExcludeChangedFiles
         {
@@ -925,9 +926,9 @@
         }
 
         bool _excludeNewerFiles;
-        [Category("4. Copy Options")]
-        [Description("eXclude Newer files. (/XN).")]
-        [DisplayName("ExcludeNewerFiles")]
+        [LocalizedCategory("Cat_N4CopyOptions")]
+        [LocalizedDescription("Opt_EXcludeNewerFiles")]
+        [LocalizedDisplayName("Name_ExcludeNewerFiles")]
         [ChoPropertyInfo("excludeNewerFiles")]
         public bool ExcludeNewerFiles
         {
@@ -940,9 +941,9 @@
         }
 
         bool _excludeExtraFilesAndDirs;
-        [Category("4. Copy Options")]
-        [Description("eXclude eXtra files and directories. (/XX).")]
-        [DisplayName("ExcludeExtraFilesAndDirs")]
+        [LocalizedCategory("Cat_N4CopyOptions")]
+        [LocalizedDescription("Opt_EXcludeEXtraFilesAndDirectories")]
+        [LocalizedDisplayName("Name_ExcludeExtraFilesAndDirs")]
         [ChoPropertyInfo("excludeExtraFilesAndDirs")]
         public bool ExcludeExtraFilesAndDirs
         {
@@ -955,9 +956,9 @@
         }
 
         string _excludeFilesWithGivenNames;
-        [Category("4. Copy Options")]
-        [Description("eXclude Files matching given names/paths/wildcards. Separate names with ;. (/XF).")]
-        [DisplayName("ExcludeFilesWithGivenNames")]
+        [LocalizedCategory("Cat_N4CopyOptions")]
+        [LocalizedDescription("Opt_EXcludeFilesMatchingGivenNamesPaths")]
+        [LocalizedDisplayName("Name_ExcludeFilesWithGivenNames")]
         [ChoPropertyInfo("excludeFilesWithGivenNames", DefaultValue = "")]
         //[Editor(typeof(ChoPropertyGridFilePicker), typeof(ChoPropertyGridFilePicker))]
         [PropertyGridOptions(EditorDataTemplateResourceKey = "BigTextEditor")]
@@ -972,9 +973,9 @@
         }
 
         string _excludeDirsWithGivenNames;
-        [Category("4. Copy Options")]
-        [Description("eXclude Directories matching given names/paths. Separate names with ;. (/XD).")]
-        [DisplayName("ExcludeDirsWithGivenNames")]
+        [LocalizedCategory("Cat_N4CopyOptions")]
+        [LocalizedDescription("Opt_EXcludeDirectoriesMatchingGivenNamesPaths")]
+        [LocalizedDisplayName("Name_ExcludeDirsWithGivenNames")]
         [ChoPropertyInfo("excludeDirsWithGivenNames", DefaultValue = "")]
         //[Editor(typeof(ChoPropertyGridFolderPicker), typeof(ChoPropertyGridFolderPicker))]
         [PropertyGridOptions(EditorDataTemplateResourceKey = "BigTextEditor")]
@@ -989,9 +990,9 @@
         }
 
         ChoFileSelectionAttributes _includeFilesWithGivenAttributes;
-        [Category("4. Copy Options")]
-        [Description("Include only files with any of the given Attributes set. (/IA:[RASHCNETO]).")]
-        [DisplayName("IncludeFilesWithGivenAttributes")]
+        [LocalizedCategory("Cat_N4CopyOptions")]
+        [LocalizedDescription("Opt_IncludeOnlyFilesWithAnyOf")]
+        [LocalizedDisplayName("Name_IncludeFilesWithGivenAttributes")]
         [ChoPropertyInfo("includeFilesWithGivenAttributes", DefaultValue = "")]
         //[Editor(typeof(FileSelectionAttributesEditor), typeof(FileSelectionAttributesEditor))]
         [XmlIgnore]
@@ -1025,9 +1026,9 @@
         }
 
         ChoFileSelectionAttributes _excludeFilesWithGivenAttributes;
-        [Category("4. Copy Options")]
-        [Description("eXclude files with any of the given Attributes set. (/XA:[RASHCNETO]).")]
-        [DisplayName("ExcludeFilesWithGivenAttributes")]
+        [LocalizedCategory("Cat_N4CopyOptions")]
+        [LocalizedDescription("Opt_EXcludeFilesWithAnyOfThe")]
+        [LocalizedDisplayName("Name_ExcludeFilesWithGivenAttributes")]
         [ChoPropertyInfo("excludeFilesWithGivenAttributes", DefaultValue = "")]
         //[Editor(typeof(FileSelectionAttributesEditor), typeof(FileSelectionAttributesEditor))]
         [XmlIgnore]
@@ -1061,9 +1062,9 @@
         }
 
         bool _overrideModifiedFiles;
-        [Category("4. Copy Options")]
-        [Description("Include Modified files (differing change times). Otherwise the same. These files are not copied by default;. (/IM).")]
-        [DisplayName("OverrideModifiedFiles")]
+        [LocalizedCategory("Cat_N4CopyOptions")]
+        [LocalizedDescription("Opt_IncludeModifiedFilesOtherwiseTheSame")]
+        [LocalizedDisplayName("Name_OverrideModifiedFiles")]
         [ChoPropertyInfo("overrideModifiedFiles")]
         public bool OverrideModifiedFiles
         {
@@ -1076,9 +1077,9 @@
         }
 
         bool _includeSameFiles;
-        [Category("4. Copy Options")]
-        [Description("Include Same files. Overwrite files even if they are already the same. (/IS).")]
-        [DisplayName("IncludeSameFiles")]
+        [LocalizedCategory("Cat_N4CopyOptions")]
+        [LocalizedDescription("Opt_IncludeSameFilesOverwriteFilesEven")]
+        [LocalizedDisplayName("Name_IncludeSameFiles")]
         [ChoPropertyInfo("includeSameFiles")]
         public bool IncludeSameFiles
         {
@@ -1091,9 +1092,9 @@
         }
 
         bool _includeTweakedFiles;
-        [Category("4. Copy Options")]
-        [Description("Include Tweaked files. (/IT).")]
-        [DisplayName("IncludeTweakedFiles")]
+        [LocalizedCategory("Cat_N4CopyOptions")]
+        [LocalizedDescription("Opt_IncludeTweakedFiles")]
+        [LocalizedDisplayName("Name_IncludeTweakedFiles")]
         [ChoPropertyInfo("includeTweakedFiles")]
         public bool IncludeTweakedFiles
         {
@@ -1106,9 +1107,9 @@
         }
 
         bool _excludeJunctionPoints;
-        [Category("4. Copy Options")]
-        [Description("eXclude Junction points and symbolic links. (normally included by default). (/XJ).")]
-        [DisplayName("ExcludeJunctionPoints")]
+        [LocalizedCategory("Cat_N4CopyOptions")]
+        [LocalizedDescription("Opt_EXcludeJunctionPointsAndSymbolicLinks")]
+        [LocalizedDisplayName("Name_ExcludeJunctionPoints")]
         [ChoPropertyInfo("excludeJunctionPoints")]
         public bool ExcludeJunctionPoints
         {
@@ -1121,9 +1122,9 @@
         }
 
         bool _excludeJunctionPointsForDirs;
-        [Category("4. Copy Options")]
-        [Description("eXclude Junction points and symbolic links for source directories. (/XJD).")]
-        [DisplayName("ExcludeJunctionPointsForDirs")]
+        [LocalizedCategory("Cat_N4CopyOptions")]
+        [LocalizedDescription("Opt_EXcludeJunctionPointsAndSymbolicLinks_2")]
+        [LocalizedDisplayName("Name_ExcludeJunctionPointsForDirs")]
         [ChoPropertyInfo("excludeJunctionPointsForDirs")]
         public bool ExcludeJunctionPointsForDirs
         {
@@ -1136,9 +1137,9 @@
         }
 
         bool _excludeJunctionPointsForFiles;
-        [Category("4. Copy Options")]
-        [Description("eXclude symbolic links for source files. (/XJF).")]
-        [DisplayName("ExcludeJunctionPointsForFiles")]
+        [LocalizedCategory("Cat_N4CopyOptions")]
+        [LocalizedDescription("Opt_EXcludeSymbolicLinksForSourceFiles")]
+        [LocalizedDisplayName("Name_ExcludeJunctionPointsForFiles")]
         [ChoPropertyInfo("excludeJunctionPointsForFiles")]
         public bool ExcludeJunctionPointsForFiles
         {
@@ -1151,9 +1152,9 @@
         }
 
         uint _excludeFilesBiggerThanNBytes;
-        [Category("4. Copy Options")]
-        [Description("MAXimum file size - exclude files bigger than n bytes. (/MAX:n).")]
-        [DisplayName("ExcludeFilesBiggerThanNBytes")]
+        [LocalizedCategory("Cat_N4CopyOptions")]
+        [LocalizedDescription("Opt_MAXimumFileSizeExcludeFilesBigger")]
+        [LocalizedDisplayName("Name_ExcludeFilesBiggerThanNBytes")]
         [ChoPropertyInfo("excludeFilesBiggerThanNBytes")]
         [PropertyGridOptions(EditorDataTemplateResourceKey = "NumericDropDownListEditor")]
         public uint ExcludeFilesBiggerThanNBytes
@@ -1167,9 +1168,9 @@
         }
 
         uint _excludeFilesSmallerThanNBytes;
-        [Category("4. Copy Options")]
-        [Description("MINimum file size - exclude files smaller than n bytes. (/MIN:n).")]
-        [DisplayName("ExcludeFilesSmallerThanNBytes")]
+        [LocalizedCategory("Cat_N4CopyOptions")]
+        [LocalizedDescription("Opt_MINimumFileSizeExcludeFilesSmaller")]
+        [LocalizedDisplayName("Name_ExcludeFilesSmallerThanNBytes")]
         [ChoPropertyInfo("excludeFilesSmallerThanNBytes")]
         [PropertyGridOptions(EditorDataTemplateResourceKey = "NumericDropDownListEditor")]
         public uint ExcludeFilesSmallerThanNBytes
@@ -1183,9 +1184,9 @@
         }
 
         uint _excludeFilesUnusedSinceNDays;
-        [Category("4. Copy Options")]
-        [Description("MAXimum Last Access Date - exclude files unused since n. (/MAXLAD:n).")]
-        [DisplayName("ExcludeFilesUnusedSinceNDays")]
+        [LocalizedCategory("Cat_N4CopyOptions")]
+        [LocalizedDescription("Opt_MAXimumLastAccessDateExcludeFiles")]
+        [LocalizedDisplayName("Name_ExcludeFilesUnusedSinceNDays")]
         [ChoPropertyInfo("excludeFilesUnusedSinceNDays")]
         [PropertyGridOptions(EditorDataTemplateResourceKey = "NumericDropDownListEditor")]
         public uint ExcludeFilesUnusedSinceNDays
@@ -1199,9 +1200,9 @@
         }
 
         uint _excludeFilesUsedSinceNDays;
-        [Category("4. Copy Options")]
-        [Description("MINimum Last Access Date - exclude files used since n. (If n < 1900 then n = n days, else n = YYYYMMDD date). (/MINLAD:n).")]
-        [DisplayName("ExcludeFilesUsedSinceNDays")]
+        [LocalizedCategory("Cat_N4CopyOptions")]
+        [LocalizedDescription("Opt_MINimumLastAccessDateExcludeFiles")]
+        [LocalizedDisplayName("Name_ExcludeFilesUsedSinceNDays")]
         [ChoPropertyInfo("excludeFilesUsedSinceNDays")]
         [PropertyGridOptions(EditorDataTemplateResourceKey = "NumericDropDownListEditor")]
         public uint ExcludeFilesUsedSinceNDays
@@ -1215,9 +1216,9 @@
         }
 
         bool _mirrorDirTree;
-        [Category("4. Copy Options")]
-        [Description("Mirror a directory tree (equivalent to /E plus /PURGE). (/MIR).")]
-        [DisplayName("MirrorDirTree")]
+        [LocalizedCategory("Cat_N4CopyOptions")]
+        [LocalizedDescription("Opt_MirrorADirectoryTree")]
+        [LocalizedDisplayName("Name_MirrorDirTree")]
         [ChoPropertyInfo("mirrorDirTree")]
         public bool MirrorDirTree
         {
@@ -1230,9 +1231,9 @@
         }
 
         bool _delDestFileDirIfNotExistsInSource;
-        [Category("4. Copy Options")]
-        [Description("Delete dest files/dirs that no longer exist in source. (/PURGE).")]
-        [DisplayName("DelDestFileDirIfNotExistsInSource")]
+        [LocalizedCategory("Cat_N4CopyOptions")]
+        [LocalizedDescription("Opt_DeleteDestFilesDirsThatNo")]
+        [LocalizedDisplayName("Name_DelDestFileDirIfNotExistsInSource")]
         [ChoPropertyInfo("delDestFileDirIfNotExistsInSource")]
         public bool DelDestFileDirIfNotExistsInSource
         {
@@ -1245,9 +1246,9 @@
         }
 
         bool _excludeLonelyFilesAndDirs;
-        [Category("4. Copy Options")]
-        [Description("eXclude Lonely files and directories. (/XL).")]
-        [DisplayName("ExcludeLonelyFilesAndDirs")]
+        [LocalizedCategory("Cat_N4CopyOptions")]
+        [LocalizedDescription("Opt_EXcludeLonelyFilesAndDirectories")]
+        [LocalizedDisplayName("Name_ExcludeLonelyFilesAndDirs")]
         [ChoPropertyInfo("excludeLonelyFilesAndDirs")]
         public bool ExcludeLonelyFilesAndDirs
         {
@@ -1260,9 +1261,9 @@
         }
 
         bool _fixFileSecurityOnFiles;
-        [Category("4. Copy Options")]
-        [Description("Fix file security on all files, even skipped files. (/SECFIX).")]
-        [DisplayName("FixFileSecurityOnFiles")]
+        [LocalizedCategory("Cat_N4CopyOptions")]
+        [LocalizedDescription("Opt_FixFileSecurityOnAllFiles")]
+        [LocalizedDisplayName("Name_FixFileSecurityOnFiles")]
         [ChoPropertyInfo("fixFileSecurityOnFiles")]
         public bool FixFileSecurityOnFiles
         {
@@ -1275,9 +1276,9 @@
         }
 
         bool _fallbackCopyFilesMode;
-        [Category("4. Copy Options")]
-        [Description("Use restartable mode; if access denied use Backup mode. (/ZB).")]
-        [DisplayName("FallbackCopyFilesMode")]
+        [LocalizedCategory("Cat_N4CopyOptions")]
+        [LocalizedDescription("Opt_UseRestartableModeIfAccessDenied")]
+        [LocalizedDisplayName("Name_FallbackCopyFilesMode")]
         [ChoPropertyInfo("fallbackCopyFilesMode")]
         public bool FallbackCopyFilesMode
         {
@@ -1290,9 +1291,9 @@
         }
 
         uint _interPacketGapInMS;
-        [Category("4. Copy Options")]
-        [Description("Inter-Packet Gap (ms), to free bandwidth on slow lines. (/IPG:n).")]
-        [DisplayName("InterPacketGapInMS")]
+        [LocalizedCategory("Cat_N4CopyOptions")]
+        [LocalizedDescription("Opt_InterPacketGapToFreeBandwidth")]
+        [LocalizedDisplayName("Name_InterPacketGapInMS")]
         [ChoPropertyInfo("interPacketGapInMS")]
         public uint InterPacketGapInMS
         {
@@ -1305,9 +1306,9 @@
         }
 
         private uint _multithreadCopy;
-        [Category("4. Copy Options")]
-        [Description("Do multi-threaded copies with n threads (default 8). n must be at least 1 and not greater than 128. This option is incompatible with the /IPG and /EFSRAW options. Redirect output using /LOG option for better performance. (/MT[:n]).")]
-        [DisplayName("MultithreadCopy")]
+        [LocalizedCategory("Cat_N4CopyOptions")]
+        [LocalizedDescription("Opt_DoMultiThreadedCopiesWithN")]
+        [LocalizedDisplayName("Name_MultithreadCopy")]
         [ChoPropertyInfo("multithreadCopy", DefaultValue = "0")]
         [PropertyGridOptions(EditorDataTemplateResourceKey = "NumericDropDownListEditor")]
         public uint MultithreadCopy
@@ -1324,9 +1325,9 @@
         }
 
         bool _copyNODirInfo;
-        [Category("4. Copy Options")]
-        [Description("COPY NO directory info (by default /DCOPY:DA is done). (/NODCOPY).")]
-        [DisplayName("CopyNODirInfo")]
+        [LocalizedCategory("Cat_N4CopyOptions")]
+        [LocalizedDescription("Opt_COPYNODirectoryInfo")]
+        [LocalizedDisplayName("Name_CopyNODirInfo")]
         [ChoPropertyInfo("copyNODirInfo")]
         public bool CopyNODirInfo
         {
@@ -1344,9 +1345,9 @@
         const string DefaultNoOfRetries = "1000000";
 
         uint _noOfRetries;
-        [Category("5. Monitoring Options")]
-        [Description("Number of Retries on failed copies: default 1 million. (/R:n).")]
-        [DisplayName("NoOfRetries")]
+        [LocalizedCategory("Cat_N5MonitoringOptions")]
+        [LocalizedDescription("Opt_NumberOfRetriesOnFailedCopies")]
+        [LocalizedDisplayName("Name_NoOfRetries")]
         [ChoPropertyInfo("noOfRetries", DefaultValue = DefaultNoOfRetries)]
         [PropertyGridOptions(EditorDataTemplateResourceKey = "NumericDropDownListEditor")]
         public uint NoOfRetries
@@ -1362,9 +1363,9 @@
         const string DefaultWaitTimeBetweenRetries = "30";
 
         uint _waitTimeBetweenRetries;
-        [Category("5. Monitoring Options")]
-        [Description("Wait time between retries: default is 30 seconds. (/W:n).")]
-        [DisplayName("WaitTimeBetweenRetries")]
+        [LocalizedCategory("Cat_N5MonitoringOptions")]
+        [LocalizedDescription("Opt_WaitTimeBetweenRetriesDefaultIs")]
+        [LocalizedDisplayName("Name_WaitTimeBetweenRetries")]
         [ChoPropertyInfo("waitTimeBetweenRetries", DefaultValue = DefaultWaitTimeBetweenRetries)]
         [PropertyGridOptions(EditorDataTemplateResourceKey = "NumericDropDownListEditor")]
         public uint WaitTimeBetweenRetries
@@ -1378,9 +1379,9 @@
         }
 
         bool _saveRetrySettingsToRegistry;
-        [Category("5. Monitoring Options")]
-        [Description("Save /R:n and /W:n in the Registry as default settings. (/REG).")]
-        [DisplayName("SaveRetrySettingsToRegistry")]
+        [LocalizedCategory("Cat_N5MonitoringOptions")]
+        [LocalizedDescription("Opt_SaveRNAndWN")]
+        [LocalizedDisplayName("Name_SaveRetrySettingsToRegistry")]
         [ChoPropertyInfo("saveRetrySettingsToRegistry")]
         public bool SaveRetrySettingsToRegistry
         {
@@ -1393,9 +1394,9 @@
         }
 
         bool _waitForSharenames;
-        [Category("5. Monitoring Options")]
-        [Description("Wait for sharenames to be defined (retry error 67). (/TBD).")]
-        [DisplayName("WaitForSharenames")]
+        [LocalizedCategory("Cat_N5MonitoringOptions")]
+        [LocalizedDescription("Opt_WaitForSharenamesToBeDefined")]
+        [LocalizedDisplayName("Name_WaitForSharenames")]
         [ChoPropertyInfo("waitForSharenames")]
         public bool WaitForSharenames
         {
@@ -1408,9 +1409,9 @@
         }
 
         uint _runAgainWithNoChangesSeen;
-        [Category("5. Monitoring Options")]
-        [Description("Monitor source; run again when more than n changes seen. (/MON:n).")]
-        [DisplayName("RunAgainWithNoChangesSeen")]
+        [LocalizedCategory("Cat_N5MonitoringOptions")]
+        [LocalizedDescription("Opt_MonitorSourceRunAgainWhenMore")]
+        [LocalizedDisplayName("Name_RunAgainWithNoChangesSeen")]
         [ChoPropertyInfo("runAgainWithNoChangesSeen")]
         [PropertyGridOptions(EditorDataTemplateResourceKey = "NumericDropDownListEditor")]
         public uint RunAgainWithNoChangesSeen
@@ -1424,9 +1425,9 @@
         }
 
         uint _runAgainWithChangesSeenInMin;
-        [Category("5. Monitoring Options")]
-        [Description("Monitor source; run again in m minutes time, if changed. (/MOT:m).")]
-        [DisplayName("RunAgainWithChangesSeenInMin")]
+        [LocalizedCategory("Cat_N5MonitoringOptions")]
+        [LocalizedDescription("Opt_MonitorSourceRunAgainInM")]
+        [LocalizedDisplayName("Name_RunAgainWithChangesSeenInMin")]
         [ChoPropertyInfo("runAgainWithChangesSeenInMin")]
         [PropertyGridOptions(EditorDataTemplateResourceKey = "NumericDropDownListEditor")]
         public uint RunAgainWithChangesSeenInMin
@@ -1440,9 +1441,9 @@
         }
 
         bool _checkRunHourPerFileBasis;
-        [Category("5. Monitoring Options")]
-        [Description("Check run hours on a Per File (not per pass) basis. (/PF).")]
-        [DisplayName("CheckRunHourPerFileBasis")]
+        [LocalizedCategory("Cat_N5MonitoringOptions")]
+        [LocalizedDescription("Opt_CheckRunHoursOnAPer")]
+        [LocalizedDisplayName("Name_CheckRunHourPerFileBasis")]
         [ChoPropertyInfo("checkRunHourPerFileBasis")]
         public bool CheckRunHourPerFileBasis
         {
@@ -1459,9 +1460,9 @@
         #region Instance Data Members (Scheduling Options)
 
         private TimeSpan _runHourStartTime;
-        [Category("6. Scheduling Options")]
-        [Description("Run Hours StartTime, when new copies may be started after then. (/RH:hhmm-hhmm).")]
-        [DisplayName("RunHourStartTime")]
+        [LocalizedCategory("Cat_N6SchedulingOptions")]
+        [LocalizedDescription("Opt_RunHoursStartTimeWhenNewCopies")]
+        [LocalizedDisplayName("Name_RunHourStartTime")]
         [ChoPropertyInfo("runHourStartTime")]
         [XmlIgnore]
         [PropertyGridOptions(EditorDataTemplateResourceKey = "TimePickerEditor")]
@@ -1480,9 +1481,9 @@
         }
 
         private TimeSpan _runHourEndTime;
-        [Category("6. Scheduling Options")]
-        [Description("Run Hours EndTime, when new copies may be Ended before then. (/RH:hhmm-hhmm).")]
-        [DisplayName("RunHourEndTime")]
+        [LocalizedCategory("Cat_N6SchedulingOptions")]
+        [LocalizedDescription("Opt_RunHoursEndTimeWhenNewCopies")]
+        [LocalizedDisplayName("Name_RunHourEndTime")]
         [ChoPropertyInfo("runHourEndTime")]
         [XmlIgnore]
         [PropertyGridOptions(EditorDataTemplateResourceKey = "TimePickerEditor")]
@@ -1506,9 +1507,9 @@
         #region Instance Data Members (Logging Options)
 
         private bool _noProgress;
-        [Category("7. Logging Options")]
-        [Description("No Progress - don't display percentage copied. Suppresses the display of progress information. This can be useful when output is redirected to a file. (/NP).")]
-        [DisplayName("NoProgress")]
+        [LocalizedCategory("Cat_N7LoggingOptions")]
+        [LocalizedDescription("Opt_NoProgressDonTDisplayPercentage")]
+        [LocalizedDisplayName("Name_NoProgress")]
         [ChoPropertyInfo("noProgress")]
         public bool NoProgress
         {
@@ -1526,9 +1527,9 @@
         }
 
         private bool _unicode;
-        [Category("7. Logging Options")]
-        [Description("Display the status output as unicode text. (/unicode).")]
-        [DisplayName("Unicode")]
+        [LocalizedCategory("Cat_N7LoggingOptions")]
+        [LocalizedDescription("Opt_DisplayTheStatusOutputAsUnicode")]
+        [LocalizedDisplayName("Name_Unicode")]
         [ChoPropertyInfo("unicode")]
         public bool Unicode
         {
@@ -1537,9 +1538,9 @@
         }
 
         private string _outputLogFilePath;
-        [Category("7. Logging Options")]
-        [Description("Output status to LOG file (overwrite existing log). (/LOG:file).")]
-        [DisplayName("OutputLogFilePath")]
+        [LocalizedCategory("Cat_N7LoggingOptions")]
+        [LocalizedDescription("Opt_OutputStatusToLOGFile")]
+        [LocalizedDisplayName("Name_OutputLogFilePath")]
         [ChoPropertyInfo("outputLogFilePath", DefaultValue = "")]
         public string OutputLogFilePath
         {
@@ -1548,9 +1549,9 @@
         }
 
         private string _unicodeOutputLogFilePath;
-        [Category("7. Logging Options")]
-        [Description("Output status to LOG file as UNICODE (overwrite existing log). (/UNILOG:file).")]
-        [DisplayName("UnicodeOutputLogFilePath")]
+        [LocalizedCategory("Cat_N7LoggingOptions")]
+        [LocalizedDescription("Opt_OutputStatusToLOGFileAs")]
+        [LocalizedDisplayName("Name_UnicodeOutputLogFilePath")]
         [ChoPropertyInfo("unicodeOutputLogFilePath", DefaultValue = "")]
         public string UnicodeOutputLogFilePath
         {
@@ -1559,9 +1560,9 @@
         }
 
         private string _appendOutputLogFilePath;
-        [Category("7. Logging Options")]
-        [Description("Output status to LOG file (append to existing log). (/LOG+:file).")]
-        [DisplayName("AppendOutputLogFilePath")]
+        [LocalizedCategory("Cat_N7LoggingOptions")]
+        [LocalizedDescription("Opt_OutputStatusToLOGFile_2")]
+        [LocalizedDisplayName("Name_AppendOutputLogFilePath")]
         [ChoPropertyInfo("appendOutputLogFilePath", DefaultValue = "")]
         public string AppendOutputLogFilePath
         {
@@ -1570,9 +1571,9 @@
         }
 
         private string _appendUnicodeOutputLogFilePath;
-        [Category("7. Logging Options")]
-        [Description("Output status to LOG file as UNICODE (append to existing log). (/UNILOG+:file).")]
-        [DisplayName("AppendUnicodeOutputLogFilePath")]
+        [LocalizedCategory("Cat_N7LoggingOptions")]
+        [LocalizedDescription("Opt_OutputStatusToLOGFileAs_2")]
+        [LocalizedDisplayName("Name_AppendUnicodeOutputLogFilePath")]
         [ChoPropertyInfo("appendUnicodeOutputLogFilePath", DefaultValue = "")]
         public string AppendUnicodeOutputLogFilePath
         {
@@ -1581,9 +1582,9 @@
         }
 
         private bool _includeSourceFileTimestamp;
-        [Category("7. Logging Options")]
-        [Description("Include source file timestamps in the output. (/TS).")]
-        [DisplayName("IncludeSourceFileTimestamp")]
+        [LocalizedCategory("Cat_N7LoggingOptions")]
+        [LocalizedDescription("Opt_IncludeSourceFileTimestampsInThe")]
+        [LocalizedDisplayName("Name_IncludeSourceFileTimestamp")]
         [ChoPropertyInfo("includeSourceFileTimestamp")]
         public bool IncludeSourceFileTimestamp
         {
@@ -1592,9 +1593,9 @@
         }
 
         private bool _includeFullPathName;
-        [Category("7. Logging Options")]
-        [Description("Include Full Pathname of files in the output. (/FP).")]
-        [DisplayName("IncludeFullPathName")]
+        [LocalizedCategory("Cat_N7LoggingOptions")]
+        [LocalizedDescription("Opt_IncludeFullPathnameOfFilesIn")]
+        [LocalizedDisplayName("Name_IncludeFullPathName")]
         [ChoPropertyInfo("includeFullPathName")]
         public bool IncludeFullPathName
         {
@@ -1603,9 +1604,9 @@
         }
 
         private bool _noFileSizeLog;
-        [Category("7. Logging Options")]
-        [Description("No Size - don't log file sizes. (/NS).")]
-        [DisplayName("NoFileSizeLog")]
+        [LocalizedCategory("Cat_N7LoggingOptions")]
+        [LocalizedDescription("Opt_NoSizeDonTLogFile")]
+        [LocalizedDisplayName("Name_NoFileSizeLog")]
         [ChoPropertyInfo("noFileSizeLog")]
         public bool NoFileSizeLog
         {
@@ -1614,9 +1615,9 @@
         }
 
         private bool _noFileClassLog;
-        [Category("7. Logging Options")]
-        [Description("No Class - don't log file classes. (/NC).")]
-        [DisplayName("NoFileClassLog")]
+        [LocalizedCategory("Cat_N7LoggingOptions")]
+        [LocalizedDescription("Opt_NoClassDonTLogFile")]
+        [LocalizedDisplayName("Name_NoFileClassLog")]
         [ChoPropertyInfo("noFileClassLog")]
         public bool NoFileClassLog
         {
@@ -1635,9 +1636,9 @@
         }
 
         private bool _noFileNameLog;
-        [Category("7. Logging Options")]
-        [Description("No File List - don't log file names. Hides file names. Failures are still logged though. Any files files deleted or would be deleted if /L was omitted are always logged. (/NFL).")]
-        [DisplayName("NoFileNameLog")]
+        [LocalizedCategory("Cat_N7LoggingOptions")]
+        [LocalizedDescription("Opt_NoFileListDonTLog")]
+        [LocalizedDisplayName("Name_NoFileNameLog")]
         [ChoPropertyInfo("noFileNameLog")]
         public bool NoFileNameLog
         {
@@ -1646,9 +1647,9 @@
         }
 
         private bool _noDirListLog;
-        [Category("7. Logging Options")]
-        [Description("No Directory List - don't log directory names. Hides output of the directory listing. Full file pathnames are output to more easily track down problematic files. (/NDL).")]
-        [DisplayName("NoDirListLog")]
+        [LocalizedCategory("Cat_N7LoggingOptions")]
+        [LocalizedDescription("Opt_NoDirectoryListDonTLog")]
+        [LocalizedDisplayName("Name_NoDirListLog")]
         [ChoPropertyInfo("noDirListLog")]
         public bool NoDirListLog
         {
@@ -1665,9 +1666,9 @@
             }
         }
 
-        //[Category("Logging Options")]
-        //[Description("Output to console window, as well as the log file. (/TEE).")]
-        //[DisplayName("NoDirListLog")]
+        //[LocalizedCategory("Cat_LoggingOptions")]
+        //[LocalizedDescription("Opt_OutputToConsoleWindowAsWell")]
+        //[LocalizedDisplayName("Name_NoDirListLog")]
         //[ChoPropertyInfo("noDirListLog")]
         //public bool NoDirListLog
         //{
@@ -1676,9 +1677,9 @@
         //}
 
         private bool _noJobHeader;
-        [Category("7. Logging Options")]
-        [Description("No Job Header. (/NJH).")]
-        [DisplayName("NoJobHeader")]
+        [LocalizedCategory("Cat_N7LoggingOptions")]
+        [LocalizedDescription("Opt_NoJobHeader")]
+        [LocalizedDisplayName("Name_NoJobHeader")]
         [ChoPropertyInfo("noJobHeader")]
         public bool NoJobHeader
         {
@@ -1697,9 +1698,9 @@
         }
 
         private bool _noJobSummary;
-        [Category("7. Logging Options")]
-        [Description("No Job Summary. (/NJS).")]
-        [DisplayName("NoJobSummary")]
+        [LocalizedCategory("Cat_N7LoggingOptions")]
+        [LocalizedDescription("Opt_NoJobSummary")]
+        [LocalizedDisplayName("Name_NoJobSummary")]
         [ChoPropertyInfo("noJobSummary")]
         public bool NoJobSummary
         {
@@ -1718,9 +1719,9 @@
         }
 
         private bool _printByteSizes;
-        [Category("7. Logging Options")]
-        [Description("Print sizes as bytes. (/BYTES).")]
-        [DisplayName("PrintByteSizes")]
+        [LocalizedCategory("Cat_N7LoggingOptions")]
+        [LocalizedDescription("Opt_PrintSizesAsBytes")]
+        [LocalizedDisplayName("Name_PrintByteSizes")]
         [ChoPropertyInfo("printByteSizes")]
         public bool PrintByteSizes
         {
@@ -1739,9 +1740,9 @@
         }
 
         private bool _reportExtraFiles;
-        [Category("7. Logging Options")]
-        [Description("Report all eXtra files, not just those selected. (/X).")]
-        [DisplayName("ReportExtraFiles")]
+        [LocalizedCategory("Cat_N7LoggingOptions")]
+        [LocalizedDescription("Opt_ReportAllEXtraFilesNotJust")]
+        [LocalizedDisplayName("Name_ReportExtraFiles")]
         [ChoPropertyInfo("reportExtraFiles")]
         public bool ReportExtraFiles
         {
@@ -1750,9 +1751,9 @@
         }
 
         private bool _verboseOutput;
-        [Category("7. Logging Options")]
-        [Description("Produce Verbose output, showing skipped files. (/V).")]
-        [DisplayName("VerboseOutput")]
+        [LocalizedCategory("Cat_N7LoggingOptions")]
+        [LocalizedDescription("Opt_ProduceVerboseOutputShowingSkippedFiles")]
+        [LocalizedDisplayName("Name_VerboseOutput")]
         [ChoPropertyInfo("verboseOutput")]
         public bool VerboseOutput
         {
@@ -1761,9 +1762,9 @@
         }
 
         private bool _showEstTimeOfArrival;
-        [Category("7. Logging Options")]
-        [Description("Show Estimated Time of Arrival of copied files. (/ETA).")]
-        [DisplayName("ShowEstTimeOfArrival")]
+        [LocalizedCategory("Cat_N7LoggingOptions")]
+        [LocalizedDescription("Opt_ShowEstimatedTimeOfArrivalOf")]
+        [LocalizedDisplayName("Name_ShowEstTimeOfArrival")]
         [ChoPropertyInfo("showEstTimeOfArrival")]
         public bool ShowEstTimeOfArrival
         {
@@ -1772,9 +1773,9 @@
         }
 
         private bool _showDebugVolumeInfo;
-        [Category("7. Logging Options")]
-        [Description("Show debug volume information. (/DEBUG).")]
-        [DisplayName("ShowDebugVolumeInfo")]
+        [LocalizedCategory("Cat_N7LoggingOptions")]
+        [LocalizedDescription("Opt_ShowDebugVolumeInformation")]
+        [LocalizedDisplayName("Name_ShowDebugVolumeInfo")]
         [ChoPropertyInfo("showDebugVolumeInfo")]
         public bool ShowDebugVolumeInfo
         {
@@ -1813,9 +1814,9 @@
 
         #region Commented
 
-        //[Category("Copy Options")]
-        //[Description("Move files (delete from source after copying). (/MOV).")]
-        //[DisplayName("MoveFiles")]
+        //[LocalizedCategory("Cat_CopyOptions")]
+        //[LocalizedDescription("Opt_MoveFiles")]
+        //[LocalizedDisplayName("Name_MoveFiles")]
         //[ChoPropertyInfo("moveFiles")]
         //public bool MoveFiles
         //{
@@ -1823,9 +1824,9 @@
         //    set;
         //}
 
-        //[Category("Copy Options")]
-        //[Description("Move files and dirs (delete from source after copying). (/MOVE).")]
-        //[DisplayName("MoveFilesNDirs")]
+        //[LocalizedCategory("Cat_CopyOptions")]
+        //[LocalizedDescription("Opt_MoveFilesAndDirs_2")]
+        //[LocalizedDisplayName("Name_MoveFilesNDirs")]
         //[ChoPropertyInfo("moveFilesNDirs")]
         //public bool MoveFilesNDirs
         //{

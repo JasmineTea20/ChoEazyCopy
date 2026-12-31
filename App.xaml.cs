@@ -12,6 +12,7 @@ using System.Windows;
 using System.IO;
 using System.Diagnostics;
 using ChoEazyCopy.Properties;
+using ChoEazyCopy.Localization;
 using System.Reflection;
 using System.Security.Principal;
 using MahApps.Metro;
@@ -35,7 +36,17 @@ namespace ChoEazyCopy
                 Settings.Default.UpdateSettings = false;
                 Settings.Default.Save();
             }
+            ApplySavedLanguage();
             ChoApplication.Run(args, ChoApplicationMode.Windows);
+        }
+
+        /// <summary>Apply the saved UI language. Must run before any window or tray menu is built.</summary>
+        public static void ApplySavedLanguage()
+        {
+            string lang = null;
+            try { lang = Settings.Default.Language; }
+            catch { }
+            Localization.Loc.ApplyCulture(lang);
         }
         public override void OnTrayAppExitMenuClicked(object sender, EventArgs e)
         {
@@ -64,7 +75,7 @@ namespace ChoEazyCopy
 
         protected override void OnStart(string[] args)
         {
-            _defaultBalloonTipText = "{0} is running...".FormatString(ChoGlobalApplicationSettings.Me.ApplicationName);
+            _defaultBalloonTipText = Loc.F("Tray_Running", ChoGlobalApplicationSettings.Me.ApplicationName);
 
             UnregisterShellExtensions();
 
@@ -191,7 +202,7 @@ namespace ChoEazyCopy
         {
             ni.Text = "ChoEazyCopy - Cinchoo";
 
-            ni.ContextMenuStrip.Items.Insert(1, new System.Windows.Forms.ToolStripMenuItem("Launch New Instance",
+            ni.ContextMenuStrip.Items.Insert(1, new System.Windows.Forms.ToolStripMenuItem(Strings.Tray_LaunchNewInstance,
                 System.Drawing.Image.FromStream(this.GetType().Assembly.GetManifestResourceStream("ChoEazyCopy.Resources.OpenNewWindow.png")),
                 ((o, e) =>
                 {
@@ -200,7 +211,7 @@ namespace ChoEazyCopy
                 })));
             if (!IsRunAsAdmin())
             {
-                ni.ContextMenuStrip.Items.Insert(2, new System.Windows.Forms.ToolStripMenuItem("Run as Administrator",
+                ni.ContextMenuStrip.Items.Insert(2, new System.Windows.Forms.ToolStripMenuItem(Strings.Tray_RunAsAdministrator,
                   System.Drawing.Image.FromStream(this.GetType().Assembly.GetManifestResourceStream("ChoEazyCopy.Resources.Security.png")),
                     ((o, e) =>
                     {
@@ -209,13 +220,13 @@ namespace ChoEazyCopy
             }
             else
             {
-                ni.ContextMenuStrip.Items.Insert(2, new System.Windows.Forms.ToolStripMenuItem("Register Shell Extensions",
+                ni.ContextMenuStrip.Items.Insert(2, new System.Windows.Forms.ToolStripMenuItem(Strings.Tray_RegisterShellExtensions,
                   System.Drawing.Image.FromStream(this.GetType().Assembly.GetManifestResourceStream("ChoEazyCopy.Resources.Registry.png")),
                   ((o, e) =>
                   {
                       AppHost.RegisterShellExtensions();
                   })));
-                ni.ContextMenuStrip.Items.Insert(3, new System.Windows.Forms.ToolStripMenuItem("Unregister Shell Extensions",
+                ni.ContextMenuStrip.Items.Insert(3, new System.Windows.Forms.ToolStripMenuItem(Strings.Tray_UnregisterShellExtensions,
                   System.Drawing.Image.FromStream(this.GetType().Assembly.GetManifestResourceStream("ChoEazyCopy.Resources.RemoveRegistry.png")),
                    ((o, e) =>
                    {

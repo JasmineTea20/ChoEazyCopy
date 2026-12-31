@@ -35,6 +35,8 @@ using System.Xml;
 using System.Xml.Serialization;
 //using Xceed.Wpf.Toolkit.PropertyGrid;
 using Microsoft.WindowsAPICodePack.Dialogs;
+using ChoEazyCopy.Localization;
+using ChoEazyCopy.Properties;
 
 namespace ChoEazyCopy
 {
@@ -67,7 +69,7 @@ namespace ChoEazyCopy
         private bool IsStopping = false;
         private bool _isRunning = false;
 
-        private string _defaultAppStatusText = "Ready";
+        private string _defaultAppStatusText = Strings.Ui_Ready;
         private string _appStatusText;
         public string AppStatusText
         {
@@ -661,7 +663,7 @@ namespace ChoEazyCopy
                         }
                         else if (!_selectedBackupTaskFilePath.IsNullOrWhiteSpace())
                         {
-                            MessageBox.Show($"File `{_selectedBackupTaskFilePath}` does not exists.", Caption, MessageBoxButton.OK, MessageBoxImage.Warning);
+                            MessageBox.Show(Loc.F("Msg_FileDoesNotExist", _selectedBackupTaskFilePath), Caption, MessageBoxButton.OK, MessageBoxImage.Warning);
                             NewSettingsFile(false);
                             ReloadBackupTasks();
                         }
@@ -795,7 +797,7 @@ namespace ChoEazyCopy
             }
         }
 
-        private string _sourceDirTooltip = "Source directory.";
+        private string _sourceDirTooltip = Strings.Tooltip_SourceDirectory;
         public string SourceDirTooltip
         {
             get { return _sourceDirTooltip; }
@@ -806,7 +808,7 @@ namespace ChoEazyCopy
             }
         }
 
-        private string _backupTaskDirTooltip = "Backup Tasks directory.";
+        private string _backupTaskDirTooltip = Strings.Tooltip_BackupTasksDirectory;
         public string BackupTaskDirTooltip
         {
             get { return _backupTaskDirTooltip; }
@@ -1068,6 +1070,7 @@ namespace ChoEazyCopy
         private void Window_Loaded(object sender1, RoutedEventArgs e1)
         {
             ChangeTheme();
+            UpdateLanguageMenuChecks();
         }
 
         public void RefreshWindow()
@@ -1131,23 +1134,23 @@ namespace ChoEazyCopy
                     || Directory.Exists(txtSourceDirectory.Text)
                 )
             {
-                SourceDirTooltip = "Source directory.";
+                SourceDirTooltip = Strings.Tooltip_SourceDirectory;
                 SourceDirStatus = true;
             }
             else
             {
-                SourceDirTooltip = $"Direcory not exists.";
+                SourceDirTooltip = Strings.Tooltip_DirectoryNotExists;
                 SourceDirStatus = false;
             }
             if (BackupTaskDirectory.IsNullOrWhiteSpace()
                     || Directory.Exists(BackupTaskDirectory)
             )
             {
-                BackupTaskDirTooltip = "Backup Tasks directory.";
+                BackupTaskDirTooltip = Strings.Tooltip_BackupTasksDirectory;
             }
             else
             {
-                BackupTaskDirTooltip = $"Direcory not exists.";
+                BackupTaskDirTooltip = Strings.Tooltip_DirectoryNotExists;
             }
 
             if (BackupTaskDirectory.IsNullOrWhiteSpace()
@@ -1185,7 +1188,7 @@ namespace ChoEazyCopy
             if (IsRunning)
             {
                 //BakAppSettings = null;
-                PropertyGridTooltip = "Grid will be hidden while task running.";
+                PropertyGridTooltip = Strings.Tooltip_GridHiddenWhileRunning;
             }
             else
             {
@@ -1218,7 +1221,7 @@ namespace ChoEazyCopy
             if (CommonFileDialog.IsPlatformSupported)
             {
                 var dialog = new CommonOpenFileDialog();
-                dialog.Title = "Choose source folder...";
+                dialog.Title = Strings.Dlg_ChooseSourceFolder;
                 dialog.IsFolderPicker = true;
                 dialog.InitialDirectory = (System.IO.Directory.Exists(txtSourceDirectory.Text)) ? txtSourceDirectory.Text : "";
 
@@ -1236,7 +1239,7 @@ namespace ChoEazyCopy
 
             ChoFolderBrowserDialog dlg1 = new ChoFolderBrowserDialog
             {
-                Description = "Choose source folder...",
+                Description = Strings.Dlg_ChooseSourceFolder,
                 ShowNewFolderButton = true,
                 ShowEditBox = true,
                 ShowBothFilesAndFolders = true,
@@ -1262,7 +1265,7 @@ namespace ChoEazyCopy
             if (CommonFileDialog.IsPlatformSupported)
             {
                 var dialog = new CommonOpenFileDialog();
-                dialog.Title = "Choose copy/move folder to...";
+                dialog.Title = Strings.Dlg_ChooseDestFolder;
                 dialog.IsFolderPicker = true;
                 dialog.InitialDirectory = (System.IO.Directory.Exists(txtDestDirectory.Text)) ? txtDestDirectory.Text : "";
 
@@ -1280,7 +1283,7 @@ namespace ChoEazyCopy
 
             ChoFolderBrowserDialog dlg1 = new ChoFolderBrowserDialog
             {
-                Description = "Choose copy/move folder to...",
+                Description = Strings.Dlg_ChooseDestFolder,
                 ShowNewFolderButton = true,
                 ShowEditBox = true,
                 ShowBothFilesAndFolders = false,
@@ -1315,7 +1318,7 @@ namespace ChoEazyCopy
             try
             {
                 RobocopyProgresssBarValue = 0;
-                RobocopyProgresssText = "Analyzing RoboCopy operation...";
+                RobocopyProgresssText = Strings.Msg_AnalyzingRoboCopy;
 
                 IsRunning = true;
 #if _DELAY_RUN_
@@ -1328,9 +1331,9 @@ namespace ChoEazyCopy
                 {
                     RobocopyProgresssBarValue = (int)(((double)e._runningBytes / e._totalBytes) * 100);
                     if (appSettings.MoveFilesAndDirectories == ChoFileMoveAttributes.None)
-                        RobocopyProgresssText = $"Copied {e._runningFileCount:N0} of {e._totalFileCount:N0} files; Copied {ChoFileSizeFormatter.FormatSize(e._runningBytes)} of {ChoFileSizeFormatter.FormatSize(e._totalBytes)}";
+                        RobocopyProgresssText = Loc.F("Status_CopiedProgress", e._runningFileCount, e._totalFileCount, ChoFileSizeFormatter.FormatSize(e._runningBytes), ChoFileSizeFormatter.FormatSize(e._totalBytes));
                     else
-                        RobocopyProgresssText = $"Moved {e._runningFileCount:N0} of {e._totalFileCount:N0} files; Moved {ChoFileSizeFormatter.FormatSize(e._runningBytes)} of {ChoFileSizeFormatter.FormatSize(e._totalBytes)}";
+                        RobocopyProgresssText = Loc.F("Status_MovedProgress", e._runningFileCount, e._totalFileCount, ChoFileSizeFormatter.FormatSize(e._runningBytes), ChoFileSizeFormatter.FormatSize(e._totalBytes));
                 };
 
                 _roboCopyManager.Process(appSettings);
@@ -1347,7 +1350,7 @@ namespace ChoEazyCopy
             {
                 IsRunning = false;
                 _roboCopyManager = null;
-                if (RobocopyProgresssText == "Analyzing roboopy operation...")
+                if (RobocopyProgresssText == Strings.Msg_AnalyzingRoboCopy)
                     RobocopyProgresssText = String.Empty;
             }
         }
@@ -1427,11 +1430,11 @@ namespace ChoEazyCopy
                 switch (value)
                 {
                     case ChoFileMoveAttributes.MoveFilesOnly:
-                        if (MessageBox.Show("Are you sure you wish to remove original file{s}? This CANNOT be undone!", Caption, MessageBoxButton.YesNo, MessageBoxImage.Stop) == MessageBoxResult.No)
+                        if (MessageBox.Show(Strings.Msg_ConfirmRemoveOriginalFiles, Caption, MessageBoxButton.YesNo, MessageBoxImage.Stop) == MessageBoxResult.No)
                             return;
                         break;
                     case ChoFileMoveAttributes.MoveDirectoriesAndFiles:
-                        if (MessageBox.Show("Are you sure you wish to remove original file{s} / folder(s)? This CANNOT be undone!", Caption, MessageBoxButton.YesNo, MessageBoxImage.Stop) == MessageBoxResult.No)
+                        if (MessageBox.Show(Strings.Msg_ConfirmRemoveOriginalFilesFolders, Caption, MessageBoxButton.YesNo, MessageBoxImage.Stop) == MessageBoxResult.No)
                             return;
                         break;
                     default:
@@ -1446,7 +1449,7 @@ namespace ChoEazyCopy
 
         private void btnStop_Click(object sender, RoutedEventArgs e)
         {
-            if (MessageBox.Show(@"Are you sure you want to stop the operation?", Caption, MessageBoxButton.YesNo, MessageBoxImage.Stop, MessageBoxResult.No)
+            if (MessageBox.Show(Strings.Msg_ConfirmStopOperation, Caption, MessageBoxButton.YesNo, MessageBoxImage.Stop, MessageBoxResult.No)
                 == MessageBoxResult.No)
                 return;
 
@@ -1493,9 +1496,9 @@ namespace ChoEazyCopy
             {
                 string msg;
                 if (SettingsFilePath.IsNullOrWhiteSpace())
-                    msg = "Do you want to save settings changes to untitled?";
+                    msg = Strings.Msg_SaveUntitled;
                 else
-                    msg = "Do you want to save settings changes to '{0}'?".FormatString(Path.GetFileName(SettingsFilePath));
+                    msg = Loc.F("Msg_SaveTo", Path.GetFileName(SettingsFilePath));
                 MessageBoxResult r = MessageBox.Show(msg, Caption, MessageBoxButton.YesNoCancel, MessageBoxImage.Question);
                 if (r == MessageBoxResult.Cancel)
                     return true;
@@ -1518,7 +1521,7 @@ namespace ChoEazyCopy
             {
                 SaveFileDialog dlg = new SaveFileDialog();
                 dlg.DefaultExt = AppHost.AppFileExt;
-                dlg.Filter = "EazyCopy files|*{0}".FormatString(AppHost.AppFileExt);
+                dlg.Filter = Loc.F("Dlg_FilterEazyCopyFiles", AppHost.AppFileExt);
 
                 var result = dlg.ShowDialog();
 
@@ -1538,7 +1541,7 @@ namespace ChoEazyCopy
             }
             catch (Exception ex)
             {
-                MessageBox.Show("Failed saving settings to file. {0}".FormatString(ex.Message), Caption, MessageBoxButton.OK, MessageBoxImage.Error);
+                MessageBox.Show(Loc.F("Msg_FailedSaving", ex.Message), Caption, MessageBoxButton.OK, MessageBoxImage.Error);
                 return false;
             }
             finally
@@ -1554,7 +1557,7 @@ namespace ChoEazyCopy
 
             OpenFileDialog dlg = new OpenFileDialog();
             dlg.DefaultExt = AppHost.AppFileExt;
-            dlg.Filter = "EazyCopy files|*{0}".FormatString(AppHost.AppFileExt);
+            dlg.Filter = Loc.F("Dlg_FilterEazyCopyFiles", AppHost.AppFileExt);
 
             var result = dlg.ShowDialog();
 
@@ -1583,7 +1586,7 @@ namespace ChoEazyCopy
             catch (Exception ex)
             {
                 string errMsg = ex.InnerException != null ? ex.InnerException.Message : ex.Message;
-                MessageBox.Show($"Failed to load `{Path.GetFileName(settingsFileName)}` task. {errMsg}",
+                MessageBox.Show(Loc.F("Msg_FailedLoadingTask", Path.GetFileName(settingsFileName), errMsg),
                     Caption, MessageBoxButton.OK, MessageBoxImage.Error);
 
                 NewSettingsFile();
@@ -1710,9 +1713,15 @@ namespace ChoEazyCopy
         private void Window_Closing(object sender, System.ComponentModel.CancelEventArgs e)
         {
             //_wndClosing = true;
+            if (_restarting)
+            {
+                e.Cancel = false;
+                return;
+            }
+
             if (IsRunning)
             {
-                if (MessageBox.Show("File operation is in progress. Are you sure want to close the application?", Caption, MessageBoxButton.YesNo,
+                if (MessageBox.Show(Strings.Msg_CloseWhileRunning, Caption, MessageBoxButton.YesNo,
                     MessageBoxImage.Stop) == MessageBoxResult.No)
                 {
                     e.Cancel = true;
@@ -1721,7 +1730,7 @@ namespace ChoEazyCopy
             }
             else
             {
-                if (MessageBox.Show("Are you sure want to close the application?", Caption, MessageBoxButton.YesNo, MessageBoxImage.Stop) == MessageBoxResult.No)
+                if (MessageBox.Show(Strings.Msg_ConfirmClose, Caption, MessageBoxButton.YesNo, MessageBoxImage.Stop) == MessageBoxResult.No)
                 {
                     e.Cancel = true;
                     return;
@@ -1823,7 +1832,7 @@ namespace ChoEazyCopy
                 if (CommonFileDialog.IsPlatformSupported)
                 {
                     var dialog = new CommonOpenFileDialog();
-                    dialog.Title = "Choose Backup Tasks folder...";
+                    dialog.Title = Strings.Dlg_ChooseBackupTasksFolder;
                     dialog.IsFolderPicker = true;
                     dialog.InitialDirectory = (System.IO.Directory.Exists(BackupTaskDirectory)) ? BackupTaskDirectory : "";
 
@@ -1846,7 +1855,7 @@ namespace ChoEazyCopy
 
                 ChoFolderBrowserDialog dlg1 = new ChoFolderBrowserDialog
                 {
-                    Description = "Choose Backup Tasks folder...",
+                    Description = Strings.Dlg_ChooseBackupTasksFolder,
                     ShowNewFolderButton = true,
                     ShowEditBox = true,
                     ShowBothFilesAndFolders = false,
@@ -2002,8 +2011,8 @@ namespace ChoEazyCopy
                 return;
 
             _taskQManager.Add(SelectedBackupTaskItem.TaskName, taskFilePath: SelectedBackupTaskFilePath,
-                onSuccess: t => UpdateStatus($"`{t.TaskName}` task queued successfully.", null),
-                onFailure: (t, e) => UpdateStatus($"`{t}` task failed to queue.", null)
+                onSuccess: t => UpdateStatus(Loc.F("Msg_TaskQueued", t.TaskName), null),
+                onFailure: (t, e) => UpdateStatus(Loc.F("Msg_TaskQueueFailed", t), null)
                 );
         }
 
@@ -2041,7 +2050,7 @@ namespace ChoEazyCopy
                 MessageBoxResult result = MessageBoxResult.Yes;
                 if (ConfirmOnDelete)
                 {
-                    result = MessageBox.Show($"Are you sure you want to delete `{Path.GetFileNameWithoutExtension(SelectedBackupTaskFilePath)}` task?",
+                    result = MessageBox.Show(Loc.F("Msg_ConfirmDeleteTask", Path.GetFileNameWithoutExtension(SelectedBackupTaskFilePath)),
                         Caption, MessageBoxButton.YesNo, MessageBoxImage.Warning);
                 }
 
@@ -2060,7 +2069,7 @@ namespace ChoEazyCopy
                     }
                     catch (Exception ex)
                     {
-                        MessageBox.Show($"Failed to delete `{Path.GetFileName(SelectedBackupTaskFilePath)}` task. {ex.Message}",
+                        MessageBox.Show(Loc.F("Msg_FailedDeleteTask", Path.GetFileName(SelectedBackupTaskFilePath), ex.Message),
                             Caption, MessageBoxButton.OK, MessageBoxImage.Error);
                     }
                 }
@@ -2116,7 +2125,7 @@ namespace ChoEazyCopy
                 }
                 catch (Exception ex)
                 {
-                    MessageBox.Show($"Failed to clone `{Path.GetFileName(SelectedBackupTaskFilePath)}` task. {ex.Message}",
+                    MessageBox.Show(Loc.F("Msg_FailedCloneTask", Path.GetFileName(SelectedBackupTaskFilePath), ex.Message),
                         Caption, MessageBoxButton.OK, MessageBoxImage.Error);
                 }
             }
@@ -2319,6 +2328,55 @@ namespace ChoEazyCopy
             ChangeTheme(darkMode);
         }
 
+        private bool _restarting = false;
+
+        private void mnuLanguageChinese_Click(object sender, RoutedEventArgs e)
+        {
+            SwitchLanguage("zh-CN");
+        }
+
+        private void mnuLanguageEnglish_Click(object sender, RoutedEventArgs e)
+        {
+            SwitchLanguage("en");
+        }
+
+        /// <summary>
+        /// Persist the chosen UI language and restart the application so that every
+        /// {x:Static} string and property-grid attribute is re-evaluated.
+        /// </summary>
+        private void SwitchLanguage(string cultureName)
+        {
+            string target = string.Equals(cultureName, "zh-CN", StringComparison.OrdinalIgnoreCase) ? "zh-CN" : "";
+            string current = Settings.Default.Language ?? "";
+            if (string.Equals(current, target, StringComparison.OrdinalIgnoreCase))
+            {
+                UpdateLanguageMenuChecks();
+                return;
+            }
+
+            Settings.Default.Language = target;
+            Settings.Default.Save();
+
+            _restarting = true;
+            try
+            {
+                Process.Start(new ProcessStartInfo
+                {
+                    FileName = Assembly.GetEntryAssembly().Location,
+                    UseShellExecute = true
+                });
+            }
+            catch { }
+            Close();
+        }
+
+        private void UpdateLanguageMenuChecks()
+        {
+            bool zh = string.Equals(Loc.CurrentCultureName, Loc.ChineseCulture, StringComparison.OrdinalIgnoreCase);
+            mnuLanguageChinese.IsChecked = zh;
+            mnuLanguageEnglish.IsChecked = !zh;
+        }
+
         private void ChangeTheme(bool darkMode = false)
         {
             MainWindow wnd = Application.Current.MainWindow as MainWindow;
@@ -2452,7 +2510,7 @@ namespace ChoEazyCopy
                         {
                             obj.Status = TaskStatus.Stopped;
                             obj.EndTime = DateTime.Now;
-                            obj.ErrorMessage = "Operation terminated by application shutdown.";
+                            obj.ErrorMessage = Strings.Msg_OperationTerminatedByShutdown;
                         }
 
                         _taskQueueItems.Add(obj);
@@ -2575,7 +2633,7 @@ namespace ChoEazyCopy
                     MessageBoxResult result = MessageBoxResult.Yes;
                     if (ConfirmOnDelete)
                     {
-                        result = MessageBox.Show($"Are you sure you want to remove `{Path.GetFileName(_selectedTaskQueueItem.TaskName)}` task?",
+                        result = MessageBox.Show(Loc.F("Msg_ConfirmRemoveTask", Path.GetFileName(_selectedTaskQueueItem.TaskName)),
                             Caption, MessageBoxButton.YesNo, MessageBoxImage.Warning);
                     }
 
@@ -2587,7 +2645,7 @@ namespace ChoEazyCopy
                         }
                         catch (Exception ex)
                         {
-                            MessageBox.Show($"Failed to remove `{Path.GetFileName(_selectedTaskQueueItem.TaskName)}` task. {ex.Message}",
+                            MessageBox.Show(Loc.F("Msg_FailedRemoveTask", Path.GetFileName(_selectedTaskQueueItem.TaskName), ex.Message),
                                 Caption, MessageBoxButton.OK, MessageBoxImage.Error);
                         }
                     }

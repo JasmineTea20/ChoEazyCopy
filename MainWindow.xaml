@@ -31,7 +31,7 @@
                 FontSize="16"
                 Foreground="LightYellow"
                 IsChecked="{Binding RememberWindowSizeAndPosition}"
-                ToolTip="Remember windows position/size." />
+                ToolTip="{x:Static Properties:Strings.Ui_RememberWindowsPositionSize}" />
         </Controls:WindowCommands>
     </Controls:MetroWindow.RightWindowCommands>
     <Controls:MetroWindow.LeftWindowCommands>
@@ -39,14 +39,14 @@
             <Button
                 x:Name="btnApplicationCmds"
                 Click="btnApplicationCmds_Click"
-                ToolTip="Application Commands">
+                ToolTip="{x:Static Properties:Strings.Ui_ApplicationCommands}">
                 <Image Source="{iconPacks:FontAwesomeImage Kind=CogSolid}" />
                 <Button.ContextMenu>
                     <ContextMenu>
                         <MenuItem
                             x:Name="mnuLaunchNewInstance"
                             Click="mnuLaunchNewInstance_Click"
-                            Header="Launch New Instance">
+                            Header="{x:Static Properties:Strings.Ui_LaunchNewInstance}">
                             <MenuItem.Icon>
                                 <Image Source="Resources/OpenNewWindow.png" />
                             </MenuItem.Icon>
@@ -54,7 +54,7 @@
                         <MenuItem
                             x:Name="mnuRunasAdministrator"
                             Click="mnuRunasAdministrator_Click"
-                            Header="Run as Administrator">
+                            Header="{x:Static Properties:Strings.Ui_RunAsAdministrator}">
                             <MenuItem.Icon>
                                 <Image Source="Resources/Security.png" />
                             </MenuItem.Icon>
@@ -62,7 +62,7 @@
                         <MenuItem
                             x:Name="mnuRegisterShellExtensions"
                             Click="mnuRegisterShellExtensions_Click"
-                            Header="Register Shell Extensions">
+                            Header="{x:Static Properties:Strings.Ui_RegisterShellExtensions}">
                             <MenuItem.Icon>
                                 <Image Source="Resources/Registry.png" />
                             </MenuItem.Icon>
@@ -70,7 +70,7 @@
                         <MenuItem
                             x:Name="mnuUnregisterShellExtensions"
                             Click="mnuUnregisterShellExtensions_Click"
-                            Header="Unregister Shell Extensions">
+                            Header="{x:Static Properties:Strings.Ui_UnregisterShellExtensions}">
                             <MenuItem.Icon>
                                 <Image Source="Resources/RemoveRegistry.png" />
                             </MenuItem.Icon>
@@ -79,7 +79,7 @@
                         <MenuItem
                             x:Name="mnuAlwaysOnTop"
                             Click="mnuAlwaysOnTop_Click"
-                            Header="Always on Top"
+                            Header="{x:Static Properties:Strings.Ui_AlwaysOnTop}"
                             IsCheckable="True"
                             IsChecked="False">
                             <!--<MenuItem.Icon>
@@ -89,7 +89,7 @@
                         <MenuItem
                             x:Name="mnuRunatSystemsStartup"
                             Click="mnuRunatSystemsStartup_Click"
-                            Header="Run at Systems Startup"
+                            Header="{x:Static Properties:Strings.Ui_RunAtSystemsStartup}"
                             IsCheckable="True">
                             <!--<MenuItem.Icon>
                                 <iconPacks:FontAwesome Kind="ShieldAltSolid"></iconPacks:FontAwesome>
@@ -98,12 +98,27 @@
                         <MenuItem
                             x:Name="mnuDarkTheme"
                             Click="mnuDarkTheme_Click"
-                            Header="Enable Dark Theme"
+                            Header="{x:Static Properties:Strings.Ui_EnableDarkTheme}"
                             IsCheckable="True"
                             IsChecked="False">
                             <!--<MenuItem.Icon>
                                 <iconPacks:FontAwesome Kind="HandshakeRegular"></iconPacks:FontAwesome>
                             </MenuItem.Icon>-->
+                        </MenuItem>
+                        <Separator />
+                        <MenuItem
+                            x:Name="mnuLanguage"
+                            Header="{x:Static Properties:Strings.Ui_Language}">
+                            <MenuItem
+                                x:Name="mnuLanguageChinese"
+                                Click="mnuLanguageChinese_Click"
+                                Header="简体中文"
+                                IsCheckable="True" />
+                            <MenuItem
+                                x:Name="mnuLanguageEnglish"
+                                Click="mnuLanguageEnglish_Click"
+                                Header="English"
+                                IsCheckable="True" />
                         </MenuItem>
 
                     </ContextMenu>
@@ -116,7 +131,7 @@
             <MenuItem
                 x:Name="mnuResetExpander"
                 Click="mnuResetExpander_Click"
-                Header="Reset" />
+                Header="{x:Static Properties:Strings.Ui_Reset}" />
         </ContextMenu>
 
         <ContextMenu x:Key="TextBoxContextMenu" Background="White">
@@ -303,96 +318,96 @@
                     </Ribbon.ApplicationMenu>
                     <RibbonTab
                         ContextMenu="{x:Null}"
-                        Header="Home"
+                        Header="{x:Static Properties:Strings.Ui_Home}"
                         KeyTip="H">
                         <RibbonGroup
                             x:Name="HomeGroup"
                             ContextMenu="{x:Null}"
-                            Header="Action">
+                            Header="{x:Static Properties:Strings.Ui_Action}">
                             <RibbonButton
                                 x:Name="btnRun"
                                 Click="btnRun_Click"
                                 ContextMenu="{x:Null}"
                                 KeyTip="R"
-                                Label="Run"
+                                Label="{x:Static Properties:Strings.Ui_Run}"
                                 LargeImageSource="Resources\Run.png" />
                             <RibbonButton
                                 x:Name="btnStop"
                                 Click="btnStop_Click"
                                 ContextMenu="{x:Null}"
                                 KeyTip="T"
-                                Label="Stop"
+                                Label="{x:Static Properties:Strings.Ui_Stop}"
                                 SmallImageSource="Resources\Stop.png" />
                             <RibbonButton
                                 x:Name="btnClear"
                                 Click="btnClear_Click"
                                 ContextMenu="{x:Null}"
                                 KeyTip="E"
-                                Label="Clear Output"
+                                Label="{x:Static Properties:Strings.Ui_ClearOutput}"
                                 SmallImageSource="Resources\Erase.png" />
                             <RibbonCheckBox
                                 x:Name="btnScrollOutput"
                                 ContextMenu="{x:Null}"
                                 IsChecked="{Binding ScrollOutput}"
                                 KeyTip="L"
-                                Label="Scroll Output"
+                                Label="{x:Static Properties:Strings.Ui_ScrollOutput}"
                                 SmallImageSource="Resources\Scroll.png" />
                         </RibbonGroup>
                         <RibbonGroup
                             x:Name="FileGroup"
                             ContextMenu="{x:Null}"
-                            Header="File">
-                            <!--<RibbonButton x:Name="btnNewFile" LargeImageSource="Resources\NewFile.png" Label="New" KeyTip="N" Click="btnNewFile_Click"  ContextMenu="{x:Null}"/>-->
+                            Header="{x:Static Properties:Strings.Ui_File}">
+                            <!--<RibbonButton x:Name="btnNewFile" LargeImageSource="Resources\NewFile.png" Label="{x:Static Properties:Strings.Ui_New}" KeyTip="N" Click="btnNewFile_Click"  ContextMenu="{x:Null}"/>-->
                             <RibbonMenuButton
                                 x:Name="btnNewFile"
                                 KeyTip="N"
-                                Label="New"
+                                Label="{x:Static Properties:Strings.Ui_New}"
                                 LargeImageSource="Resources\NewFile.png"
                                 SmallImageSource="Resources\NewFile.png">
                                 <RibbonMenuItem
                                     Click="btnNewFile_Click"
                                     ContextMenu="{x:Null}"
-                                    Header="Empty Job"
+                                    Header="{x:Static Properties:Strings.Ui_EmptyJob}"
                                     ImageSource="Resources\NewFile.png" />
                                 <RibbonMenuItem
                                     Click="btnNewSyncFile_Click"
                                     ContextMenu="{x:Null}"
-                                    Header="Synchronization Job"
+                                    Header="{x:Static Properties:Strings.Ui_SynchronizationJob}"
                                     ImageSource="Resources\SyncJob.png"
-                                    ToolTip="With the Synchronization job all new and modified files of source folder are mirrored to destination folder. Files and folders which don't exist anymore in the source folder when the job runs will be deleted in the destination folder." />
+                                    ToolTip="{x:Static Properties:Strings.Ui_WithTheSynchronizationJobAllNew}" />
                                 <RibbonMenuItem
                                     Click="btnNewCopyFile_Click"
                                     ContextMenu="{x:Null}"
-                                    Header="Copy Job"
+                                    Header="{x:Static Properties:Strings.Ui_CopyJob}"
                                     ImageSource="Resources\CopyJob.png"
-                                    ToolTip="With the Copy job all new and modified files of source folder are also copied to destination folder. However files and folders which previously has been copied to the destination folder but doesn't exist anymore when the job runs, will be kept in the destination folder." />
+                                    ToolTip="{x:Static Properties:Strings.Ui_WithTheCopyJobAllNew}" />
                                 <RibbonMenuItem
                                     Click="btnNewMoveFile_Click"
                                     ContextMenu="{x:Null}"
-                                    Header="Move Job"
+                                    Header="{x:Static Properties:Strings.Ui_MoveJob}"
                                     ImageSource="Resources\MoveJob.png"
-                                    ToolTip="With the Move job, move all files/folders from source location to destination location. All successfull moved files/folders are removed from the source." />
+                                    ToolTip="{x:Static Properties:Strings.Ui_WithTheMoveJobMoveAll}" />
                             </RibbonMenuButton>
                             <RibbonButton
                                 x:Name="btnOpenFile"
                                 Click="btnOpenFile_Click"
                                 ContextMenu="{x:Null}"
                                 KeyTip="O"
-                                Label="Open"
+                                Label="{x:Static Properties:Strings.Ui_Open}"
                                 SmallImageSource="Resources\OpenFile.png" />
                             <RibbonButton
                                 x:Name="btnSaveFile"
                                 Click="btnSaveFile_Click"
                                 ContextMenu="{x:Null}"
                                 KeyTip="S"
-                                Label="Save"
+                                Label="{x:Static Properties:Strings.Ui_Save}"
                                 SmallImageSource="Resources\SaveFile.png" />
                             <RibbonButton
                                 x:Name="btnSaveAsFile"
                                 Click="btnSaveAsFile_Click"
                                 ContextMenu="{x:Null}"
                                 KeyTip="A"
-                                Label="Save As"
+                                Label="{x:Static Properties:Strings.Ui_SaveAs}"
                                 SmallImageSource="Resources\SaveAsFile.png" />
                         </RibbonGroup>
                         <RibbonGroup x:Name="DonateGroup" ContextMenu="{x:Null}">
@@ -401,9 +416,9 @@
                                 Click="BtnDonate_Click"
                                 ContextMenu="{x:Null}"
                                 KeyTip="D"
-                                Label="Donate"
+                                Label="{x:Static Properties:Strings.Ui_Donate}"
                                 LargeImageSource="Resources\Donate.png"
-                                ToolTip="Your support is much appreciated." />
+                                ToolTip="{x:Static Properties:Strings.Ui_YourSupportIsMuchAppreciated}" />
                         </RibbonGroup>
                         <!--<RibbonGroup VerticalAlignment="Center" ContextMenu="{x:Null}">
                             <DockPanel LastChildFill="True">
@@ -420,9 +435,9 @@
                                 Click="btnHelp_Click"
                                 ContextMenu="{x:Null}"
                                 KeyTip="D"
-                                Label="Help"
+                                Label="{x:Static Properties:Strings.Ui_Help}"
                                 LargeImageSource="Resources\Help.png"
-                                ToolTip="RoboCopy offical help" />
+                                ToolTip="{x:Static Properties:Strings.Ui_RoboCopyOfficalHelp}" />
                         </RibbonGroup>
                     </RibbonTab>
                 </Ribbon>
@@ -448,7 +463,7 @@
                             BorderBrush="{Binding WindowTitleBrush}"
                             BorderThickness="1">
                             <DockPanel LastChildFill="true">
-                                <Label FontWeight="Bold" Foreground="{Binding TitleForeground}">TASK FILE:</Label>
+                                <Label FontWeight="Bold" Foreground="{Binding TitleForeground}" Content="{x:Static Properties:Strings.Ui_TASKFILE}" />
                                 <TextBlock
                                     VerticalAlignment="Center"
                                     Foreground="{Binding TitleForeground}"
@@ -471,14 +486,14 @@
                                         xmlns:Converters="clr-namespace:MahApps.Metro.Converters;assembly=MahApps.Metro"
                                         x:Name="btnSwapDir"
                                         Click="btnSwapDir_Click"
-                                        Content="Swap Directories"
+                                        Content="{x:Static Properties:Strings.Ui_SwapDirectories}"
                                         DockPanel.Dock="Right"
                                         Style="{DynamicResource MetroButton}" />
                                     <TextBlock
                                         xmlns:Controls="clr-namespace:MahApps.Metro.Controls;assembly=MahApps.Metro"
                                         xmlns:Converters="clr-namespace:MahApps.Metro.Converters;assembly=MahApps.Metro"
                                         VerticalAlignment="Center"
-                                        Text="CHOOSE FOLDERS">
+                                        Text="{x:Static Properties:Strings.Ui_CHOOSEFOLDERS}">
                                         <TextBlock.Foreground>
                                             <MultiBinding Converter="{x:Static Converters:BackgroundToForegroundConverter.Instance}">
                                                 <Binding
@@ -511,8 +526,8 @@
                                 <Label
                                     Grid.Row="0"
                                     Grid.ColumnSpan="2"
-                                    FontWeight="Bold">
-                                    Source Directory
+                                    FontWeight="Bold"
+                                    Content="{x:Static Properties:Strings.Ui_SourceDirectory}">
                                 </Label>
                                 <TextBox
                                     x:Name="txtSourceDirectory"
@@ -537,7 +552,7 @@
                                     Click="btnSourceDirBrowse_Click"
                                     Style="{StaticResource {x:Static ToolBar.ButtonStyleKey}}"
                                     TabIndex="1"
-                                    ToolTip="Choose source directory...">
+                                    ToolTip="{x:Static Properties:Strings.Ui_ChooseSourceDirectory}">
                                     <Image Source="Resources/OpenFolder.png">
                                         <Image.Style>
                                             <Style TargetType="{x:Type Image}">
@@ -553,8 +568,8 @@
                                 <Label
                                     Grid.Row="2"
                                     Grid.ColumnSpan="2"
-                                    FontWeight="Bold">
-                                    Destination Directory
+                                    FontWeight="Bold"
+                                    Content="{x:Static Properties:Strings.Ui_DestinationDirectory_2}">
                                 </Label>
                                 <TextBox
                                     x:Name="txtDestDirectory"
@@ -566,7 +581,7 @@
                                     VerticalContentAlignment="Center"
                                     TabIndex="2"
                                     Text="{Binding Path=AppSettings.DestDirectory, UpdateSourceTrigger=PropertyChanged}"
-                                    ToolTip="Destination directory." />
+                                    ToolTip="{x:Static Properties:Strings.Ui_DestinationDirectory}" />
                                 <Button
                                     x:Name="btnDestDirBrowse"
                                     Grid.Row="3"
@@ -577,7 +592,7 @@
                                     Click="btnDestDirBrowse_Click"
                                     Style="{StaticResource {x:Static ToolBar.ButtonStyleKey}}"
                                     TabIndex="3"
-                                    ToolTip="Choose destination directory...">
+                                    ToolTip="{x:Static Properties:Strings.Ui_ChooseDestinationDirectory}">
                                     <Image Source="Resources/OpenFolder.png">
                                         <Image.Style>
                                             <Style TargetType="{x:Type Image}">
@@ -602,7 +617,7 @@
                                 <CheckBox
                                     xmlns:Controls="clr-namespace:MahApps.Metro.Controls;assembly=MahApps.Metro"
                                     xmlns:Converters="clr-namespace:MahApps.Metro.Converters;assembly=MahApps.Metro"
-                                    Content="SHOW PROGRESS"
+                                    Content="{x:Static Properties:Strings.Ui_SHOWPROGRESS}"
                                     DockPanel.Dock="Right"
                                     IsChecked="{Binding Path=AppSettings.ShowRoboCopyProgress}"
                                     Style="{DynamicResource MetroCheckBox}">
@@ -623,7 +638,7 @@
                                     xmlns:Controls="clr-namespace:MahApps.Metro.Controls;assembly=MahApps.Metro"
                                     xmlns:Converters="clr-namespace:MahApps.Metro.Converters;assembly=MahApps.Metro"
                                     VerticalAlignment="Center"
-                                    Text="ROBOCOPY PROGRESS">
+                                    Text="{x:Static Properties:Strings.Ui_ROBOCOPYPROGRESS}">
                                     <TextBlock.Foreground>
                                         <MultiBinding Converter="{x:Static Converters:BackgroundToForegroundConverter.Instance}">
                                             <Binding
@@ -643,7 +658,7 @@
                         <DockPanel x:Name="dpRoboCopyProgress" LastChildFill="true">
                             <TextBlock
                                 DockPanel.Dock="Top"
-                                Text="Robocopy progress disabled."
+                                Text="{x:Static Properties:Strings.Ui_RobocopyProgressDisabled}"
                                 Visibility="{Binding Path=AppSettings.ShowRoboCopyProgress, Converter={StaticResource BooleanToVisibilityInverterConverter1}}" />
                             <TextBlock
                                 DockPanel.Dock="Top"
@@ -686,11 +701,11 @@
                                         xmlns:Controls="clr-namespace:MahApps.Metro.Controls;assembly=MahApps.Metro"
                                         xmlns:Converters="clr-namespace:MahApps.Metro.Converters;assembly=MahApps.Metro"
                                         Margin="5,0,0,0"
-                                        Content="MOVE"
+                                        Content="{x:Static Properties:Strings.Ui_MOVE}"
                                         DockPanel.Dock="Right"
                                         IsChecked="{Binding Path=AppSettings.QuickMoveDirectoriesAndFiles}"
                                         Style="{DynamicResource MetroCheckBox}"
-                                        ToolTip="Move files and folders">
+                                        ToolTip="{x:Static Properties:Strings.Ui_MoveFilesAndFolders}">
                                         <CheckBox.Foreground>
                                             <MultiBinding Converter="{x:Static Converters:BackgroundToForegroundConverter.Instance}">
                                                 <Binding
@@ -707,7 +722,7 @@
                                     <CheckBox
                                         xmlns:Controls="clr-namespace:MahApps.Metro.Controls;assembly=MahApps.Metro"
                                         xmlns:Converters="clr-namespace:MahApps.Metro.Converters;assembly=MahApps.Metro"
-                                        Content="TEST RUN"
+                                        Content="{x:Static Properties:Strings.Ui_TESTRUN}"
                                         DockPanel.Dock="Right"
                                         IsChecked="{Binding Path=AppSettings.ListOnly}"
                                         Style="{DynamicResource MetroCheckBox}">
@@ -728,7 +743,7 @@
                                         xmlns:Controls="clr-namespace:MahApps.Metro.Controls;assembly=MahApps.Metro"
                                         xmlns:Converters="clr-namespace:MahApps.Metro.Converters;assembly=MahApps.Metro"
                                         VerticalAlignment="Center"
-                                        Text="ROBOCOPY COMMAND">
+                                        Text="{x:Static Properties:Strings.Ui_ROBOCOPYCOMMAND}">
                                         <TextBlock.Foreground>
                                             <MultiBinding Converter="{x:Static Converters:BackgroundToForegroundConverter.Instance}">
                                                 <Binding
@@ -783,7 +798,7 @@
                                     <CheckBox
                                         xmlns:Controls="clr-namespace:MahApps.Metro.Controls;assembly=MahApps.Metro"
                                         xmlns:Converters="clr-namespace:MahApps.Metro.Converters;assembly=MahApps.Metro"
-                                        Content="SHOW LINE NUMBERS"
+                                        Content="{x:Static Properties:Strings.Ui_SHOWLINENUMBERS}"
                                         DockPanel.Dock="Right"
                                         IsChecked="{Binding Path=AppSettings.ShowOutputLineNumbers}"
                                         Style="{DynamicResource MetroCheckBox}">
@@ -804,7 +819,7 @@
                                         xmlns:Controls="clr-namespace:MahApps.Metro.Controls;assembly=MahApps.Metro"
                                         xmlns:Converters="clr-namespace:MahApps.Metro.Converters;assembly=MahApps.Metro"
                                         VerticalAlignment="Center"
-                                        Text="OUTPUT">
+                                        Text="{x:Static Properties:Strings.Ui_OUTPUT}">
                                         <TextBlock.Foreground>
                                             <MultiBinding Converter="{x:Static Converters:BackgroundToForegroundConverter.Instance}">
                                                 <Binding
@@ -855,7 +870,7 @@
                     <TextBlock
                         FontWeight="Bold"
                         Foreground="White"
-                        Text="Control Panel">
+                        Text="{x:Static Properties:Strings.Ui_ControlPanel}">
                         <TextBlock.LayoutTransform>
                             <RotateTransform Angle="90" />
                         </TextBlock.LayoutTransform>
@@ -929,7 +944,7 @@
                     </TabControl.Resources>
                     <TabItem
                         x:Name="tabRoboCopyOptionsItem"
-                        Header="RoboCopy Options"
+                        Header="{x:Static Properties:Strings.Ui_RoboCopyOptions}"
                         ToolTip="">
                         <DockPanel LastChildFill="True">
                             <TextBlock
@@ -964,15 +979,15 @@
                     </TabItem>
                     <TabItem
                         x:Name="tabBackupTasks"
-                        Header="Backup Tasks"
+                        Header="{x:Static Properties:Strings.Ui_BackupTasks}"
                         ToolTip="">
                         <GroupBox
                             x:Name="grpBackupTasks"
                             Margin="-3"
-                            Header="Backup Tasks">
+                            Header="{x:Static Properties:Strings.Ui_BackupTasks}">
                             <DockPanel LastChildFill="True">
                                 <DockPanel HorizontalAlignment="Stretch" DockPanel.Dock="Top">
-                                    <TextBlock DockPanel.Dock="Top" FontWeight="Bold">Backup Tasks Directory</TextBlock>
+                                    <TextBlock DockPanel.Dock="Top" FontWeight="Bold" Text="{x:Static Properties:Strings.Ui_BackupTasksDirectory}" />
                                     <DockPanel
                                         HorizontalAlignment="Stretch"
                                         DockPanel.Dock="Bottom"
@@ -986,7 +1001,7 @@
                                             DockPanel.Dock="Right"
                                             IsEnabled="{Binding BackupTaskDirStatus}"
                                             Style="{StaticResource {x:Static ToolBar.ButtonStyleKey}}"
-                                            ToolTip="Find backup task directory in file explorer">
+                                            ToolTip="{x:Static Properties:Strings.Ui_FindBackupTaskDirectoryInFile}">
                                             <Border>
                                                 <Image Source="Resources/Search.png">
                                                     <Image.Style>
@@ -1011,7 +1026,7 @@
                                             DockPanel.Dock="Right"
                                             IsEnabled="{Binding BackupTaskDirStatus}"
                                             Style="{StaticResource {x:Static ToolBar.ButtonStyleKey}}"
-                                            ToolTip="Reload backup tasks...">
+                                            ToolTip="{x:Static Properties:Strings.Ui_ReloadBackupTasks}">
                                             <Image Source="Resources/Refresh.png">
                                                 <Image.Style>
                                                     <Style TargetType="{x:Type Image}">
@@ -1033,7 +1048,7 @@
                                             Click="btnBackupTaskDirectory_Click"
                                             DockPanel.Dock="Right"
                                             Style="{StaticResource {x:Static ToolBar.ButtonStyleKey}}"
-                                            ToolTip="Choose backup tasks directory...">
+                                            ToolTip="{x:Static Properties:Strings.Ui_ChooseBackupTasksDirectory}">
                                             <Image Source="Resources/OpenFolder.png">
                                                 <Image.Style>
                                                     <Style TargetType="{x:Type Image}">
@@ -1078,39 +1093,39 @@
                                                 x:Name="btnCloneTask"
                                                 Margin="5,0,0,0"
                                                 Click="btnCloneTask_Click"
-                                                Content="CLONE"
+                                                Content="{x:Static Properties:Strings.Ui_CLONE}"
                                                 DockPanel.Dock="Right"
                                                 IsEnabled="{Binding CloneTaskEnabled}"
                                                 Style="{DynamicResource MetroButton}"
-                                                ToolTip="Clone task" />
+                                                ToolTip="{x:Static Properties:Strings.Ui_CloneTask}" />
                                             <Button
                                                 x:Name="btnDeleteTask"
                                                 Margin="5,5,0,0"
                                                 Click="btnDeleteTask_Click"
-                                                Content="DELETE"
+                                                Content="{x:Static Properties:Strings.Ui_DELETE}"
                                                 DockPanel.Dock="Right"
                                                 IsEnabled="{Binding DeleteTaskEnabled}"
                                                 Style="{DynamicResource MetroButton}"
-                                                ToolTip="Delete task" />
+                                                ToolTip="{x:Static Properties:Strings.Ui_DeleteTask}" />
                                             <Button
                                                 x:Name="btnQueueTask"
                                                 Margin="5,5,0,0"
                                                 Click="btnQueueTask_Click"
-                                                Content="QUEUE"
+                                                Content="{x:Static Properties:Strings.Ui_QUEUE}"
                                                 DockPanel.Dock="Right"
                                                 IsEnabled="{Binding QueueTaskEnabled}"
                                                 Style="{DynamicResource MetroButton}"
-                                                ToolTip="Queue task" />
+                                                ToolTip="{x:Static Properties:Strings.Ui_QueueTask}" />
                                         </StackPanel>
                                         <DockPanel LastChildFill="True">
-                                            <TextBlock DockPanel.Dock="Top" FontWeight="Bold">Add/Edit task description</TextBlock>
+                                            <TextBlock DockPanel.Dock="Top" FontWeight="Bold" Text="{x:Static Properties:Strings.Ui_AddEditTaskDescription}" />
                                             <TextBox
                                                 x:Name="txtTaskComments"
                                                 Height="70"
                                                 Margin="0,5,0,0"
                                                 Text="{Binding Path=AppSettings.Comments, UpdateSourceTrigger=PropertyChanged}"
                                                 TextWrapping="WrapWithOverflow"
-                                                ToolTip="Add/Edit short backup task comments..."
+                                                ToolTip="{x:Static Properties:Strings.Ui_AddEditShortBackupTaskComments}"
                                                 VerticalScrollBarVisibility="Auto" />
                                         </DockPanel>
                                     </DockPanel>
@@ -1134,22 +1149,22 @@
                                             <ContextMenu x:Key="grdHeaderContextMenu">
                                                 <MenuItem
                                                     x:Name="mnuDateCreated"
-                                                    Header="Date Created"
+                                                    Header="{x:Static Properties:Strings.Ui_DateCreated}"
                                                     IsCheckable="true"
                                                     IsChecked="{Binding DateCreated}" />
                                                 <MenuItem
                                                     x:Name="mnuDateModified"
-                                                    Header="Date Modified"
+                                                    Header="{x:Static Properties:Strings.Ui_DateModified}"
                                                     IsCheckable="true"
                                                     IsChecked="{Binding DateModified}" />
                                                 <Separator />
-                                                <MenuItem Header="Clone Options">
+                                                <MenuItem Header="{x:Static Properties:Strings.Ui_CloneOptions}">
                                                     <MenuItem
-                                                        Header="Keep Date Created"
+                                                        Header="{x:Static Properties:Strings.Ui_KeepDateCreated}"
                                                         IsCheckable="true"
                                                         IsChecked="{Binding KeepDateCreated}" />
                                                     <MenuItem
-                                                        Header="Keep Date Modified"
+                                                        Header="{x:Static Properties:Strings.Ui_KeepDateModified}"
                                                         IsCheckable="true"
                                                         IsChecked="{Binding KeepDateModified}" />
                                                 </MenuItem>
@@ -1157,18 +1172,18 @@
                                                 <MenuItem
                                                     x:Name="mnuColumnToFit"
                                                     Click="mnuColumnToFit_Click"
-                                                    Header="Size Column to Fit" />
+                                                    Header="{x:Static Properties:Strings.Ui_SizeColumnToFit}" />
                                                 <MenuItem
                                                     x:Name="mnuAllColumnsToFit"
                                                     Click="mnuAllColumnsToFit_Click"
-                                                    Header="Size All Columns to Fit" />
+                                                    Header="{x:Static Properties:Strings.Ui_SizeAllColumnsToFit}" />
                                                 <Separator />
                                                 <MenuItem
-                                                    Header="Confirm on Delete Task"
+                                                    Header="{x:Static Properties:Strings.Ui_ConfirmOnDeleteTask}"
                                                     IsCheckable="True"
                                                     IsChecked="{Binding ConfirmOnDelete}" />
                                                 <MenuItem
-                                                    Header="Watch for Changes"
+                                                    Header="{x:Static Properties:Strings.Ui_WatchForChanges}"
                                                     IsCheckable="True"
                                                     IsChecked="{Binding WatchForChanges}" />
                                             </ContextMenu>
@@ -1176,36 +1191,36 @@
                                                 <MenuItem
                                                     x:Name="mnuCloneTask"
                                                     Click="mnuCloneTask_Click"
-                                                    Header="Clone Task"
+                                                    Header="{x:Static Properties:Strings.Ui_CloneTask_2}"
                                                     InputGestureText="Ctrl+V" />
                                                 <MenuItem
                                                     x:Name="mnuDeleteTask"
                                                     Click="mnuDeleteTask_Click"
-                                                    Header="Delete Task"
+                                                    Header="{x:Static Properties:Strings.Ui_DeleteTask_2}"
                                                     InputGestureText="Del" />
                                                 <MenuItem
                                                     x:Name="mnuQueueTask"
                                                     Click="mnuQueueTask_Click"
-                                                    Header="Queue Task"
+                                                    Header="{x:Static Properties:Strings.Ui_QueueTask_2}"
                                                     InputGestureText="Ctrl+Q" />
                                                 <Separator />
-                                                <MenuItem Header="Clone Options">
+                                                <MenuItem Header="{x:Static Properties:Strings.Ui_CloneOptions}">
                                                     <MenuItem
-                                                        Header="Keep Date Created"
+                                                        Header="{x:Static Properties:Strings.Ui_KeepDateCreated}"
                                                         IsCheckable="true"
                                                         IsChecked="{Binding KeepDateCreated, RelativeSource={RelativeSource FindAncestor, AncestorType={x:Type Window}}}" />
                                                     <MenuItem
-                                                        Header="Keep Date Modified"
+                                                        Header="{x:Static Properties:Strings.Ui_KeepDateModified}"
                                                         IsCheckable="true"
                                                         IsChecked="{Binding KeepDateModified, RelativeSource={RelativeSource FindAncestor, AncestorType={x:Type Window}}}" />
                                                 </MenuItem>
                                                 <Separator />
                                                 <MenuItem
-                                                    Header="Confirm on Delete Task"
+                                                    Header="{x:Static Properties:Strings.Ui_ConfirmOnDeleteTask}"
                                                     IsCheckable="True"
                                                     IsChecked="{Binding ConfirmOnDelete, RelativeSource={RelativeSource FindAncestor, AncestorType={x:Type Window}}}" />
                                                 <MenuItem
-                                                    Header="Watch for Changes"
+                                                    Header="{x:Static Properties:Strings.Ui_WatchForChanges}"
                                                     IsCheckable="True"
                                                     IsChecked="{Binding WatchForChanges, RelativeSource={RelativeSource FindAncestor, AncestorType={x:Type Window}}}" />
                                             </ContextMenu>
@@ -1235,7 +1250,7 @@
                                                     <GridViewColumnHeader
                                                         x:Name="grdTaskNameColumnHeader"
                                                         Click="grdBackupTaskColumnHeader_Click"
-                                                        Content="TASK NAME"
+                                                        Content="{x:Static Properties:Strings.Ui_TASKNAME}"
                                                         ContextMenu="{StaticResource grdHeaderContextMenu}"
                                                         MouseDown="GridViewColumnHeader_MouseDown"
                                                         SizeChanged="TaskNameGridViewColumnHeader_SizeChanged"
@@ -1250,7 +1265,7 @@
                                                     <GridViewColumnHeader
                                                         x:Name="grdDateCreatedColumnHeader"
                                                         Click="grdBackupTaskColumnHeader_Click"
-                                                        Content="DATE CREATED"
+                                                        Content="{x:Static Properties:Strings.Ui_DATECREATED_Hdr}"
                                                         ContextMenu="{StaticResource grdHeaderContextMenu}"
                                                         MouseDown="GridViewColumnHeader_MouseDown"
                                                         SizeChanged="DateCreatedGridViewColumnHeader_SizeChanged"
@@ -1265,7 +1280,7 @@
                                                     <GridViewColumnHeader
                                                         x:Name="grdDateModifiedColumnHeader"
                                                         Click="grdBackupTaskColumnHeader_Click"
-                                                        Content="DATE MODIFIED"
+                                                        Content="{x:Static Properties:Strings.Ui_DATEMODIFIED_Hdr}"
                                                         ContextMenu="{StaticResource grdHeaderContextMenu}"
                                                         MouseDown="GridViewColumnHeader_MouseDown"
                                                         SizeChanged="DateModifiedGridViewColumnHeader_SizeChanged"
@@ -1284,12 +1299,12 @@
                     </TabItem>
                     <TabItem
                         x:Name="tabTaskQueue"
-                        Header="Task Queue"
+                        Header="{x:Static Properties:Strings.Ui_TaskQueue}"
                         ToolTip="">
                         <GroupBox
                             x:Name="grpTaskQueue"
                             Margin="-3"
-                            Header="Task Queue">
+                            Header="{x:Static Properties:Strings.Ui_TaskQueue}">
                             <DockPanel LastChildFill="True">
                                 <StackPanel
                                     Margin="0,5,0,0"
@@ -1299,40 +1314,40 @@
                                         x:Name="btnTaskQStopTask"
                                         Margin="0,0,0,0"
                                         Click="btnTaskQStopTask_Click"
-                                        Content="STOP"
+                                        Content="{x:Static Properties:Strings.Ui_STOP_Btn}"
                                         IsEnabled="{Binding TaskQStopTaskEnabled}"
                                         Style="{DynamicResource MetroButton}"
-                                        ToolTip="Stop task" />
-                                    <!--<Button Margin="5,0,0,0" x:Name="btnTaskQMoveUpTask" Content="MOVE UP" IsEnabled="{Binding TaskQMoveUpTaskEnabled }"
-                                            Style="{DynamicResource MetroButton}" Click="btnTaskQMoveUpTask_Click"  ToolTip="Move Up task"/>
-                                    <Button Margin="5,0,0,0" x:Name="btnTaskQMoveDownTask" Content="MOVE DOWN" IsEnabled="{Binding TaskQMoveDownTaskEnabled }"
-                                            Style="{DynamicResource MetroButton}" Click="btnTaskQMoveDownTask_Click"  ToolTip="Move Down task"/>-->
+                                        ToolTip="{x:Static Properties:Strings.Ui_StopTask}" />
+                                    <!--<Button Margin="5,0,0,0" x:Name="btnTaskQMoveUpTask" Content="{x:Static Properties:Strings.Ui_MOVEUP}" IsEnabled="{Binding TaskQMoveUpTaskEnabled }"
+                                            Style="{DynamicResource MetroButton}" Click="btnTaskQMoveUpTask_Click"  ToolTip="{x:Static Properties:Strings.Ui_MoveUpTask}"/>
+                                    <Button Margin="5,0,0,0" x:Name="btnTaskQMoveDownTask" Content="{x:Static Properties:Strings.Ui_MOVEDOWN}" IsEnabled="{Binding TaskQMoveDownTaskEnabled }"
+                                            Style="{DynamicResource MetroButton}" Click="btnTaskQMoveDownTask_Click"  ToolTip="{x:Static Properties:Strings.Ui_MoveDownTask}"/>-->
                                     <Button
                                         x:Name="btnTaskQRemoveTask"
                                         Margin="5,0,0,0"
                                         Click="btnTaskQRemoveTask_Click"
-                                        Content="REMOVE"
+                                        Content="{x:Static Properties:Strings.Ui_REMOVE}"
                                         IsEnabled="{Binding TaskQRemoveTaskEnabled}"
                                         Style="{DynamicResource MetroButton}"
-                                        ToolTip="Remove task" />
+                                        ToolTip="{x:Static Properties:Strings.Ui_RemoveTask}" />
                                     <Button
                                         x:Name="btnOpenTaskLogFile"
                                         Margin="5,0,0,0"
                                         Click="btnOpenTaskLogFile_Click"
-                                        Content="OPEN LOG FILE"
+                                        Content="{x:Static Properties:Strings.Ui_OPENLOGFILE_Btn}"
                                         DockPanel.Dock="Right"
                                         IsEnabled="{Binding OpenTaskLogFileEnabled}"
                                         Style="{DynamicResource MetroButton}"
-                                        ToolTip="Open task log file" />
+                                        ToolTip="{x:Static Properties:Strings.Ui_OpenTaskLogFile}" />
                                     <Button
                                         x:Name="btnOpenTaskLogFolder"
                                         Margin="5,0,0,0"
                                         Click="btnOpenTaskLogFolder_Click"
-                                        Content="OPEN LOG FOLDER"
+                                        Content="{x:Static Properties:Strings.Ui_OPENLOGFOLDER}"
                                         DockPanel.Dock="Right"
                                         IsEnabled="{Binding OpenTaskLogFolderEnabled}"
                                         Style="{DynamicResource MetroButton}"
-                                        ToolTip="Open task log folder" />
+                                        ToolTip="{x:Static Properties:Strings.Ui_OpenTaskLogFolder}" />
                                 </StackPanel>
                                 <ListView
                                     x:Name="lstTaskQueue"
@@ -1355,14 +1370,14 @@
                                             <MenuItem
                                                 x:Name="mnuTaskQColumnToFit"
                                                 Click="mnuTaskQColumnToFit_Click"
-                                                Header="Size Column to Fit" />
+                                                Header="{x:Static Properties:Strings.Ui_SizeColumnToFit}" />
                                             <MenuItem
                                                 x:Name="mnuTaskQAllColumnsToFit"
                                                 Click="mnuTaskQAllColumnsToFit_Click"
-                                                Header="Size All Columns to Fit" />
+                                                Header="{x:Static Properties:Strings.Ui_SizeAllColumnsToFit}" />
                                             <Separator />
                                             <MenuItem
-                                                Header="Confirm on Delete Task"
+                                                Header="{x:Static Properties:Strings.Ui_ConfirmOnDeleteTask}"
                                                 IsCheckable="True"
                                                 IsChecked="{Binding ConfirmOnDelete}" />
                                         </ContextMenu>
@@ -1370,26 +1385,26 @@
                                             <MenuItem
                                                 x:Name="mnuTaskQStopTask"
                                                 Click="mnuCloneTask_Click"
-                                                Header="Stop Task"
+                                                Header="{x:Static Properties:Strings.Ui_StopTask_2}"
                                                 InputGestureText="Ctrl+S"
                                                 IsEnabled="{Binding TaskQStopTaskEnabled}" />
-                                            <!--<MenuItem x:Name="mnuTaskQMoveUpTask" Header="Move Up Task" Click="mnuDeleteTask_Click" InputGestureText="Ctrl+Up" IsEnabled="{Binding TaskQMoveUpTaskEnabled }"/>
-                                            <MenuItem x:Name="mnuTaskQMoveDownTask" Header="Move Down Task" Click="mnuDeleteTask_Click" InputGestureText="Ctrl+Down" IsEnabled="{Binding TaskQMoveDownTaskEnabled }"/>-->
+                                            <!--<MenuItem x:Name="mnuTaskQMoveUpTask" Header="{x:Static Properties:Strings.Ui_MoveUpTask_2}" Click="mnuDeleteTask_Click" InputGestureText="Ctrl+Up" IsEnabled="{Binding TaskQMoveUpTaskEnabled }"/>
+                                            <MenuItem x:Name="mnuTaskQMoveDownTask" Header="{x:Static Properties:Strings.Ui_MoveDownTask_2}" Click="mnuDeleteTask_Click" InputGestureText="Ctrl+Down" IsEnabled="{Binding TaskQMoveDownTaskEnabled }"/>-->
                                             <MenuItem
                                                 x:Name="mnuTaskQRemoveTask"
                                                 Click="mnuDeleteTask_Click"
-                                                Header="Remove Task"
+                                                Header="{x:Static Properties:Strings.Ui_RemoveTask_2}"
                                                 InputGestureText="Del"
                                                 IsEnabled="{Binding TaskQRemoveTaskEnabled}" />
                                             <MenuItem
                                                 x:Name="mnuTaskQOpenLogFile"
                                                 Click="mnuTaskQOpenLogFile_Click"
-                                                Header="Open log file"
+                                                Header="{x:Static Properties:Strings.Ui_OpenLogFile}"
                                                 InputGestureText="Ctrl+O"
                                                 IsEnabled="{Binding OpenTaskLogFileEnabled}" />
                                             <Separator />
                                             <MenuItem
-                                                Header="Confirm on Delete Task"
+                                                Header="{x:Static Properties:Strings.Ui_ConfirmOnDeleteTask}"
                                                 IsCheckable="True"
                                                 IsChecked="{Binding ConfirmOnDelete, RelativeSource={RelativeSource FindAncestor, AncestorType={x:Type Window}}}" />
                                         </ContextMenu>
@@ -1426,7 +1441,7 @@
                                                 <GridViewColumnHeader
                                                     x:Name="grdTaskQTaskIdColumnHeader"
                                                     Click="grdTaskQColumnHeader_Click"
-                                                    Content="ID"
+                                                    Content="{x:Static Properties:Strings.Ui_ID}"
                                                     ContextMenu="{StaticResource grdTaskQueueHeaderContextMenu}"
                                                     MouseDown="GridViewTaskQColumnHeader_MouseDown"
                                                     SizeChanged="grdTaskQIdColumnHeader_SizeChanged"
@@ -1440,7 +1455,7 @@
                                                 <GridViewColumnHeader
                                                     x:Name="grdTaskQTaskNameColumnHeader"
                                                     Click="grdTaskQColumnHeader_Click"
-                                                    Content="TASK NAME"
+                                                    Content="{x:Static Properties:Strings.Ui_TASKNAME}"
                                                     ContextMenu="{StaticResource grdTaskQueueHeaderContextMenu}"
                                                     MouseDown="GridViewTaskQColumnHeader_MouseDown"
                                                     SizeChanged="grdTaskQNameColumnHeader_SizeChanged"
@@ -1455,7 +1470,7 @@
                                                 <GridViewColumnHeader
                                                     x:Name="grdTaskQQueueTimeColumnHeader"
                                                     Click="grdTaskQColumnHeader_Click"
-                                                    Content="QUEUE TIME"
+                                                    Content="{x:Static Properties:Strings.Ui_QUEUETIME}"
                                                     ContextMenu="{StaticResource grdTaskQueueHeaderContextMenu}"
                                                     MouseDown="GridViewTaskQColumnHeader_MouseDown"
                                                     SizeChanged="grdTaskQQueueTimeColumnHeader_SizeChanged"
@@ -1470,7 +1485,7 @@
                                                 <GridViewColumnHeader
                                                     x:Name="grdTaskQStartTimeColumnHeader"
                                                     Click="grdTaskQColumnHeader_Click"
-                                                    Content="START TIME"
+                                                    Content="{x:Static Properties:Strings.Ui_STARTTIME}"
                                                     ContextMenu="{StaticResource grdTaskQueueHeaderContextMenu}"
                                                     MouseDown="GridViewTaskQColumnHeader_MouseDown"
                                                     SizeChanged="grdTaskQStartTimeColumnHeader_SizeChanged"
@@ -1485,7 +1500,7 @@
                                                 <GridViewColumnHeader
                                                     x:Name="grdTaskQEndTimeColumnHeader"
                                                     Click="grdTaskQColumnHeader_Click"
-                                                    Content="END TIME"
+                                                    Content="{x:Static Properties:Strings.Ui_ENDTIME}"
                                                     ContextMenu="{StaticResource grdTaskQueueHeaderContextMenu}"
                                                     MouseDown="GridViewTaskQColumnHeader_MouseDown"
                                                     SizeChanged="grdTaskQEndTimeColumnHeader_SizeChanged"
@@ -1500,7 +1515,7 @@
                                                 <GridViewColumnHeader
                                                     x:Name="grdTaskQStatusColumnHeader"
                                                     Click="grdTaskQColumnHeader_Click"
-                                                    Content="STATUS"
+                                                    Content="{x:Static Properties:Strings.Ui_STATUS}"
                                                     ContextMenu="{StaticResource grdTaskQueueHeaderContextMenu}"
                                                     MouseDown="GridViewTaskQColumnHeader_MouseDown"
                                                     SizeChanged="grdTaskQStatusColumnHeader_SizeChanged"
@@ -1515,7 +1530,7 @@
                                                 <GridViewColumnHeader
                                                     x:Name="grdTaskQErrorMsgColumnHeader"
                                                     Click="grdTaskQColumnHeader_Click"
-                                                    Content="ERROR MSG"
+                                                    Content="{x:Static Properties:Strings.Ui_ERRORMSG}"
                                                     ContextMenu="{StaticResource grdTaskQueueHeaderContextMenu}"
                                                     MouseDown="GridViewTaskQColumnHeader_MouseDown"
                                                     SizeChanged="grdTaskQErrorMsgColumnHeader_SizeChanged"

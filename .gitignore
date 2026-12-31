@@ -8,3 +8,8 @@ packages/*
 publish/*
 /.vs/ChoEazyCopy/v15/Server/sqlite3
 /.vs/ChoEazyCopy
+
+# localization tooling artifacts
+tools/__pycache__/
+__pycache__/
+Localization/occurrences.json

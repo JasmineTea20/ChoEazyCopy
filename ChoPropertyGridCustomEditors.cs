@@ -8,6 +8,7 @@ using System.Windows;
 using System.Windows.Controls;
 using System.Windows.Data;
 using System.Windows.Threading;
+using ChoEazyCopy.Properties;
 
 namespace ChoEazyCopy
 {
@@ -110,7 +111,7 @@ namespace ChoEazyCopy
                     var value = (ChoFileMoveAttributes)Enum.Parse(typeof(ChoFileMoveAttributes), e.AddedItems.OfType<string>().FirstOrDefault());
                     if (value == ChoFileMoveAttributes.MoveFilesOnly)
                     {
-                        if (MessageBox.Show("Would like to delete the original file(s) after transferring the copies to the new location?", MainWindow.Caption, MessageBoxButton.YesNo, MessageBoxImage.Stop) == MessageBoxResult.No)
+                        if (MessageBox.Show(Strings.Prompt_DeleteOriginals, MainWindow.Caption, MessageBoxButton.YesNo, MessageBoxImage.Stop) == MessageBoxResult.No)
                         {
                             e.Handled = true;
                             return;
@@ -118,7 +119,7 @@ namespace ChoEazyCopy
                     }
                     else if (value == ChoFileMoveAttributes.MoveDirectoriesAndFiles)
                     {
-                        if (MessageBox.Show("Would like to delete the original file(s) / folder(s) after transferring the copies to the new location?", MainWindow.Caption, MessageBoxButton.YesNo, MessageBoxImage.Stop) == MessageBoxResult.No)
+                        if (MessageBox.Show(Strings.Prompt_DeleteOriginalsFolders, MainWindow.Caption, MessageBoxButton.YesNo, MessageBoxImage.Stop) == MessageBoxResult.No)
                         {
                             e.Handled = true;
                             return;

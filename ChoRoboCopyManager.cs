@@ -4,6 +4,7 @@
 
     using System;
     using System.Linq;
+using ChoEazyCopy.Properties;
     using System.Collections.Generic;
     using System.Text;
     using System.IO;
@@ -146,7 +147,7 @@
             string fileName = appSettings.RoboCopyFilePath;
             string arguments = appSettings.GetCmdLineParams();
 
-            AppStatus.Raise(this, new ChoFileProcessEventArgs("Starting RoboCopy operation..."));
+            AppStatus.Raise(this, new ChoFileProcessEventArgs(Strings.Log_StartingRoboCopy));
             Status.Raise(this, new ChoFileProcessEventArgs(Environment.NewLine));
 
             string preCommands = appSettings.Precommands;
@@ -176,7 +177,7 @@
                 //Run precommands
                     
                 Status.Raise(this, new ChoFileProcessEventArgs($"**************************************" + Environment.NewLine));
-                Status.Raise(this, new ChoFileProcessEventArgs($"Starting RoboCopy operations..." + Environment.NewLine));
+                Status.Raise(this, new ChoFileProcessEventArgs(Strings.Log_StartingRoboCopyOps + Environment.NewLine));
 
                 if (!preCommands.IsNullOrWhiteSpace())
                 {
@@ -193,9 +194,9 @@
                     preCommands = preCommands.Replace("{DEST_DIR}", appSettings.DestDirectory);
 
                     if (!testRun)
-                        Status.Raise(this, new ChoFileProcessEventArgs($"Executing pre-process commands..." + Environment.NewLine));
+                        Status.Raise(this, new ChoFileProcessEventArgs(Strings.Log_ExecutingPreCommands + Environment.NewLine));
                     else
-                        Status.Raise(this, new ChoFileProcessEventArgs($"SKIP: Executing pre-process commands..." + Environment.NewLine));
+                        Status.Raise(this, new ChoFileProcessEventArgs(Strings.Log_SkipPreCommands + Environment.NewLine));
 
                     Status.Raise(this, new ChoFileProcessEventArgs($"{FormatCmd(preCommands, appSettings)}" + Environment.NewLine));
                     if (!testRun)
@@ -212,8 +213,8 @@
 
                     if (_hasError)
                     {
-                        Status.Raise(this, new ChoFileProcessEventArgs($"RoboCopy operations failed." + Environment.NewLine));
-                        AppStatus.Raise(this, new ChoFileProcessEventArgs("RoboCopy operations failed.", "RoboCopy operations failed."));
+                        Status.Raise(this, new ChoFileProcessEventArgs(Strings.Log_OpsFailed + Environment.NewLine));
+                        AppStatus.Raise(this, new ChoFileProcessEventArgs(Strings.Log_OpsFailed, Strings.Log_OpsFailed));
                         return;
                     }
                 }
@@ -245,9 +246,9 @@
                     postCommands = postCommands.Replace("{DEST_DIR}", appSettings.DestDirectory);
 
                     if (!testRun)
-                        Status.Raise(this, new ChoFileProcessEventArgs($"Executing post-process commands..." + Environment.NewLine));
+                        Status.Raise(this, new ChoFileProcessEventArgs(Strings.Log_ExecutingPostCommands + Environment.NewLine));
                     else
-                        Status.Raise(this, new ChoFileProcessEventArgs($"SKIP: Executing post-process commands..." + Environment.NewLine));
+                        Status.Raise(this, new ChoFileProcessEventArgs(Strings.Log_SkipPostCommands + Environment.NewLine));
 
                     Status.Raise(this, new ChoFileProcessEventArgs($"{FormatCmd(postCommands, appSettings)}" + Environment.NewLine));
                     if (!testRun)
@@ -263,8 +264,8 @@
 
                     if (_hasError)
                     {
-                        Status.Raise(this, new ChoFileProcessEventArgs($"RoboCopy operations failed." + Environment.NewLine));
-                        AppStatus.Raise(this, new ChoFileProcessEventArgs("RoboCopy operations failed.", "RoboCopy operations failed."));
+                        Status.Raise(this, new ChoFileProcessEventArgs(Strings.Log_OpsFailed + Environment.NewLine));
+                        AppStatus.Raise(this, new ChoFileProcessEventArgs(Strings.Log_OpsFailed, Strings.Log_OpsFailed));
                         return;
                     }
                 }
@@ -273,24 +274,24 @@
 
                 if (!_cancel)
                 {
-                    Status.Raise(this, new ChoFileProcessEventArgs($"RoboCopy operations completed successfully." + Environment.NewLine));
-                    AppStatus.Raise(this, new ChoFileProcessEventArgs("RoboCopy operation completed successfully.", "RoboCopy operation completed successfully."));
+                    Status.Raise(this, new ChoFileProcessEventArgs(Strings.Log_OpsCompleted + Environment.NewLine));
+                    AppStatus.Raise(this, new ChoFileProcessEventArgs(Strings.Log_OpCompleted, Strings.Log_OpCompleted));
                 }
                 else
                 {
-                    Status.Raise(this, new ChoFileProcessEventArgs($"RoboCopy operations cancelled by user." + Environment.NewLine));
-                    AppStatus.Raise(this, new ChoFileProcessEventArgs("RoboCopy operations cancelled by user.", "RoboCopy operations cancelled by user."));
+                    Status.Raise(this, new ChoFileProcessEventArgs(Strings.Log_OpsCancelled + Environment.NewLine));
+                    AppStatus.Raise(this, new ChoFileProcessEventArgs(Strings.Log_OpsCancelled, Strings.Log_OpsCancelled));
                 }
             }
             catch (ThreadAbortException)
             {
-                Status.Raise(this, new ChoFileProcessEventArgs(Environment.NewLine + "RoboCopy operation canceled by user." + Environment.NewLine, "RoboCopy operation canceled by user."));
-                AppStatus.Raise(this, new ChoFileProcessEventArgs("RoboCopy operation canceled by user.", "RoboCopy operation canceled by user."));
+                Status.Raise(this, new ChoFileProcessEventArgs(Environment.NewLine + Strings.Log_OpCancelled + Environment.NewLine, Strings.Log_OpCancelled));
+                AppStatus.Raise(this, new ChoFileProcessEventArgs(Strings.Log_OpCancelled, Strings.Log_OpCancelled));
             }
             catch (Exception ex)
             {
                 Status.Raise(this, new ChoFileProcessEventArgs(Environment.NewLine + ex.ToString() + Environment.NewLine));
-                AppStatus.Raise(this, new ChoFileProcessEventArgs("RoboCopy operation failed.", "RoboCopy operation failed."));
+                AppStatus.Raise(this, new ChoFileProcessEventArgs(Strings.Log_OpFailed, Strings.Log_OpFailed));
             }
         }
 
@@ -304,8 +305,8 @@
             string fileName = appSettings.RoboCopyFilePath;
             string arguments = appSettings.GetCmdLineParams();
 
-            AppStatus.Raise(this, new ChoFileProcessEventArgs("Performing RoboCopy operation..."));
-            Status.Raise(this, new ChoFileProcessEventArgs("Performing RoboCopy operation..."));
+            AppStatus.Raise(this, new ChoFileProcessEventArgs(Strings.Log_PerformingRoboCopy));
+            Status.Raise(this, new ChoFileProcessEventArgs(Strings.Log_PerformingRoboCopy));
 
             string preCommands = appSettings.Precommands;
             string postCommands = appSettings.Postcommands;
@@ -368,8 +369,8 @@
             string fileName = appSettings.RoboCopyFilePath;
             string arguments = appSettings.GetCmdLineParams() + " /L";
 
-            AppStatus.Raise(this, new ChoFileProcessEventArgs("Analyzing RoboCopy operation..."));
-            Status.Raise(this, new ChoFileProcessEventArgs("Analyzing RoboCopy operation..."));
+            AppStatus.Raise(this, new ChoFileProcessEventArgs(Strings.Log_AnalyzingRoboCopy));
+            Status.Raise(this, new ChoFileProcessEventArgs(Strings.Log_AnalyzingRoboCopy));
 
             string preCommands = appSettings.Precommands;
             string postCommands = appSettings.Postcommands;
@@ -561,7 +562,7 @@
                     catch { }
 
                     process.Kill();
-                    //AppStatus.Raise(this, new ChoFileProcessEventArgs("RoboCopy operation canceled."));
+                    //AppStatus.Raise(this, new ChoFileProcessEventArgs(Strings.Log_OpCanceled));
                     _analyzeRobocopyProcess = null;
                 }
                 catch { }
@@ -578,7 +579,7 @@
                     catch { }
 
                     process.Kill();
-                    //AppStatus.Raise(this, new ChoFileProcessEventArgs("RoboCopy operation canceled."));
+                    //AppStatus.Raise(this, new ChoFileProcessEventArgs(Strings.Log_OpCanceled));
                     _robocopyProcess = null;
                 }
                 catch { }
@@ -596,7 +597,7 @@
                     catch { }
 
                     process.Kill();
-                    AppStatus.Raise(this, new ChoFileProcessEventArgs("RoboCopy operation canceled."));
+                    AppStatus.Raise(this, new ChoFileProcessEventArgs(Strings.Log_OpCanceled));
                     _process = null;
                 }
                 catch { }
